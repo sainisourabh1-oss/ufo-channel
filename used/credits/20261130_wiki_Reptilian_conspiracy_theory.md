@@ -1,0 +1,134 @@
+# Image credits - रेप्टिलियन षड्यंत्र: दुनिया के सबसे अजीब दावे का सच (UFO Claim)
+
+- Texas State Library and Archives Commission from Austin, TX, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:TSLAC_Staff_Attend_President_George_W._Bush_Library_Opening_4.25.13_(8684205916).jpg
+- Texas State Library and Archives Commission from Austin, TX, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:TSLAC_Staff_Attend_President_George_W._Bush_Library_Opening_4.25.13_(8684212826).jpg
+- BU Interactive News | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Obama_Speaks_in_Boston_(10584430184).jpg
+- Staff Sgt. Alexandra Longfellow | Public domain | https://commons.wikimedia.org/wiki/File:President_Obama_touches_down_at_Whiteman_130724-F-IT949-002.jpg
+- White House/Chuck Kennedy | Public domain | https://commons.wikimedia.org/wiki/File:Obama_and_Biden_families_on-stage_at_the_2012_Democratic_National_Convention.jpg
+- Brad Fallin | Public domain | https://commons.wikimedia.org/wiki/File:President_Obama_arrives_at_Dobbins_ARB_130214-F-AC256-228.jpg
+- Sgt Michael Cifuentes | Public domain | https://commons.wikimedia.org/wiki/File:President_Barack_Obama,_second_from_left,_shakes_hands_with_U.S._Marine_Corps_Cpl._Devin_Zuccherino,_a_supply_administration_and_operations_specialist_with_the_1st_Supply_Battalion,_Combat_Logistics_Regiment_15_130807-M-XZ164-0943.jpg
+- Eric Haynes for the Office of the Governor of Massachusetts | Public domain | https://commons.wikimedia.org/wiki/File:The-success-of-health-care-reform-in-massachusetts_485625864_o.jpg
+- DVIDSHUB | Public domain | https://commons.wikimedia.org/wiki/File:Pres._Obama_to_Marines-_%E2%80%98Our_Marine_Corps_is_the_finest_expeditionary_force_in_the_world%E2%80%99_(Image_14_of_24)_(9467927010).jpg
+- NASA | public domain | images.nasa.gov
+- Rondal Partridge | Public domain | https://commons.wikimedia.org/wiki/File:Berkeley,_California._University_of_California_Lawn_Forum._Wheeler_Auditorium_steps_where_more_informal_and_less..._-_NARA_-_532100.tif
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6111681/photo-image-public-domain-people-free
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6111483/photo-image-public-domain-person-free
+- Misterweiss | Public domain | https://commons.wikimedia.org/wiki/File:Buckingham_Palace_2007_2.jpg
+- Tony Hisgett | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Buckingham_Palace_Garden_Party_in_2024.jpg
+- McKay Savage from London, UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:UK_-_01_-_Buckingham_Palace_Forecourt_(2996687959).jpg
+- Cristian Bortes from Cluj-Napoca, Romania | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Buckingham_Palace_(2947908736).jpg
+- chris.rycroft | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_2022.jpg
+- Leo Moser from München, Deutschland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Buckingham_Palace_(18246739941).jpg
+- U.S. Navy photo by Petty Officer 3rd Class Drew Verbis | Public domain | https://commons.wikimedia.org/wiki/File:Navy_Europe_Band_performs_at_Rai_Auditorium_(5361161).jpg
+- Jack Boucher | Public domain | https://commons.wikimedia.org/wiki/File:View_of_main_mechanical_room_in_auditorium_wing_from_northeast._-_Cyclorama_Building,_125_Taneytown_Road,_Gettysburg,_Adams_County,_PA_HABS_PA-6709-89.tif
+- Boucher, Jack E. | Public domain | https://commons.wikimedia.org/wiki/File:Detail_view_from_northeast-east_of_auditorium_wall_designed_to_slide_open_to_the_left._-_Cyclorama_Building,_125_Taneytown_Road,_Gettysburg,_Adams_County,_PA_HABS_PA-6709-15.tif
+- Ludolf Backhuysen | CC0 | https://www.metmuseum.org/art/collection/search/367590 (The Met)
+- Archiv-MPG | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hauptgeb%C3%A4ude_des_Archivs_der_Max-Planck-Gesellschaft,_Boltzmannstra%C3%9Fe_16_in_Berlin-Dahlem.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Admiral_John_Dahlgren_-_NARA_-_528718_edit.jpg
+- Artyom Svetlov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Barnaul_Anatoly_Street_72_2024-06_1717316852.tif
+- Artyom Svetlov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Barnaul_Anatoly_Street_72_2024-06_1717316870.tif
+- Kvetinka48 | CC0 | https://commons.wikimedia.org/wiki/File:St%C3%A1tn%C3%AD_okresn%C3%AD_archiv_Strakonice.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Government_coal_wharf_-_NARA_-_529387.tif
+- archivesnews | Public domain | https://commons.wikimedia.org/wiki/File:Burned_document_with_mold_and_water_damage.jpg
+- Bain News Service, publisher | Public domain | https://commons.wikimedia.org/wiki/File:Amelita_galli-curci.jpg
+- Romzig | CC0 | https://commons.wikimedia.org/wiki/File:Reh_(August_2025).jpg
+- Romzig | CC0 | https://commons.wikimedia.org/wiki/File:Reh_(Mai_2025)_3.jpg
+- Bärwinkel,Klaus | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Blick_von_Reh_auf_das_Lennetal.jpg
+- James E. Jackson | Public domain | https://commons.wikimedia.org/wiki/File:Portrait_of_U.S._Army_Maj._Gen._Robert_T._Howard.jpg
+- Bärwinkel,Klaus | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hohenlimburg-Reh,_Hasselbach_(1).jpg
+- Franz Marc | Public domain | https://commons.wikimedia.org/wiki/File:Marc_reh-im-walde-ii.jpg
+- indeedous | Attribution | https://commons.wikimedia.org/wiki/File:Alina_Reh_Jena_2015.jpg
+- Smithsonian Institution from United States | No restrictions | https://commons.wikimedia.org/wiki/File:Emma_Reh_(1896-1982).jpg
+- Franz Marc | Public domain | https://commons.wikimedia.org/wiki/File:Marc_Reh_im_Walde_II_PA291073.jpg
+- Franz Marc | Public domain | https://commons.wikimedia.org/wiki/File:Marc-Reh_im_Klostergarten_PA291054.jpg
+- Benjamin Haydon | Public domain | https://commons.wikimedia.org/wiki/File:The_Anti-Slavery_Society_Convention,_1840_by_Benjamin_Robert_Haydon.jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5942523/free-public-domain-cc0-photo
+- Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Dust_from_the_Gobi_Desert_over_Russia_(afternoon_overpass)_(MODIS_2016-03-13).jpg
+- Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Dust_storm_in_the_Gobi_Desert_(MODIS_2018-04-05).jpg
+- Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Bayanzag_05.jpg
+- Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Khongoryn_Els_15.jpg
+- Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Khongoryn_Els_14.jpg
+- Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Bayanzag_02.jpg
+- Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Khongoryn_Els_12.jpg
+- Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Dust_storm_in_the_Gobi_Desert_(MODIS_2016-03-11).jpg
+- Bernard Gagnon | CC0 | https://commons.wikimedia.org/wiki/File:Bayanzag_10.jpg
+- MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Snow_in_the_Gobi_Desert_(MODIS_2025-12-30).jpg
+- James Crichton-Browne | Public Domain Mark | https://wellcomecollection.org/works/et4wfrt5 (Wellcome Collection)
+- James Crichton-Browne | Public Domain Mark | https://wellcomecollection.org/works/enxd4emb (Wellcome Collection)
+- James Crichton-Browne | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/enxd4emb (Wellcome Collection)
+- James Crichton-Browne | Public Domain Mark | https://wellcomecollection.org/works/et4wfrt5 (Wellcome Collection)
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Scientific_confirmations_of_Old_Testament_history_(1906)_(14782037705).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:Santa_Fe_Trail_-_Living_History_at_Bents_Old_Fort_-_NARA_-_7721545.jpg
+- Paul Simpson[dead link] from London, England | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_History_of_the_Old_Kent_Road_(06).jpg
+- Daniel Van Winkle | Public domain | https://commons.wikimedia.org/wiki/File:History_of_Hudson_County_and_of_the_Old_Village_of_Bergen_0068.png
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/10995814/photo-image-medicine-vintage-abstract
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5903899/photo-image-book-public-domain-wood
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5921379/photo-image-public-domain-student-woman
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6111435/photo-image-phone-public-domain-logo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5906843/photo-image-book-public-domain-glasses
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6112620/photo-image-instagram-iphone-phone
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6112294/photo-image-phone-public-domain-logo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6113296/photo-image-phone-public-domain-logo
+- National Park Service | CC0 1.0 | https://www.rawpixel.com/image/3312490/free-photo-image-phone-landscape-lake-mcdonald-tripod-smartphone
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6113522/photo-image-phone-public-domain-logo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6113533/photo-image-iphone-phone-public-domain
+- Matt Bango | CC0 1.0 | https://stocksnap.io/photo/person-smartphone-FXRFRU7UJX
+- Jakub Kapusnak | CC0 1.0 | https://www.rawpixel.com/image/447545/free-photo-image-smartphone-man-food
+- Richard Eriksson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Andrea_Horwath%27s_Office_at_the_Ontario_Legislature.jpg
+- ONTARIO. LEGISLATIVE ASSEMBLY | No restrictions | https://commons.wikimedia.org/wiki/File:Ontario_Sessional_Papers,_1918,_No.47-49_(1918)_(14790020353).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Ontario_Sessional_Papers,_1904,_No.27-32_(1904)_(14801579103).jpg
+- veggiefrog from Toronto, Canada | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ontario_Legislature_(3600088721).jpg
+- ONTARIO. LEGISLATIVE ASSEMBLY | No restrictions | https://commons.wikimedia.org/wiki/File:Ontario_Sessional_Papers,_1913,_No.49-113_(1913)_(14781147445).jpg
+- Andrew Rivett from Toronto, Canada | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ontario_Legislative_Building_West_Wing.jpg
+- National Photo Company | Public domain | https://commons.wikimedia.org/wiki/File:Ontario_Legislature_LOC_npcc_18546u.jpg
+- abdallahh from Montréal, Canada | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ontario_Legislature_(5625475571).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Queen%27s_Park,_the_Provincial_Legislature,_Toronto_(I0001327).tif
+- Jakob (TheLoyalOrder) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Polling_booth_sign_outside_Hastings_District_Council_building,_September_2025.jpg
+- NikosLikomitros | CC0 | https://commons.wikimedia.org/wiki/File:Greek_legislative_election,_2023_-_polling_booth.jpg
+- Peabody Awards | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Vernon_Chatman,_Louis_C.K,_Blair_Breard_and_Dave_Becky,_May_2013_(2).jpg
+- Chic Bee | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Some_People_With_Severe_Depression_-_People_With_Mental_Illnesses_Who_Enrich_Or_Have_Enriched_Our_Lives_(22741192277).jpg
+- Peabody Awards, PHOTO CREDIT: ANDERS KRUSBERG / PEABODY AWARDS | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:E._Culpepper_Clark_and_Louis_C.K.,_May_2013.jpg
+- ...some guy aka Flowizm | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Louis_CK_explaining.jpg
+- Spc. Elayseah Woodard-Hinton | Public domain | https://commons.wikimedia.org/wiki/File:Stars_visit_Camp_Arifjan_DVIDS137123.jpg
+- Peabody Awards | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Louis_C.K,_Vernon_Chatman,_Blair_Breard_and_Dave_Becky,_May_2013_(2).jpg
+- Kristin Hardwick | CC0 1.0 | https://stocksnap.io/photo/recording-studio-1KWAKXJW1J
+- Kristin Hardwick | CC0 1.0 | https://stocksnap.io/photo/recording-studio-YA3HZPUFYL
+- Kristin Hardwick | CC0 1.0 | https://stocksnap.io/photo/recording-studio-NJCWWNF3FM
+- Candace McDaniel | CC0 1.0 | https://stocksnap.io/photo/recording-studio-QAHLFKE8GR
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5905331/photo-image-public-domain-shape-sea
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6034916/photo-image-public-domain-shape-sea
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5911962/image-public-domain-shape-sea
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6034913/photo-image-public-domain-shape-sea
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3286040/free-photo-image-singing-podcast-studio-record
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5904919/photo-image-light-public-domain-shape
+- Kristin Hardwick | CC0 1.0 | https://stocksnap.io/photo/man-work-K1MYNSLEL2
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6033445/broadcast-room-free-public-domain-cc0-photo
+- Kristin Hardwick | CC0 1.0 | https://stocksnap.io/photo/recording-studio-RWVETLWYA7
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5964306/free-public-domain-cc0-photo
+- Miiruuku | CC0 1.0 | https://www.rawpixel.com/image/10781267/png-paper-cartoon
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5942102/free-public-domain-cc0-photo
+- Fanny (Appleton) Longfellow (1817-1861) | Public domain | https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_14_August_1841_(a0c10ebc-f352-43d5-b5e6-65b61639ed8d).jpg
+- Fanny (Appleton) Longfellow (1817-1861) | Public domain | https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_14_August_1841_(30e5589d-c5ae-4709-8d5f-2c3c569e0d49).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Atlantic_Ooze_2,500_fathoms_G150,_1033372.jpg
+- Fanny (Appleton) Longfellow (1817-1861) | Public domain | https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_14_August_1841_(58522b90-938c-42c6-8b7f-0c8563bff405).jpg
+- Fanny (Appleton) Longfellow (1817-1861) | Public domain | https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_14_August_1841_(16cd8e22-5bef-424e-b7a0-6eba4c55b888).jpg
+- Elias Olcott Beaman / James Fennemore / John Karl Hillers | Public domain | https://commons.wikimedia.org/wiki/File:Colorado_River._Cataract_Canyon,_side_canyon._The_very_small_figure_of_a_man_is_in_the_middle_-_NARA_-_517967.tif
+- Fanny (Appleton) Longfellow (1817-1861) | Public domain | https://commons.wikimedia.org/wiki/File:Frances_(Appleton)_Longfellow_to_Emmeline_(Austin)_Wadsworth,_14_August_1841_(04a9981c-f88d-4856-9a55-301ee8275f44).jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6817388/png-sticker-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6840322/photo-image-people-art-vintage
+- Constitutional Convention | Public domain | https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg
+- Berthold Werner | Public domain | https://commons.wikimedia.org/wiki/File:Revueflex_ac_1_BW_1.JPG
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/13957953/image-paper-frame-book
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/13959740/image-paper-book-public-domain
+- Jacobus Wendel | CC0 1.0 | https://www.rijksmuseum.nl/en/collection/RP-P-OB-86.811
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5913465/image-background-paper-book
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Historical_sketch_book_and_guide_to_New_Orleans_and_environs,_with_map_-_illustrated_with_many_original_engravings,_and_containing_exhaustive_accounts_of_the_traditions,_historical_legends,_and_(14782003455).jpg
+- SrbskýKatolík | Public domain | https://commons.wikimedia.org/wiki/File:Historical_Document_Serbian_Cyrillic_Script_Serbian_Language_pages_Matija_Divkovic.png
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Bell_telephone_magazine_(1938)_(14756239505).jpg
+- W. C. Brigham, Jr. | Public domain | https://commons.wikimedia.org/wiki/File:Mystery_Magazine_no._104_March_1,_1922.jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_Boston_Cooking_School_magazine_of_culinary_science_and_domestic_economics_(1908)_(14766471572).jpg
+- Walter M. Baumhofer | Public domain | https://commons.wikimedia.org/wiki/File:Under_Fire_Magazine_(November_1928).jpg
+- Earle K. Bergey | Public domain | https://commons.wikimedia.org/wiki/File:Pep_Stories_no._132.jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Bell_telephone_magazine_(1938)_(14569587669).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
