@@ -1,0 +1,132 @@
+# Image credits - Brown Mountain Lights: अमेरिकी पहाड़ों की वो रहस्यमयी रोशनी [Mystery Files]
+
+- Thomson200 | CC0 | https://commons.wikimedia.org/wiki/File:Brown_Mountain,_North_Carolina_viewed_from_Beacon_Heights,_October_2016.jpg
+- Fluxblocker | Public domain | https://commons.wikimedia.org/wiki/File:Table_Rock,_Wiseman%27s_View.JPG
+- George R. Mansfield (1922, republished 1971) | Public domain | https://commons.wikimedia.org/wiki/File:Mansfield_Figure_1.png
+- NASA | public domain | images.nasa.gov
+- Thomas Nast | CC0 | https://www.metmuseum.org/art/collection/search/429272 (The Met)
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5953384/free-public-domain-cc0-photo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5964387/free-public-domain-cc0-photo
+- U.S. Forest Service (source) | CC0 1.0 | https://www.rawpixel.com/image/4026831/photo-image-light-smoke-fire
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5942255/free-public-domain-cc0-photo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5964266/free-public-domain-cc0-photo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3302948/free-photo-image-bosque-monte-isola-niebla
+- ESO/C. Malin | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cosmic_Fireball_Falling_Over_ALMA.jpg
+- Carlo Naya | CC0 | https://www.metmuseum.org/art/collection/search/270389 (The Met)
+- Currier & Ives | CC0 | https://www.metmuseum.org/art/collection/search/662059 (The Met)
+- Kobayashi Kiyochika | CC0 | https://www.metmuseum.org/art/collection/search/73579 (The Met)
+- Robert Charles Dudley | CC0 | https://www.metmuseum.org/art/collection/search/436225 (The Met)
+- Honoré Daumier | CC0 | https://www.metmuseum.org/art/collection/search/757132 (The Met)
+- Brucewaters | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Sherbrooke_Total_Solar_Eclipse_in_2024_v4.jpg
+- Anthony Quintano from Mount Laurel, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_Annular_Solar_Eclipse_(51239095574).jpg
+- Phoenixon013 | CC0 | https://commons.wikimedia.org/wiki/File:Solar_Eclipse_82%25.jpg
+- A5678 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:2024_Solar_Eclipse_Totality_in_Derby,_VT.jpg
+- Gravy59 | CC0 | https://commons.wikimedia.org/wiki/File:Total_Solar_Eclipse_8_Apr_2024.jpg
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/4022447/photo-image-person-public-domain
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/264527 (The Met)
+- Louis François Cassas | CC0 | https://www.metmuseum.org/art/collection/search/622952 (The Met)
+- S. Schuller | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/y8ykwz53 (Wellcome Collection)
+- Kevin Mackenzie, University of Aberdeen | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/sr5wgd5n (Wellcome Collection)
+- Jules Férat | Public Domain Mark | https://wellcomecollection.org/works/vyxpf43k (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/k3mqy4ky (Wellcome Collection)
+- George Cruikshank | Public Domain Mark | https://wellcomecollection.org/works/ewzjdwps (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/j773v7k5 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/wmn3dyy6 (Wellcome Collection)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/42347 (The Met)
+- Carleton E. Watkins | CC0 | https://www.metmuseum.org/art/collection/search/732761 (The Met)
+- Cheng Zhengkui | CC0 | https://www.metmuseum.org/art/collection/search/36072 (The Met)
+- Daniel Huntington | CC0 | https://www.metmuseum.org/art/collection/search/16139 (The Met)
+- Samuel Palmer | CC0 | https://www.metmuseum.org/art/collection/search/362629 (The Met)
+- John Frederick Kensett | CC0 | https://www.metmuseum.org/art/collection/search/11310 (The Met)
+- Samuel Palmer | CC0 | https://www.metmuseum.org/art/collection/search/362471 (The Met)
+- Artyom Svetlov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Moscow_Lubyanka_Building_2024-12_1733591497.webp
+- Jalal Volker | Public domain | https://commons.wikimedia.org/wiki/File:Archives_and_the_port.jpg
+- Kvetinka48 | CC0 | https://commons.wikimedia.org/wiki/File:Strakonice_St%C3%A1tn%C3%AD_okresn%C3%AD_archiv.jpg
+- Artyom Svetlov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Moscow_Lubyanka_Building_2024-12_1733591465.webp
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/utf75z3r (Wellcome Collection)
+- Utagawa Kunisada | Public Domain Mark | https://wellcomecollection.org/works/kxqjnr9w (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/r8hzqxqb (Wellcome Collection)
+- Eden, Janine and Jim from New York City | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Full_Moon_Over_East_11th_Street_(51614601515).jpg
+- McKay Savage from London, UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sweden_-_Stockholm_36_-_full_moon_over_the_city_(6943506838).jpg
+- John Robert McPherson | CC0 | https://commons.wikimedia.org/wiki/File:Full_moon_rising_under_shelf_cloud_at_Sandgate_Pier_Shorncliffe_IMGP2997.jpg
+- John Robert McPherson | CC0 | https://commons.wikimedia.org/wiki/File:Full_moon_rising_under_shelf_cloud_at_Sandgate_Pier_Shorncliffe_P1210650.jpg
+- Frederic Edwin Church | Public domain | https://commons.wikimedia.org/wiki/File:Drawing,_Full_Moon,_Clouds,_1860s_(CH_18190755).jpg
+- ESO/S. Guisard | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Lagoon_Nebula_(ESO).jpg
+- Nick Wright (UCL) resp. Nwright6302 on behalf of the IPHAS collaboration. | Public domain | https://commons.wikimedia.org/wiki/File:Rosette_nebula_s.jpg
+- NASA, ESA, CSA, STScI, Webb ERO Production Team | Public domain | https://commons.wikimedia.org/wiki/File:Tarantula_Nebula_by_JWST.jpg
+- Shen Zhou | CC0 | https://www.metmuseum.org/art/collection/search/49549 (The Met)
+- Xia Gui | CC0 | https://www.metmuseum.org/art/collection/search/36005 (The Met)
+- Anonymous | CC0 | https://www.metmuseum.org/art/collection/search/403403 (The Met)
+- Kobayashi Kiyochika | CC0 | https://www.metmuseum.org/art/collection/search/712976 (The Met)
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_10.jpg
+- Balon Greyjoy | CC0 | https://commons.wikimedia.org/wiki/File:20180512_F-16_Demonstration_Dyess_AFB_Air_Show_2018_34.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_McDonnell_Douglas_F-15C_Eagle_fighter_plane_4.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_McDonnell_Aircraft_F-101B_Voodoo_interceptor-fighter_plane_4_(43196018875).jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_McDonnell_Aircraft_F-101B_Voodoo_interceptor-fighter_plane_2_(42293694380).jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6488672/png-sticker-vintage
+- James Gardiner | Public Domain Mark | https://wellcomecollection.org/works/zp73bsya (Wellcome Collection)
+- Wang Hui | CC0 | https://www.metmuseum.org/art/collection/search/49156 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/55158 (The Met)
+- Gu Yun | CC0 | https://www.metmuseum.org/art/collection/search/36174 (The Met)
+- Li Zai | CC0 | https://www.metmuseum.org/art/collection/search/48945 (The Met)
+- Ike no Taiga | CC0 | https://www.metmuseum.org/art/collection/search/897121 (The Met)
+- Joseph Mallord William Turner | CC0 | https://www.metmuseum.org/art/collection/search/343384 (The Met)
+- Shen Zhou | CC0 | https://www.metmuseum.org/art/collection/search/53602 (The Met)
+- Kaique Rocha | CC0 1.0 | https://stocksnap.io/photo/urban-city-2K2NF6GZRB
+- Joe deSousa | CC0 1.0 | https://stocksnap.io/photo/paris-aerial-WMH53WWA3J
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/55712 (The Met)
+- Mochizuki Gyokusen | CC0 | https://www.metmuseum.org/art/collection/search/816210 (The Met)
+- Ken Thomas | Public domain | https://commons.wikimedia.org/wiki/File:Wisemans_View-27527.jpg
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/s3rkhn4x (Wellcome Collection)
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/3800025/photo-image-vintage-retro
+- Hans Baldung (called Hans Baldung Grien) | CC0 | https://www.metmuseum.org/art/collection/search/336235 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/53691 (The Met)
+- Utagawa Kunisada | CC0 | https://www.metmuseum.org/art/collection/search/44979 (The Met)
+- 曾 成訓 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Night_skyline_of_Taichung_from_Provincial_Highway_74.jpg
+- Highway Patrol Images | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:RBT_night_Ops_-_Flickr_-_Highway_Patrol_Images.jpg
+- MeiOLA 2290 WMENSZ | CC0 | https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF_highway_express_%E4%BB%98%E8%B2%BB%E7%AB%99_toll_gate_night_June_2025_R12S_01.jpg
+- Thebrowniris | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Gangtok_NH_31A_by_the_night..jpg
+- Israel Sundseth kappuru | CC0 | https://commons.wikimedia.org/wiki/File:Highway_intersection_at_night-time_(Unsplash).jpg
+- Zachary Crespin | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Divided_highway_stop_sign-1120473.jpg
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/65122 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/250939 (The Met)
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6431101/png-sticker-public-domain
+- National Park Service | CC0 1.0 | https://www.rawpixel.com/image/4032745/photo-image-background-tree-woods
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5949695/free-public-domain-cc0-photo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/8812087/aircraft
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Pehr Hörberg | CC0 | https://www.metmuseum.org/art/collection/search/651672 (The Met)
+- Pierre Mignard | CC0 | https://www.metmuseum.org/art/collection/search/354278 (The Met)
+- Ludovicus Siceram | CC0 | https://www.metmuseum.org/art/collection/search/387686 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/811505 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/829836 (The Met)
+- First generation after Manaku and Nainsukh | CC0 | https://www.metmuseum.org/art/collection/search/37946 (The Met)
+- Agostino Veneziano (Agostino dei Musi) | CC0 | https://www.metmuseum.org/art/collection/search/342966 (The Met)
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3286003/free-photo-image-night-sky-telescope-astronomy
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Paul Jacob Naftel | CC0 | https://www.metmuseum.org/art/collection/search/857566 (The Met)
+- Maejima Sōyū | CC0 | https://www.metmuseum.org/art/collection/search/42342 (The Met)
+- Kushiro Unsen 釧雲泉 | CC0 | https://www.metmuseum.org/art/collection/search/853212 (The Met)
+- John Baptist Malchair | CC0 | https://www.metmuseum.org/art/collection/search/337874 (The Met)
+- Adrian Ludwig Richter | CC0 | https://www.metmuseum.org/art/collection/search/356181 (The Met)
+- Nizami | CC0 | https://www.metmuseum.org/art/collection/search/446605 (The Met)
+- Jukakudō Masakuni 壽鶴堂政国 | CC0 | https://www.metmuseum.org/art/collection/search/76559 (The Met)
+- Retired electrician | CC0 | https://commons.wikimedia.org/wiki/File:10cm_empty_tape_reel_(right)_and_18cm_reel_(left).jpg
+- Runner1616 | CC0 | https://commons.wikimedia.org/wiki/File:135_cassettes.jpg
+- Sammlung der Medien und Wissenschaft | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:8_mm_film_reel_and_canister.jpg
