@@ -1,0 +1,114 @@
+# Image credits - Roswell 1947: एलियन क्रैश का सच या सोची-समझी कहानी? (Roswell UFO)
+
+- Evan-Amos | CC0 | https://commons.wikimedia.org/wiki/File:Milky-Way-Simply-Caramel-Split.jpg
+- Benjamin Inouye | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Joshua_Tree_Milky_Way.jpg
+- NASA; uploaded by User:Dipankan001. | Public domain | https://commons.wikimedia.org/wiki/File:Firestorm_of_Star_Birth_in_Galaxy_Centaurus_A.jpg
+- NASA/JPL-Caltech/UCLA | Public domain | https://commons.wikimedia.org/wiki/File:Milky_way1.jpg
+- shankar s. from Dubai, united arab emirates | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ring_Necked_Dove_(7513685838).jpg
+- Alexander Kachkaev | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Komsomolskaya_square_as_seen_from_Leningradskaya_hotel_in_winter_(2014)_-_%D0%9D%D0%BE%D1%87%D0%BD%D0%BE%D0%B9_%D0%B2%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9A%D0%BE%D0%BC%D1%81%D0%BE%D0%BC%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D1%83%D1%8E_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%B8%D0%B7_%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D1%86%D1%8B_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_(2014)_-_panoramio.jpg
+- shankar s. from Dubai, united arab emirates | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ring_necked_dove_(8455389308).jpg
+- Camera Operator: Don S. Montgomery, USN (ret.) | Public domain | https://commons.wikimedia.org/wiki/File:P-3C_cockpit_DN-ST-86-05938.JPEG
+- flightlog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2013_03.jpg
+- flightlog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2013_05.jpg
+- flightlog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2014_02.jpg
+- U.S. Air Force/Ken LaRock | Public domain | https://commons.wikimedia.org/wiki/File:Cockpit_of_NC16817_Fairchild_Model_24-C8F_(160331-F-IO108-027).jpg
+- Marbot, Alfred de., David, Gustave, 1824-1891. | Public Domain Mark | https://wellcomecollection.org/works/nbtep94w (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/n7tcjca9 (Wellcome Collection)
+- Cox, A., Charles Joseph Staniland | Public Domain Mark | https://wellcomecollection.org/works/ghbmqx4s (Wellcome Collection)
+- Taylor, J. E. (John Edmund), active 1860-1885 | Public Domain Mark | https://wellcomecollection.org/works/wjm4tyc8 (Wellcome Collection)
+- Harold Piffard | Public Domain Mark | https://wellcomecollection.org/works/mjv54n5r (Wellcome Collection)
+- Dietrich Monten | Public Domain Mark | https://wellcomecollection.org/works/fwbx2jup (Wellcome Collection)
+- Marbot, Alfred de., David, Gustave, 1824-1891. | Public Domain Mark | https://wellcomecollection.org/works/pqfkh2mv (Wellcome Collection)
+- Gostiaux, G., 1838- | Public Domain Mark | https://wellcomecollection.org/works/jpsvehb7 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/prmuh8d9 (Wellcome Collection)
+- Marbot, Alfred de., David, Gustave, 1824-1891. | Public Domain Mark | https://wellcomecollection.org/works/pqfkh2mv (Wellcome Collection)
+- Edward Topham, Matthew Darly | Public Domain Mark | https://wellcomecollection.org/works/hwj3zecj (Wellcome Collection)
+- ESO/Gerhard Hüdepohl | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Thunderbolts_and_lightning.jpg
+- National Park Service | CC0 1.0 | https://www.rawpixel.com/image/8729985/photo-image-plant-sunset-tree
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/8752603/photo-image-clouds-public-domain-lightning
+- Andreas Vesalius | Public Domain Mark | https://wellcomecollection.org/works/d3shj9wz (Wellcome Collection)
+- Charles Landseer | Public Domain Mark | https://wellcomecollection.org/works/jvv6vvrz (Wellcome Collection)
+- Andreas Vesalius | Public Domain Mark | https://wellcomecollection.org/works/d3shj9wz (Wellcome Collection)
+- Charles Landseer | Public Domain Mark | https://wellcomecollection.org/works/jvv6vvrz (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Huastec artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/310589 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/751524 (The Met)
+- Sahibdin | CC0 | https://www.metmuseum.org/art/collection/search/38027 (The Met)
+- Rembrandt (Rembrandt van Rijn) | CC0 | https://www.metmuseum.org/art/collection/search/354629 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/42493 (The Met)
+- G. O. Brown | CC0 | https://www.metmuseum.org/art/collection/search/306596 (The Met)
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Spring_Street_looking_north_from_6th_Street,_downtown_Los_Angeles,_1915_(CHS-2119).jpg
+- Kevin Mackenzie, University of Aberdeen | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/ggjttbgz (Wellcome Collection)
+- Robert Hooke, Richard Waller | Public Domain Mark | https://wellcomecollection.org/works/xxggvyj3 (Wellcome Collection)
+- Sir George Wharton, 1st Baronet, John Gadbury | Public Domain Mark | https://wellcomecollection.org/works/semkfh5k (Wellcome Collection)
+- Holst, Nancy | Public domain | https://commons.wikimedia.org/wiki/File:Central_first-floor_room_of_northwest_wing,_looking_through_entry_to_northwestern_room._note_crack_in_ceiling_showing_location_of_summer_beam._-_Scheetz_Farm,_House,_7161_Camp_Hill_HABS_PA-6666-A-15.tif
+- Holst, Nancy, creator | Public domain | https://commons.wikimedia.org/wiki/File:Southeast_room_of_northwest_wing_(now_accessed_only_from_Federal_addition,_to_left);_looking_towards_front_of_house;_window_frame_unaltered_from_original_house._-_Scheetz_Farm,_House_HABS_PA-6666-A-11.tif
+- Holst, Nancy, creator | Public domain | https://commons.wikimedia.org/wiki/File:Southeast_gable._Looking_northwest._Note_extension_to_rear_of_two-story_block._-_Scheetz_Farm,_House,_7161_Camp_Hill_Road,_Fort_Washington,_Montgomery_County,_PA_HABS_PA-6666-A-2.tif
+- Holst, Nancy, creator | Public domain | https://commons.wikimedia.org/wiki/File:LOOKING_NORTH_ALONG_THE_DRIVEWAY_OF_THE_SCHEETZ_PROPERTY_SHOWING_SOUTHWEST_AND_SOUTHEAST_ELEVATIONS_OF_SCHEETZ_HOUSE;_BUTTONWOOD_TREE_TO_LEFT_STOOD_AT_ONE_CORNER_OF_THE_MILL_(BURNED_HABS_PA-6666-1.tif
+- Holst, Nancy, creator | Public domain | https://commons.wikimedia.org/wiki/File:Northwestern_room_of_northwest_wing_looking_northeast_towards_rear_wall_showing_entrances_to_one_story_additions._-_Scheetz_Farm,_House,_7161_Camp_Hill_Road,_Fort_Washington,_HABS_PA-6666-A-18.tif
+- Holst, Nancy | Public domain | https://commons.wikimedia.org/wiki/File:Front_first-floor_room_of_Federal_addition_looking_northwest_through_passage._-_Scheetz_Farm,_House,_7161_Camp_Hill_Road,_Fort_Washington,_Montgomery_County,_PA_HABS_PA-6666-A-9.tif
+- Holst, Nancy, creator | Public domain | https://commons.wikimedia.org/wiki/File:Side_passage_of_Federal_addition,_looking_northeast_towards_rear_of_house;_rear_kitchen_visible_through_doorway._-_Scheetz_Farm,_House,_7161_Camp_Hill_Road,_Fort_Washington,_HABS_PA-6666-A-8.tif
+- Santa Monica Mountains National Recreation Area | Public domain | https://commons.wikimedia.org/wiki/File:Night_Sky_-_Paramount_Ranch_(29510709816).jpg
+- Santa Monica Mountains National Recreation Area | Public domain | https://commons.wikimedia.org/wiki/File:Dark_Night_Sky_Festival_2025_(54813183282).jpg
+- Santa Monica Mountains National Recreation Area | Public domain | https://commons.wikimedia.org/wiki/File:Dark_Night_Sky_Festival_2025_(54932555010).jpg
+- John Thomson | Public domain | https://commons.wikimedia.org/wiki/File:1814_Thomson_Map_of_the_Atlantic_Ocean_-_Geographicus_-_Atlantic-t-1814.jpg
+- Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center | Public domain | https://commons.wikimedia.org/wiki/File:ISS049-E-33773_-_View_of_The_Bahamas.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:STS004-41-1206_-_Clouds_and_Open_Ocean_near_the_Bahamas.jpg
+- David Broad | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Passing_over_the_west_shoreline_of_Andros_Island,_The_Bahamas_-_panoramio_(1).jpg
+- MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:The_Beautiful_and_Blue_Bass_Strait_(MODIS_2021-12-01).jpg
+- David Broad | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bermuda,_wreck_of_HMS_Vixen_-_panoramio.jpg
+- Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center | Public domain | https://commons.wikimedia.org/wiki/File:ISS049-E-33774_-_View_of_The_Bahamas.jpg
+- David Broad | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Exumas_Island,_The_Bahamas_-_panoramio.jpg
+- David Broad | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bermuda_waypoint_on_the_horizon_-_turn_right_here_for_the_Antilles_-_panoramio.jpg
+- Maya artist | CC0 | https://www.metmuseum.org/art/collection/search/313256 (The Met)
+- Nathaniel Low | CC0 | https://www.metmuseum.org/art/collection/search/889523 (The Met)
+- Boston & Sandwich Glass Company | CC0 | https://www.metmuseum.org/art/collection/search/5773 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Juskteez Vu | CC0 1.0 | https://stocksnap.io/photo/night-stars-E77EB36FC4
+- Dino Reichmuth | CC0 1.0 | https://stocksnap.io/photo/stars-galaxy-0V5X4BLBVW
+- Stefan Stefancik | CC0 1.0 | https://stocksnap.io/photo/guy-man-S4LYSG83OB
+- Federico Bottos | CC0 1.0 | https://stocksnap.io/photo/nature-night-H77GIQPPSM
+- eberhard grossgasteiger | CC0 1.0 | https://stocksnap.io/photo/sky-stars-QKLA2F9TKK
+- Ales Krivec | CC0 1.0 | https://stocksnap.io/photo/landscape-nature-937M2QYPQP
+- Giovanni Battista Falda | CC0 | https://www.metmuseum.org/art/collection/search/702008 (The Met)
+- Carel Allard | CC0 | https://www.metmuseum.org/art/collection/search/735052 (The Met)
+- Isaac de Moucheron | CC0 | https://www.metmuseum.org/art/collection/search/347552 (The Met)
+- Adam Perelle | CC0 | https://www.metmuseum.org/art/collection/search/399250 (The Met)
+- Adam Perelle | CC0 | https://www.metmuseum.org/art/collection/search/360438 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6831373/photo-image-art-microphone-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6855807/photo-image-people-art-microphone
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6857222/photo-image-people-art-microphone
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6831411/photo-image-art-microphone-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6736222/image-people-art-microphone
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6831516/radio-studio-group-broadcasting-dramatized-news-the-matson-photo-service
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6831520/photo-image-art-microphone-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6831366/radio-studio-se-corner-large-room-the-matson-photo-service
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
