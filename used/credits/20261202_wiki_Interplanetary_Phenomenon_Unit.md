@@ -1,0 +1,141 @@
+# Image credits - 1947 से 2023: क्या सरकारें UFO का सच छिपा रही हैं? (UFO Case)
+
+- John Hamilton Mortimer (1740 - 1779) – Artist (British) Born in Eastbourne. Died in Covent Garden. Details on Google Art | Public domain | https://commons.wikimedia.org/wiki/File:John_Hamilton_Mortimer_-_Death_on_a_Pale_Horse_-_Google_Art_Project_(cropped).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:TopOregonOfficialsMissing-471029.jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:North_American_B-25_Mitchell_(51647893664).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:North_American_B-25_Mitchell_(51647240416).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:North_American_B-25_Mitchell_(51646407357).jpg
+- Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Assembling_B-25_bombers_at_North_American_Aviation,_Kansas_City,_Kansas.jpg
+- Dustin M. Ramsey, aka Kralizec! at en.wikipedia | Attribution | https://commons.wikimedia.org/wiki/File:B-25_Mitchell_%27Yankee_Warrior%27_at_Ohio%27s_Wood_County_Airport.jpg
+- U.S. Military | Public domain | https://commons.wikimedia.org/wiki/File:North_American_B-25_Mitchell_3-view_line_drawing.png
+- Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Punching_rivet_holes_in_a_frame_member_for_a_B-25_bomber,_the_plant_of_North_American_Aviation,_Inc,_Calif.jpg
+- Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994 | Public domain | https://commons.wikimedia.org/wiki/File:A_restored_B-25_Mitchell_bomber_aircraft_takes_off_from_the_deck_of_the_aircraft_carrier_USS_RANGER_(CV-61)_off_the_coast_of_California._It_and_another_B-25_will_be_launched_in_a_re_-_DPLA_-_28386fa1d3ef742360042b3d93d5c00c.jpeg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:North_American_B-25_Mitchell_(51646406927).jpg
+- Camera Operator: PHCM TERRY MITCHELL | Public domain | https://commons.wikimedia.org/wiki/File:USS_Ranger_(CV-61)_B-25_Mitchell_Doolittle_reenactment.jpg
+- Viljo Pietinen | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Nainen_ja_mies_ty%C3%B6skentelev%C3%A4t_painokoneen_%C3%A4%C3%A4rell%C3%A4_1944_(HK19670603-49796).tif
+- Eustace Mullins | Public domain | https://commons.wikimedia.org/wiki/File:A_Rabbi_Speaks!_Foretells_Gentile_Doom.jpg
+- RKO Pictures. No photographer is credited; still photographer Ned Scott was among those who were part of the film crew. | Public domain | https://commons.wikimedia.org/wiki/File:Welles_It%27s_All_True.jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Pre-war_Turkish_adminstrative_districts_comprised_in_Syria_and_Palestine_(FL36381647_3432142).jpg
+- Charles Alston | Public domain | https://commons.wikimedia.org/wiki/File:%22STILL_A_WEAPON_FOR_FREEDOM%22_-_NARA_-_535601.jpg
+- State Government Photographer | CC0 | https://commons.wikimedia.org/wiki/File:Girls_on_Printing_Press_at_School_of_Arts(GN08940).jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Amazing_Stories_Quarterly_1930_Fall_cover.jpg
+- Joseph Wirt Tillotson | Public domain | https://commons.wikimedia.org/wiki/File:Amazing_stories_193905.jpg
+- Frank R. Paul | Public domain | https://commons.wikimedia.org/wiki/File:Amazing_Stories_April_1926.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Amazing_Stories_Quarterly_1930_Spring_cover.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Amazing_Stories_Quarterly_1930_Winter_cover.jpg
+- J.R. Smith | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/t4742e3b (Wellcome Collection)
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6041217/biplane-free-public-domain-cc0-photo
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6029544/plane-free-public-domain-cc0-photo
+- Stephen Rahn | CC0 1.0 | https://stocksnap.io/photo/war-airplane-W4CSE2AI2Q
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/12145171/image-person-art-sky
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/12170395/image-person-art-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/12170654/windmill-propellers-dumas-texas-russell-lee
+- britishlibrary | CC0 1.0 | https://www.rawpixel.com/image/573444/propellers-vintage-style
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3287215/free-photo-image-aircraft-airliner-airplane
+- Travis Soule | CC0 1.0 | https://stocksnap.io/photo/old-airplane-DYZABLYIHT
+- War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured R | Public domain | https://commons.wikimedia.org/wiki/File:KU-3402_-_DPLA_-_49b90055812d65d6a09a3fdf23a7af33_(page_5).jpg
+- War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured R | Public domain | https://commons.wikimedia.org/wiki/File:KU-3402_-_DPLA_-_49b90055812d65d6a09a3fdf23a7af33_(page_7).jpg
+- FOTO:Fortepan — ID 12446: Adományozó/Donor: Unknown. | Public domain | https://commons.wikimedia.org/wiki/File:Hospitality,_restaurant,_restaurant,_label,_man,_suit_Fortepan_12446.jpg
+- FOTO:Fortepan — ID 75916: Adományozó/Donor: Péchy László. archive copy at the Wayback Machine | Public domain | https://commons.wikimedia.org/wiki/File:Double_portrait,_man,_woman,_fashion,_studio,_arm_chair,_lady,_suit,_moustache_Fortepan_75916.jpg
+- FOTO:Fortepan — ID 2647: Adományozó/Donor: Unknown. | Public domain | https://commons.wikimedia.org/wiki/File:Tableau,_man,_women,_kids,_bathing_suit,_summer,_smile,_shore_Fortepan_2647.jpg
+- FOTO:Fortepan — ID 11862: Adományozó/Donor: Unknown. archive copy at the Wayback Machine | Public domain | https://commons.wikimedia.org/wiki/File:Beach,_bathing_suit,_tableau,_man,_woman,_summer_Fortepan_11862.jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Portrait_of_an_unidentified_man,_with_parted_hair,_standing_in_a_suit_with_a_bowtie_(I0024804).tiff
+- F.G. Blackman, Photographer, Defiance, Ohio | No restrictions | https://commons.wikimedia.org/wiki/File:Young_man_in_a_suit_-_DPLA_-_0ee73de89221928cd9cd4dbbd52ff613_(page_1).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photograph_of_a_man_standing_on_a_lawn_wearing_a_suit_(I0056876).tif
+- FOTO:Fortepan — ID 4467: Adományozó/Donor: Unknown. archive copy at the Wayback Machine | Public domain | https://commons.wikimedia.org/wiki/File:Tableau,_women,_man,_family,_lady,_costume,_bun,_suit_Fortepan_4467.jpg
+- Frank Scholten | Public domain | https://commons.wikimedia.org/wiki/File:Man_in_beekeeper%27s_suit,_NINO_F_Scholten_photographic_print_07_150.tiff
+- Olu Eletu | CC0 1.0 | https://stocksnap.io/photo/man-suit-OIO01RKMXU
+- U.S. Naval Academy | CC0 1.0 | https://www.rawpixel.com/image/3394787/free-photo-image-apparel-badge-black-and-white
+- Marcin Wichary | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sony_LV-1901D_(1975)_19%22_Trinitron_Television_integrated_with_first_Betamax_recorder_SL-6200_X-1,_MoMI.jpg
+- Apdency | Public domain | https://commons.wikimedia.org/wiki/File:Television_dumped.jpg
+- 155LA3 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:%D0%9112_%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B_%D0%BA%D0%BE%D0%BD%D0%B4%D0%B5%D0%BD%D1%81%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2,_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4_%D0%9C%D0%BE%D1%82%D0%BE%D1%80_(%D0%A2%D0%B0%D1%80%D0%B0%D1%89%D0%B0)_07.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Lockheed_SR-71_Blackbird_strategic_reconnaissance_plane_24.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Boeing_B-52D_Stratofortress_bomber_plane_5_(44202699021).jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Lockheed_SR-71_Blackbird_strategic_reconnaissance_plane_4.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Boeing_B-52D_Stratofortress_bomber_plane_6_(44202699911).jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Boeing_B-52D_Stratofortress_bomber_plane_8_(44202699681).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:APS-95_AEW_Radar_-_53817371033.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Lockheed_SR-71_Blackbird_strategic_reconnaissance_plane_7.jpg
+- James St. John | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:United_States_Air_Force_-_Boeing_B-52D_Stratofortress_bomber_plane_2_(30335419768).jpg
+- Joe Haupt | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Vintage_Sony_Reel-To-Reel_Portable_Tape_Recorder,_Model_TC-211,_AC_Operation_Only,_Made_In_Japan,_Circa_1960s_(32061047370).jpg
+- ESO/H. Carrasco | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cerro_Armazones_at_night_(armazones-2-s).jpg
+- ESO/S. Brunier | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Sun,_Moon_and_Telescopes_above_the_Desert_(ESO).jpg
+- ESO/B. Tafreshi (twanight.org) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Night_over_the_Atacama_(uhd_img_1312pv1c1-cc).tiff
+- ESO/Y. Beletsky | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:An_Emu_in_the_Sky_over_Paranal.jpg
+- R. Wesson/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Atacama_desert_(wesson-9804_proc).tiff
+- BLMArizona | Public domain | https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26093966604).jpg
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cerro_Armazones_at_night_(armazones-2-v01).jpg
+- P. Horálek/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_stop_to_enjoy_the_Chilean_sky_(150123-24_atacama_fullfr_cc).jpg
+- Arthur Wesley Dow | CC0 | https://www.metmuseum.org/art/collection/search/711557 (The Met)
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/37362 (The Met)
+- Unknown author | BY 4.0 | https://collections.museumsvictoria.com.au/items/266230
+- Unknown author,Photographer: Museums Victoria | BY 4.0 | https://collections.museumsvictoria.com.au/items/266230
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Kobayashi Kiyochika | CC0 | https://www.metmuseum.org/art/collection/search/73581 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/8906907/image-texture-arts-vintage
+- National Guard of the United States | CC0 1.0 | https://www.rawpixel.com/image/4031828/photo-image-woods-person-fire
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6112099/photo-image-light-public-domain-blue
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- M. P. Hubbell | Public domain | https://commons.wikimedia.org/wiki/File:Hubbell%27s_Toledo_blue_book-_a_family_and_social_directory_of_Toledo_and_vicinity_1908_-_DPLA_-_64b89db6c93ed99d1d2f8a22a2936a76_(page_47).jpg
+- anonymous | CC0 | https://commons.wikimedia.org/wiki/File:Book_cover_with_overall_pattern_of_orange_and_blue_dots_Met_DP886773.jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:San_Francisco_blue_book_and_Pacific_Coast_elite_directory_(1890)_(14759261276).jpg
+- Alexander Jackson Davis | CC0 | https://commons.wikimedia.org/wiki/File:A._J._Davis,_Scrapbook_II_-Folio_P_or_%22Blue_Book%22-_MET_MM86518.jpg
+- Free Nature Stock | CC0 1.0 | https://stocksnap.io/photo/blue-night-DBUU6N5YUY
+- Michal Kulesza | CC0 1.0 | https://stocksnap.io/photo/stars-sky-5D50AWZ696
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Teasdale, Sara, 1884-1933 | No restrictions | https://commons.wikimedia.org/wiki/File:Williamina_Parrish%27s_copy_of_Sara_Teasdale%27s_Rivers_to_the_Sea,_1915_-_DPLA_-_c7e3ba0e5ec6cceacd80dd87bf8fd46c_(page_11).jpg
+- Illustrated London Daily News | Public domain | https://commons.wikimedia.org/wiki/File:Kalakaua%27s_Coronation_from_Illustrated_London_News,_1883_(PP-36-4-003).jpg
+- PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Stadtb%C3%BCcherei_Hof_2024024_HOF08876-HDR_000131.png
+- PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Stadtb%C3%BCcherei_Hof_2024024_HOF08816-HDR_000120.png
+- PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Stadtb%C3%BCcherei_Hof_2024024_HOF08828-HDR_000122.png
+- Teasdale, Sara, 1884-1933 | No restrictions | https://commons.wikimedia.org/wiki/File:Williamina_Parrish%27s_copy_of_Sara_Teasdale%27s_Rivers_to_the_Sea,_1915_-_DPLA_-_c7e3ba0e5ec6cceacd80dd87bf8fd46c_(page_28).jpg
+- Teasdale, Sara, 1884-1933 | No restrictions | https://commons.wikimedia.org/wiki/File:Williamina_Parrish%27s_copy_of_Sara_Teasdale%27s_Rivers_to_the_Sea,_1915_-_DPLA_-_c7e3ba0e5ec6cceacd80dd87bf8fd46c_(page_4).jpg
+- Teasdale, Sara, 1884-1933 | No restrictions | https://commons.wikimedia.org/wiki/File:Williamina_Parrish%27s_copy_of_Sara_Teasdale%27s_Rivers_to_the_Sea,_1915_-_DPLA_-_c7e3ba0e5ec6cceacd80dd87bf8fd46c_(page_6).jpg
+- PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Stadtb%C3%BCcherei_Hof_2024024_HOF08868-HDR_000129.png
+- PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Stadtb%C3%BCcherei_Hof_2024024_HOF08855-HDR_000126.png
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Coast_watch_(1979)_(20472133650).jpg
+- The National Guard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:National_Guard_(37175020794).jpg
+- The National Guard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Arkansas_National_Guard_(37175020514).jpg
+- The National Guard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:National_Guard_(37175027324).jpg
+- The National Guard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:National_Guard_(37175020074).jpg
+- U.S. Secretary of Defense | Public domain | https://commons.wikimedia.org/wiki/File:210210-D-BN624-0574_(50934697651).jpg
+- U.S. Secretary of Defense | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:230505-D-XI929-2031.jpg
+- The National Guard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:National_Guard_(37175027464).jpg
+- U.S. Secretary of Defense | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:190920-D-BN624-0289.jpg
+- Bharat Kambariya | CC0 1.0 | https://wordpress.org/photos/photo/306290c3e9/
+- BLM Oregon &amp; Washington | Public domain | https://commons.wikimedia.org/wiki/File:Sunset_at_Camp_(11423190503).jpg
+- BLM Oregon &amp; Washington | Public domain | https://commons.wikimedia.org/wiki/File:Sunset_at_Camp_(11423054744).jpg
+- BLM Oregon &amp; Washington | Public domain | https://commons.wikimedia.org/wiki/File:Sunset_Sky_(11422986105).jpg
+- blmcalifornia | Public domain | https://commons.wikimedia.org/wiki/File:Chemehuevi_Mountains_Wilderness_(53642225192).jpg
+- blmcalifornia | Public domain | https://commons.wikimedia.org/wiki/File:Chemehuevi_Mountains_Wilderness_(53643438129).jpg
+- H. Stockebrand/KPNO/NOIRLab/NSF/AURA | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Tucson_Twinkling_at_Twilight_(iotw2645a).jpg
+- BLM Oregon &amp; Washington | Public domain | https://commons.wikimedia.org/wiki/File:Sunset_at_Camp_(11423092344).jpg
+- Blow, Ben, 1868- | No restrictions | https://commons.wikimedia.org/wiki/File:California_highways;_a_descriptive_record_of_road_development_by_the_state_and_by_such_counties_as_have_paved_highways_(1920)_(14778388681).jpg
