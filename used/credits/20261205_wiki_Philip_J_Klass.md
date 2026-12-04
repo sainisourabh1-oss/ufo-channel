@@ -1,0 +1,128 @@
+# Image credits - UFOs का सबसे बड़ा दुश्मन: Philip J. Klass का रहस्य (UFO Skeptic)
+
+- Stefan Krasowski from New York, NY, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ukraine_Strategic_Missile_Forces_Museum_06_(13504087064).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:GMD_interceptor_missile_being_loaded_into_silo_ift13b-1.jpg
+- Photo by Sgt. Jack W. Carlson III | Public domain | https://commons.wikimedia.org/wiki/File:Ground-Based_Interceptor_Missile_Fort_Greely_2009.jpg
+- Mark Clagg | Public domain | https://commons.wikimedia.org/wiki/File:Titan_II_missile_silo.JPEG
+- foundin_a_attic | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Plok%C5%A1tin%C4%97_missile_base,_the_dome_covering_missile_silo,_2019.jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Minuteman_II_in_silo_1980.jpg
+- SSGT RONALD RUSH | Public domain | https://commons.wikimedia.org/wiki/File:Peacekeeper_in_silo_1987.jpg
+- foundin_a_attic | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Plok%C5%A1tin%C4%97_missile_base,_the_launch_silo,_2019.jpg
+- Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994 | Public domain | https://commons.wikimedia.org/wiki/File:Sergeant_(SGT)_Russell_Taft_opens_the_door_of_a_silo_to_perform_maintenance_on_the_missile_inside_during_Exercise_GLOBAL_SHIELD_%2784_-_DPLA_-_14c68357a51f8a19d84ff0b984950e7f.jpeg
+- DoD photo by: SSGT ANDY DUNAWAY | Public domain | https://commons.wikimedia.org/wiki/File:Peacekeeper_Missile_silo.jpg
+- NASA | public domain | images.nasa.gov
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa._Individuals_on_various_farms_in_the_Irwin_community._-_NARA_-_522433.jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Descriptive_catalog_of_vegetables_(1947)_(20258751183).jpg
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa...._Detailed_description,_Most_farms_have_home_gardens_and_people_here_produce_a_._._._-_NARA_-_522476.jpg
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa...._Detailed_description,_Alfalfa_hay_is_fed_to_beef_cattle_in_the_barnyard._-_NARA_-_522455.jpg
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa._Other_buildings_and_businesses_in_Irwin....The_farm_machinery_shop...is_doing_a_._._._-_NARA_-_522359.jpg
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa...._Detailed_description,_Shelling_corn_by_hand._-_NARA_-_522449.jpg
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa...._Grinding_feed_at_home._The_grinder,_a_new_and_very_efficient_machine,_is_run_._._._-_NARA_-_522447.jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:%22WAAC_Capt._Charity_Adams_of_Columbia,_NC,_who_was_commissioned_from_the_first_officer_candidate_class,_and_the_first_of_-_NARA_-_531334.jpg
+- Irving Rusinow | Public domain | https://commons.wikimedia.org/wiki/File:Shelby_County,_Iowa._This_is_the_interior_of_a_tenant_farmhouse_owned_by_one_of_the_big_insurance_co_._._._-_NARA_-_522375.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Lucas van Leyden | CC0 | https://www.metmuseum.org/art/collection/search/336248 (The Met)
+- Unidentified | CC0 | https://www.metmuseum.org/art/collection/search/853188 (The Met)
+- Franz Xavier Gegenreiner | CC0 | https://www.metmuseum.org/art/collection/search/199771 (The Met)
+- Jan Muller | CC0 | https://www.metmuseum.org/art/collection/search/374045 (The Met)
+- Rembrandt (Rembrandt van Rijn) | CC0 | https://www.metmuseum.org/art/collection/search/391967 (The Met)
+- Aert van der Neer | CC0 | https://www.metmuseum.org/art/collection/search/437192 (The Met)
+- Luca Giordano | CC0 | https://www.metmuseum.org/art/collection/search/436502 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- DLR German Aerospace Center | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Galileo_launch_on_Soyuz,_21_Oct_2011_(6266227357).jpg
+- Photo credit: NASA/Jerry Cannon | Public domain | https://commons.wikimedia.org/wiki/File:Clouds_of_smoke_around_the_323rd_Delta_rocket_on_launch_pad_17B.jpg
+- NASA Goddard Space Flight Center | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Launch_of_Talos_Terrier_Oriole_Nihka_sounding_rocket_VISIONS_from_Poker_Flat.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/310521 (The Met)
+- NASA | public domain | images.nasa.gov
+- Abraham Bosse | CC0 | https://www.metmuseum.org/art/collection/search/385707 (The Met)
+- Johannes Meursius | CC0 | https://www.metmuseum.org/art/collection/search/701569 (The Met)
+- Suzuki Harunobu | CC0 | https://www.metmuseum.org/art/collection/search/55365 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/446584 (The Met)
+- Kitagawa Utamaro | CC0 | https://www.metmuseum.org/art/collection/search/56794 (The Met)
+- William James Müller | CC0 | https://www.metmuseum.org/art/collection/search/914805 (The Met)
+- William Hogarth | CC0 | https://www.metmuseum.org/art/collection/search/403250 (The Met)
+- John Murphy | CC0 | https://www.metmuseum.org/art/collection/search/390724 (The Met)
+- Jules Breton | CC0 | https://www.metmuseum.org/art/collection/search/435773 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/56936 (The Met)
+- NASA | public domain | images.nasa.gov
+- Pablo Carlos Budassi | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_side_view_ENG.png
+- Brandon Ghany  / Horizon Productions SFL | CC0 | https://commons.wikimedia.org/wiki/File:Milky_Way_from_Simeon,_Virginia.png
+- NASA/JPL-Caltech/ESO/R. Hurt | Public domain | https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_Milky_Way.jpg
+- StarMatics | CC0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Galaxy_shot_on_Samsung_Galaxy_S26.jpg
+- Pablo Carlos Budassi | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Andromeda_sizes_and_distance_to_scale_annotated.jpg
+- NASA's Scientific Visualization Studio - eMITS/Scott Wiessinger, eMITS/Adriana Manrique Gutierrez, eMITS/Ashley Balzer | Public domain | https://commons.wikimedia.org/wiki/File:Milky_Way_Anatomy_(SVS14935).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- People magazine | Public domain | https://commons.wikimedia.org/wiki/File:Dulcie_Deamer,_1_April_1950_-_Flickr_-_State_Library_of_New_South_Wales_collection.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Costume_jewellery_1947_SLNSW_FL9445437.jpg
+- Australian Consolidated Press Archive | Public domain | https://commons.wikimedia.org/wiki/File:H._Miller_-_Broome_1952_SLNSW_FL19080327.jpg
+- Ivan Ive | Public domain | https://commons.wikimedia.org/wiki/File:R.S.P.C.A_mobile_clinic_SLNSW_FL9764077.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Portrait_for_Woman_magazine,_Sydney,_1952_slnsw.jpg
+- Charles Wakeford | Public domain | https://commons.wikimedia.org/wiki/File:Fashion_in_wartime_1942_SLNSW_FL18889525.jpg
+- Ivan Ive | Public domain | https://commons.wikimedia.org/wiki/File:Women%27s_shelter_1939_SLNSW_FL9606984.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Nancy_Wake_1951_SLNSW_FL18933588.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Tivoli_acrobats_at_the_beach,_Sydney_1950_slnsw.jpg
+- Australian Consolidated Press Archive | Public domain | https://commons.wikimedia.org/wiki/File:Australian_Kangaroos_1952_SLNSW_FL16030056.jpg
+- Robert Rice | Public domain | https://commons.wikimedia.org/wiki/File:Police_raid_Sydney_1949_SLNSW_FL691260.jpg
+- Ray Wolfe | Public domain | https://commons.wikimedia.org/wiki/File:Police_station,_Pyrmont,_1949_slnsw.jpg
+- NASA | CC0 1.0 | https://www.rawpixel.com/image/441168/free-photo-image-asteroid-nasa-galaxy
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6860760/vector-background-planet-public-domain
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9975679/photo-image-background-moon-space
+- NASA | CC0 1.0 | https://www.rawpixel.com/image/440668/free-photo-image-asteroid-galaxy-nasa
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6860670/png-sticker-planet
+- NOIRLab/NSF/AURA/J. da Silva Acknowledgment: M. Zamani (NSF’s NOIRLab) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Earth-Sun_Lagrange_Points_(noirlab2205b).jpg
+- NASA, ESA, CSA, Ralf Crawford (STScI) | Public domain | https://commons.wikimedia.org/wiki/File:This_artist%E2%80%99s_concept_illustration,_released_on_May_14,_2025,_shows_a_Sun-like_star_encircled_by_a_disk_of_dusty_debris_containing_crystalline_water_ice_(webb-finds-icy-disk).jpg
+- NASA / Johns Hopkins APL | Public domain | https://commons.wikimedia.org/wiki/File:Infographic_showing_the_effect_of_DART%27s_impact_on_the_orbit_of_Didymos_B-fr.png
+- NASA/Johns Hopkins APL | Public domain | https://commons.wikimedia.org/wiki/File:DART_Picture.png
+- NASA/Goddard Space Flight Center | Public domain | https://commons.wikimedia.org/wiki/File:Artist%27s_concept_of_OSIRIS-REx_TAGSAM_in_operation.jpg
+- NASA/Marshall Space Flight Center | Public domain | https://commons.wikimedia.org/wiki/File:SLS_70mt_Block_1_Crew_Launch.jpg
+- LiCheng Shih | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Nightly_sky_with_stars_(34884534943).jpg
+- ShenandoahNPS | Public domain | https://commons.wikimedia.org/wiki/File:Stars_in_the_Night_Sky_at_Big_Meadows_(51834249781).jpg
+- midnightbreakfastcafe | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Couple_Watching_Stars-in-the-Night-Sky_Light_Show_20211225.jpg
+- Wrenalicious | CC0 | https://commons.wikimedia.org/wiki/File:Stars_in_the_Night_Sky.jpg
+- kitmasterbloke | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:SUU409F_Jaguar_S_Type_Police_Interceptor.jpg
+- Bull-Doser | Public domain | https://commons.wikimedia.org/wiki/File:%2764_Dodge_Police_Car_(Orange_Julep_%2714).jpg
+- Technik Museum Sinsheim und Speyer | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Auto_%26_Technik_MUSEUM_SINSHEIM_(45)_(7090162643).jpg
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/sgb9rs7p (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/q748rwrk (Wellcome Collection)
+- Motion Picture News | Public domain | https://commons.wikimedia.org/wiki/File:Duplex_Mtion_Picture_Industries,_Inc._equipment_sale_ad_in_Motion_Picture_News_(March_6,_1926_to_April_24,_1926)_(page_205_crop).jpg
+- R. Jackson (talk) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:American_Threnody_film.jpg
+- Goya (Francisco de Goya y Lucientes) | CC0 | https://www.metmuseum.org/art/collection/search/378019 (The Met)
+- Utagawa Kunisada II | CC0 | https://www.metmuseum.org/art/collection/search/54197 (The Met)
+- Guercino (Giovanni Francesco Barbieri) | CC0 | https://www.metmuseum.org/art/collection/search/338993 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/6025 (The Met)
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1975.64
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/7515626/photo-image-light-public-domain-star
+- it's me neosiam | CC0 1.0 | https://stocksnap.io/photo/close-up-vintage-56AZ3O5V30
+- Goya (Francisco de Goya y Lucientes) | CC0 | https://www.metmuseum.org/art/collection/search/380706 (The Met)
+- Philips Galle | CC0 | https://www.metmuseum.org/art/collection/search/410929 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/418864 (The Met)
+- Utagawa Sadahide | CC0 | https://www.metmuseum.org/art/collection/search/893331 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
