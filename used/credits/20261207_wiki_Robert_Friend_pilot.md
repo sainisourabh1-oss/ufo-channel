@@ -1,0 +1,135 @@
+# Image credits - प्रोजेक्ट ब्लू बुक का गुप्त सच: पायलट रॉबर्ट फ्रेंड (UFO Case)
+
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_4th_Infantry,_Mich_-_NARA_-_529448.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_infantry_with_H.O._Patterson_-_NARA_-_529068.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_infantry_-_NARA_-_529446.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_infantry_-_NARA_-_529460.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_officers_and_ladies_-_NARA_-_529163.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_infantry_-_NARA_-_529430.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_Infantry_-_NARA_-_529424.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Corp._T._Hawton,_Co._I._and_group_-_NARA_-_529434.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Court_martial_group,_Army_of_the_Cumberland_-_NARA_-_526923.jpg
+- Liljenquist Family Collection of Civil War Photographs | Public domain | https://commons.wikimedia.org/wiki/File:Unidentified_infantry_soldier_in_Union_uniform_in_full_marching_order_with_musket,_canteen,_cartridge_box,_cup,_knife,_knapsack,_and_cap_box_with_initials_%22W.H.W.%22_LCCN2010650625.jpg
+- Mathew Benjamin Brady | Public domain | https://commons.wikimedia.org/wiki/File:Group_of_infantry_-_NARA_-_529420.jpg
+- Guido Cagnacci, Zannettini. | Public Domain Mark | https://wellcomecollection.org/works/kamutty3 (Wellcome Collection)
+- East Carolina Teachers College | No restrictions | https://commons.wikimedia.org/wiki/File:Thirteenth_Annual_Catalogue_of_the_East_Carolina_Teachers_College,_1921-1922_(1922)_(14597629087).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Old_naval_days;_sketches_from_the_life_of_Rear_Admiral_William_Radford,_U._S._N._(1920)_(14780874734).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Old_naval_days;_sketches_from_the_life_of_Rear_Admiral_William_Radford,_U._S._N._(1920)_(14784536492).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:RESERVATION_NO._263_AT_KENTUCKY_AVENUE_AND_15TH_STREET,_SE,_LOOKING_NORTHEAST._-_Kentucky_Avenue,_Washington,_District_of_Columbia,_DC_HABS_DC,WASH,611-1.tif
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5970411/night-sky-stars
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3293679/free-photo-image-art-astronomy-building
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3290068/free-photo-image-green-astronomy-astrophotography
+- Alf van Beem | CC0 | https://commons.wikimedia.org/wiki/File:Cockpit_seen_at_the_Internationales_Luftfahrtmuseum_Manfred_Pflumm,_pic1.JPG
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:INSTRUMENTS_MOCKED_UP_IN_OV-1_AIRPLANE_COCKPIT_-_TAPE_RECORDER_MOCKUP_IN_HANGAR_-_NARA_-_17424554.jpg
+- Dimitris Kamaras | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Junkers_Ju-52-3mg8e_transport_aircraft_cockpit_instruments_-_%CE%A0%CE%AF%CE%BD%CE%B1%CE%BA%CE%B1%CF%82_%CE%BF%CF%81%CE%B3%CE%AC%CE%BD%CF%89%CE%BD_(27033250305).jpg
+- National Guard of the United States | CC0 1.0 | https://www.rawpixel.com/image/4042378/photo-image-sky-public-domain
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5409021).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5408991).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5409015).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5408994).jpg
+- Andrew Turner from Washington, DC, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:2015_WWII_Flyover_of_DC_(17244811829).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5409009).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5409017).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5408993).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:P-51H_%E2%80%9CMustang%E2%80%9D_(49870790443).jpg
+- U.S. Air Force photo by Master Sgt. Roidan Carlson | Public domain | https://commons.wikimedia.org/wiki/File:Scat_VII,_Robin_Olds%27_P-51_Mustang,_flies_along_Spangdahlem_F-16C_aircraft_(5409014).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_1043).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_495).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_316).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_866).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_288).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_85).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_952).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_950).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_Award_Cards_(Distinguished_Flying_Cross)-_Hall,_Manly_-_Harder,_Richard_-_DPLA_-_7d9284e97e1c8aa6a153836ac3163e71_(page_806).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photocopy_of_drawing_(from_PAFB_-Real_Property_Records_Office)_Cartographer_Unknown,_1994_1958_PLATTSBURGH_AIR_FORCE_BASE_LAND_USE_MAP_-_Plattsburgh_Air_Force_Base,_U.S._Route_9,_HAER_NY-326-111.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photocopy_of_drawing_(from_PAFB_-Real_Property_Records_Office)_Cartographer_Unknown,_1994_1993_PLATTSBURGH_AIR_FORCE_BASE_VICINITY_CONDITIONS._-_Plattsburgh_Air_Force_Base,_U.S._Route_HAER_NY-326-117.tif
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:TROUBLE_FOR_ENEMY_TARGETS._FIFTH_AIR_FORCE,_KOREA._This_U.S._Air_Force_B-26_light_bomber_of_the_3rd_Bomb_Wing_has_its..._-_NARA_-_542253.tif
+- DeVries, David
+Related names:
+
+Price, Virginia B, transmitter
+Jackson-Retondo, Elaine, PhD, transmitter
+PAR Environmenta | Public domain | https://commons.wikimedia.org/wiki/File:D.M._Logistics_office_(room_137),_with_windows_looking_southeast_-_March_Air_Force_Base,_Strategic_Air_Command,_Combat_Operations_Center,_5220_Riverside_Drive,_Moreno_Valley,_HABS_CA-2788-A-27.tif
+- U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:1985_US_Air_Force_UFO_Fact_Sheet_page_1_of_3.png
+- Fraser, Clayton B., creator | Public domain | https://commons.wikimedia.org/wiki/File:INTERIOR_OF_OFFICE._VIEW_TO_SOUTHEAST_-_Plattsburgh_Air_Force_Base,_Heating_Facility,_New_York_Road,_Plattsburgh,_Clinton_County,_NY_HAER_NY-326-CE-15.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photographic_copy_of_construction_drawing,_F.E._Warren_Air_Force_Base_Installation_Office,_ca._1955_(original_print_located_at_F.E._Warren_Air_Force_Base_Archives,_Cheyenne,_Wyoming)._HABS_WY-155-19.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photocopy_of_drawing_(from_PAFB_-Real_Property_Records_Office)_Cartographer_Unknown,_1994_1943_PLATTSBURGH_AIR_FORCE_BASE_LAND_USE_MAP_-_Plattsburgh_Air_Force_Base,_U.S._Route_9,_HAER_NY-326-108.tif
+- Fraser, Clayton B., creator | Public domain | https://commons.wikimedia.org/wiki/File:INTERIOR_OF_OFFICE._VIEW_TO_SOUTHEAST._-_Plattsburgh_Air_Force_Base,_Squadron_Operations_Building,_Florida_Street,_Plattsburgh,_Clinton_County,_NY_HAER_NY-326-CO-6.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Interior_view_of_office,_showing_exterior_windows;_northwest_corner_of_south_wing,_view_to_southeast._-_Ellsworth_Air_Force_Base,_Administration_Office,_2704_George_Drive,_Blackhawk,_HABS_SD-21-Q-12.tif
+- Cpl. Tyler Thornhill | Public domain | https://commons.wikimedia.org/wiki/File:Multinational_Riverine_Training_120908-M-IQ646-001.jpg
+- Robert Cutts | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Militaire_de_Trois-Rivi%C3%A8res.jpg
+- Petty Officer 3rd Class Richard Brahm | Public domain | https://commons.wikimedia.org/wiki/File:Lt._Cmdr._Zeita_Merchant_sits_on_the_edge_of_her_desk_thinking_about_all_of_the_women_who_have_given_her_guidance_over_the_years_130306-G-EK967-001.jpg
+- U.S. Air Force photo by Senior Airman Madelyn Keech | Public domain | https://commons.wikimedia.org/wiki/File:435th_AGOW_hosts_NCO_professional_development_seminar_(7908533).jpg
+- U.S. Air Force photo by Senior Airman Madelyn Keech | Public domain | https://commons.wikimedia.org/wiki/File:435th_AGOW_hosts_NCO_professional_development_seminar_(7908537).jpg
+- NAVFAC | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Packages_Sent_with_Holiday_Cheer_(8261274699).jpg
+- U.S. Marine Corps photo by Staff Sgt. Armando Elizalde | Public domain | https://commons.wikimedia.org/wiki/File:CORE26_-_A_New_Era_of_Partnership-_Swedish_and_U_S_Marine_Forces_(9570742).jpg
+- NASA, ESA, the Hubble Heritage Team (STScI/AURA), A. Nota (ESA/STScI), and the Westerlund 2 Science Team | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Unveils_Celestial_Fireworks_as_Official_Hubble_25th_Anniversary_Image.jpg
+- NASA, ESA, S. Beckwith (STScI) and the HUDF Team | Public domain | https://commons.wikimedia.org/wiki/File:A_Sampling_of_Galaxies_From_the_Hubble_Ultra_Deep_Field_Image_(2004-07-1463).jpg
+- NASA, ESA, and N. Pirzkal (STScI/ESA) | Public domain | https://commons.wikimedia.org/wiki/File:Galaxy_Building_Blocks_in_Hubble_Ultra_Deep_Field.jpg
+- NASA, ESA, H. Teplitz and M. Rafelski (IPAC/Caltech), A. Koekemoer (STScI), R. Windhorst (Arizona State University), and | Public domain | https://commons.wikimedia.org/wiki/File:NASA-HS201427a-HubbleUltraDeepField2014-20140603.jpg
+- Reichsamt fur Landesaufnahme | Public domain | https://commons.wikimedia.org/wiki/File:Sheet_101._Elbing._Karte_des_Deutschen_Reiches._(IA_dr_sheet-101-elbing-karte-des-deutschen-reiches-5820101).jpg
+- Reichsamt fur Landesaufnahme | Public domain | https://commons.wikimedia.org/wiki/File:Sheet_254._Argenau._Karte_des_Deutschen_Reiches._(IA_dr_sheet-254-argenau-karte-des-deutschen-reiches-5820254).jpg
+- Reichsamt fur Landesaufnahme | Public domain | https://commons.wikimedia.org/wiki/File:Sheet_261._Neustadt_a._Rubenberge._Karte_des_Deutschen_Reiches._(IA_dr_sheet-261-neustadt-a-rubenberge-karte-des-deutschen-reiches-5820261).jpg
+- Campbell, Robert, Lieutenant
+Kitchin, Thomas | Public domain | https://commons.wikimedia.org/wiki/File:A_new_and_correct_map_of_Scotland_or_North_Britain,_with_the_post_and_military_roads,_divisions_%26ca._Southern_section._Drawn_(IA_dr_a-new-and-correct-map-of-scotland-or-north-britain-with-the-post-and-mili-00424012).jpg
+- Reichsamt fur Landesaufnahme | Public domain | https://commons.wikimedia.org/wiki/File:Sheet_497._Neisse._Karte_des_Deutschen_Reiches._(IA_dr_sheet-497-neisse-karte-des-deutschen-reiches-5820497).jpg
+- Suffolk County Council, Riccardo Caravello, 2019-07-22 15:56:44 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Post_Medieval-Modern_clasp._(FindID_963666).jpg
+- Reichsamt fur Landesaufnahme | Public domain | https://commons.wikimedia.org/wiki/File:Sheet_586._Phalzburg._Karte_des_Deutschen_Reiches._(IA_dr_sheet-586-phalzburg-karte-des-deutschen-reiches-5820586).jpg
+- Reichsamt fur Landesaufnahme | Public domain | https://commons.wikimedia.org/wiki/File:Sheet_486._Budingen._Karte_des_Deutschen_Reiches._(IA_dr_sheet-486-budingen-karte-des-deutschen-reiches-5820486).jpg
+- SpaceFrom.Space | Public domain | https://commons.wikimedia.org/wiki/File:Declassified_Satellite_Image_of_Norfolk,_USA_-_1978-07-21_(54156645661).jpg
+- SpaceFrom.Space | Public domain | https://commons.wikimedia.org/wiki/File:Declassified_Satellite_Imagery_of_New_York_City_-_1980_(53748758542)_Crop_2_-_Battery_Park_City.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_28.jpg
+- Master Sgt. Stan Coleman (U.S. Air Force photo) | Public domain | https://commons.wikimedia.org/wiki/File:Grave_of_Walter_Drake_Westmoreland,_South-View_Cemetery,_Atlanta_in_2010.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_53.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_43.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_47.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_35.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_33.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_38.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_41.jpg
+- Chairman of the Joint Chiefs of Staff | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_Gen._Charles_Q._Brown,_Jr.,_Chairman_of_the_Joint_Chiefs_of_Staff,_visits_South_Carolina_on_February_9,_2024_-_36.jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_14).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_9).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_3).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_16).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_15).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_7).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_8).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_12).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_6).jpg
+- Bowlus-Dupont Sailplane Company | CC0 | https://commons.wikimedia.org/wiki/File:Bowlus-du_Pont_1-S-2100_Senior_Albatross_%22Falcon%22_-_DPLA_-_773087288c7d3a278c62fe0254baf07f_(page_2).jpg
+- Franzen, David, creator | Public domain | https://commons.wikimedia.org/wiki/File:OBLIQUE_VIEW_OF_PORTION_OF_SOUTH_SIDE_AT_THE_EAST_END._VIEW_FACING_NORTH-NORTHEAST._-_U.S._Naval_Base,_Pearl_Harbor,_Aviation_Storehouse,_Vincennes_Avenue_at_Simms_Street,_Pearl_City,_HABS_HI-519-3.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:AVIATION_SUPPLIES_BUILDING,_LOOKING_SOUTHWEST_-_Naval_Operating_Base_Dutch_Harbor_and_Fort_Mears,_Torpedo_Assembly_Complex,_Unalaska,_Aleutian_Islands,_AK_HABS_AK,1-UNAK,2-D-1.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photographic_copy_of_Second_Floor_Plan_(The_Ballinger_Company,_April_12,_1955),_In_files_of_the_City_of_Philadelphia._Division_of_Aviation,_Terminal_E._Philadelphia_HAER_PA,51-PHILA,713-26.tif
+- Franzen, David, creator | Public domain | https://commons.wikimedia.org/wiki/File:West_side_elevation,_view_facing_east_-_U.S._Marine_Corps_Base_Hawaii,_Kaneohe_Bay,_Warehouse_250,_Aviation_Storehouse,_C_Street_between_Fifth_and_Sixth_Streets,_Kaneohe,_Honolulu_HABS_HI-311-H-4.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photographic_copy_of_Wall_Sections_and_Details_(The_Ballinger_Company,_April_12,_1955)._In_files_of_the_City_of_Philadelphia,_Division_of_Aviation,_Terminal_E._Philadelphia_HAER_PA,51-PHILA,713-30.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Photocopy_of_early_20th_century_drawing,_looking_south_from_the_air._Drawing_owned_by_the_Crawford_Auto-Aviation_Museum,_10825_East_Blvd.,_Cleveland,_Ohio._-_Peerless_Motor_Car_HAER_OHIO,18-CLEV,9-2.tif
+- Franzen, David, creator | Public domain | https://commons.wikimedia.org/wiki/File:NORTHEAST_FACADE_AND_ONE-STORY_WING,_VIEW_FACING_SOUTH-SOUTHWEST._-_Naval_Air_Station_Barbers_Point,_Control_Tower_and_Aviation_Operations_Building,_Near_intersection_of_runways_HABS_HI,2-EWA.V,1I-4.tif
+- Franzen, David, creator | Public domain | https://commons.wikimedia.org/wiki/File:NORTHEAST_FACADE_AND_ONE-STORY_WING_FROM_PARKING_LOT_SIDE,_VIEW_FACING_SOUTH-SOUTHEAST._-_Naval_Air_Station_Barbers_Point,_Control_Tower_and_Aviation_Operations_Building,_Near_HABS_HI,2-EWA.V,1I-2.tif
+- Franzen, David, creator | Public domain | https://commons.wikimedia.org/wiki/File:WEST_END._VIEW_FACING_EAST-NORTHEAST._-_U.S._Naval_Base,_Pearl_Harbor,_Aviation_Storehouse,_Vincennes_Avenue_at_Simms_Street,_Pearl_City,_Honolulu_County,_HI_HABS_HI-519-2.tif
+- Franzen, David, creator | Public domain | https://commons.wikimedia.org/wiki/File:Interior_view_showing_the_framing_for_the_main_roof,_view_facing_south_-_U.S._Marine_Corps_Base_Hawaii,_Kaneohe_Bay,_Warehouse_250,_Aviation_Storehouse,_C_Street_between_Fifth_and_HABS_HI-311-H-7.tif
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Outing_(1885)_(14578176630).jpg
+- Kamil Sypień | CC0 | https://commons.wikimedia.org/wiki/File:Within_Light_(123883379).jpeg
+- Wood, Henry, Mrs., 1814-1887;
+
+Wood, Charles W. (Charles William), b. 1850? | No restrictions | https://commons.wikimedia.org/wiki/File:The_Argosy_(1865)_(14597097047).jpg
+- J. Looten/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_dance_of_two_pairs_(potw2545a).tiff
+- C. Letelier/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_spectator_(potw2533a).jpg
+- 1505 artist, Tabriz | Public domain | https://commons.wikimedia.org/wiki/File:The_Mir%27aj_of_Prophet_Muhammad._Khamsa_of_Nizami_(commissioned_by_Yaqub_Beg),_1505_addition_by_Shah_Ismail,_Tabriz_(Keir_Collection,_III._207).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:At_the_north_of_Bearcamp_Water;_(1917)_(14760471456).jpg
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6295443/photo-image-airplane-trees-sky
+- Basell, W. | Public Domain Mark | https://wellcomecollection.org/works/fv8r54ge (Wellcome Collection)
+- Wilfredo Rodríguez (Wilfredor) | CC0 | https://commons.wikimedia.org/wiki/File:San_Juan_Bautista_in_night_sky.jpg
