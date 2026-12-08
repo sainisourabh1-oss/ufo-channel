@@ -1,0 +1,136 @@
+# Image credits - कैलिफ़ोर्निया का रहस्यमयी UFO पंथ: एलन माइकल की सच्ची कहानी (UFO Case)
+
+- Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Annette_del_Sur_publicizing_salvage_campaign_in_yard_of_Douglas_Aircraft_Company,_Long_Beach,_Calif_(cropped).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_Bulletin_of_the_Beach_Erosion_Board_(1947)_(20254694980).jpg
+- Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Women_become_skilled_shop_technicians_at_the_Long_Beach,_Calif.,_plant_of_Douglas_Aircraft_who_produces_the_B-17F..._-_NARA_-_195487.jpg
+- Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:%22Stars_over_Berlin_and_Tokyo_will_soon_replace_these_factory_lights_reflected_in_the_noses_of_planes_at_Douglas_Aircraft_-_NARA_-_535577.jpg
+- Probably Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Inspectors_at_the_Long_Beach,_Calif.,_plant_of_Douglas_Aircraft_Company_where_they_check_all_assembly_work_minutely..._-_NARA_-_195488.jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Culbert_L._Olson_in_Long_Beach,_California_-_NARA_-_195522_Trim.jpg
+- Armstrong Nurseries (Ontario, Calif.);
+
+Henry G. Gilbert Nursery and Seed Trade Catalog Collection | No restrictions | https://commons.wikimedia.org/wiki/File:Armstrong_Nurseries_(1948)_(19713118904).jpg
+- Probably Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Man_and_a_woman_making_an_efficient_operating_on_riveting_at_the_Long_Beach,_Calif.,_plant_of_Douglas_Aircraft_Company._-_NARA_-_195489.jpg
+- Probably Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Stockroom_at_the_Long_Beach,_Calif.,_plant_of_Douglas_Aircraft_Company._-_NARA_-_195485.jpg
+- Alfred T. Palmer | Public domain | https://commons.wikimedia.org/wiki/File:Annette_del_Sur_publicizing_salvage_campaign_in_yard_of_Douglas_Aircraft_Company,_Long_Beach,_Calif.jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/7657096/image-background-vintage-art
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Robert Markowitz | Public domain | https://commons.wikimedia.org/wiki/File:NASA_astronaut_Leland_D._Melvin_with_his_dogs_Jake_and_Scout.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:NASA_astronaut_class_1978_women.jpg
+- NASA, Astronaut Michael Edward Fossum | Public domain | https://commons.wikimedia.org/wiki/File:Piers_Sellers_spacewalk.jpg
+- NASA; retouched by Cofeeandcrumbs | Public domain | https://commons.wikimedia.org/wiki/File:Guion_Bluford.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Astronaut_Group_6.jpg
+- Akihiko Hoshide / NASA | Public domain | https://commons.wikimedia.org/wiki/File:ISS-32_American_EVA_b3_Aki_Hoshide.jpg
+- Greenville News/Associated Press | Public domain | https://commons.wikimedia.org/wiki/File:Hippies_on_Haight-Ashbury_-_The_Greenville_News_(1967).jpg
+- Mike McBey | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Haight-Ashbury_(45611872144).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jean-Léon Gérôme | CC0 | https://www.metmuseum.org/art/collection/search/436484 (The Met)
+- Andrew Meeds | BY 4.0 | https://www.inaturalist.org/photos/325904839
+- Adam J. Searcy | BY 4.0 | https://www.inaturalist.org/photos/31681868
+- Alina Martin | BY 4.0 | https://www.inaturalist.org/photos/286997456
+- Kimball Garrett | CC0 1.0 | https://www.inaturalist.org/photos/194929245
+- Alan Rockefeller | BY 4.0 | https://www.inaturalist.org/photos/352891078
+- Matt Berger | BY 4.0 | https://www.inaturalist.org/photos/177404562
+- Samuel Anaya | BY 4.0 | https://www.inaturalist.org/photos/170037295
+- Andrew Meeds | BY 4.0 | https://www.inaturalist.org/photos/325904980
+- Andrew Meeds | BY 4.0 | https://www.inaturalist.org/photos/325904881
+- desertnaturalist | BY 4.0 | https://www.inaturalist.org/photos/86172370
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/h54vjhy9 (Wellcome Collection)
+- Jan Muller | CC0 | https://www.metmuseum.org/art/collection/search/374032 (The Met)
+- Reinier Nooms, called Zeeman | CC0 | https://www.metmuseum.org/art/collection/search/631141 (The Met)
+- NASA Ames Research Center | Public domain | https://commons.wikimedia.org/wiki/File:ARC-1957-A-22548.jpg
+- U.S. Navy | Public domain | https://commons.wikimedia.org/wiki/File:Oakland_Naval_Air_Reserve_Grumman_S2F-1_Trackers_in_flight_on_23_December_1956.jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:USS_Shangri-La_(CVA-38)_underway,_circa_in_the_mid-_to_late_1950s_(USN_663088).jpg
+- kitmasterbloke | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Soviet_37mm_Anti-aircraft_gun_with_7_French_claimed_kills.jpg
+- Ken Hodge | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:FW-801_at_RAAF_Richmond_in_April_1958.jpg
+- kitmasterbloke | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Museum_building_Vietnam_Military_History_Museum.jpg
+- Charles-Nicolas Cochin, François Denis Née | Public Domain Mark | https://wellcomecollection.org/works/jxgvp2rs (Wellcome Collection)
+- Kevin Mackenzie, University of Aberdeen | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/ka87d9c3 (Wellcome Collection)
+- Dalziel Brothers | CC0 | https://www.metmuseum.org/art/collection/search/410109 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/448478 (The Met)
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Night_sky_-_panoramio_(4).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Johnstown_Night_brings_on_a_whole_new_beauty_to_the_city_-_panoramio_(1).jpg
+- Forest and Kim Starr | CC BY 3.0 us | https://commons.wikimedia.org/wiki/File:Starr-121029-0434-Eucalyptus_sp-silhouette_with_moon_and_fog-Hawea_Pl_Olinda-Maui_(25076548002).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Duman_Community_Park_-_panoramio_(23).jpg
+- Markryan08 | CC0 | https://commons.wikimedia.org/wiki/File:Front_of_Capitol_Building_at_Night.jpg
+- Fvanhoof | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:United_States_Capitol_Building_2.jpg
+- Larry D. Moore | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Texas_Capitol_night.jpg
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408056 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408039 (The Met)
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_visitor%27s_center_garden_looking_from_the_northwest_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_LA_HALS_LA-1-31.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_cow_oak_flats_looking_from_the_northwest_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_LA_HALS_LA-1-25.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_Writer%27s_Cabin_(or_Three_Pines_Cabin)_and_path_looking_from_the_southeast_(similar_to_HALS_no._LA-1-35)_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_HALS_LA-1-58.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_entry_road_from_Louisiana_State_Route_9_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_LA_HALS_LA-1-11.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_footbridge_near_visitor%27s_center,_looking_from_the_northeast_(duplicate_of_HALS_no._LA-1-4_(CT))_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline_HALS_LA-1-33.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_rare_torreya_looking_from_the_southwest_(closer_view_of_springtime_image,_HALS_no._LA-1-37)_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_HALS_LA-1-65.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_stream_and_Cypress_Bog_looking_from_the_north_(similar_to_HALS_no._LA-1-34)_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_HALS_LA-1-63.tif
+- ENERGY.GOV | Public domain | https://commons.wikimedia.org/wiki/File:United_States_Strategic_Petroleum_Reserve_007.jpg
+- Rosenthal, James W. | Public domain | https://commons.wikimedia.org/wiki/File:Elevation_view_of_%22briarwood%22_gate_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_LA_HALS_LA-1-13.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_footbridge_and_Wings_Rest_Pond_(duplicate_of_HALS_no._LA-1-8_(CT))_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_LA_HALS_LA-1-24.tif
+- Rosenthal, James W., creator | Public domain | https://commons.wikimedia.org/wiki/File:View_of_dark_place_looking_from_the_south_-_Briarwood-_The_Caroline_Dormon_Nature_Preserve,_216_Caroline_Dormon_Road,_Saline,_Bienville_Parish,_LA_HALS_LA-1-16.tif
+- Korney Violin | CC0 1.0 | https://stocksnap.io/photo/people-sitting-AB0U289SNW
+- Mike Wilson | CC0 1.0 | https://stocksnap.io/photo/night-sky-22DVN8IWSV
+- H. Sewell | CC0 | https://www.metmuseum.org/art/collection/search/662282 (The Met)
+- William Bradford | CC0 | https://www.metmuseum.org/art/collection/search/10209 (The Met)
+- Suzuki Harunobu 鈴木春信 | CC0 | https://www.metmuseum.org/art/collection/search/41057 (The Met)
+- Winslow Homer | CC0 | https://www.metmuseum.org/art/collection/search/11131 (The Met)
+- Thomas Cole | CC0 | https://www.metmuseum.org/art/collection/search/10497 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3292877/free-photo-image-astronomy-cc0-creative-commons
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3285493/free-photo-image-night-sky-astronomy-universe
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/329776 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Ball, Black & Co. | CC0 | https://www.metmuseum.org/art/collection/search/14553 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/407997 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408034 (The Met)
+- John Rogers & Son | CC0 | https://www.metmuseum.org/art/collection/search/6532 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/407985 (The Met)
+- International Gemini Observatory/NOIRLab/NSF/AURA/J. Chu | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Volcano_in_Moonlight.jpg
+- gnuckx | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Etna_Volcano_Paroxysmal_Eruption_July_30_2011_-_Creative_Commons_by_gnuckx_(8).jpg
+- D. Howard Hitchcock | Public domain | https://commons.wikimedia.org/wiki/File:%27Halema%27uma%27u_Eruption_at_Night%27_by_D._Howard_Hitchcock,_1917,_HMA.JPG
+- AI-generated illustration (not a real photograph)
+- Winslow Homer | CC0 | https://www.metmuseum.org/art/collection/search/349139 (The Met)
+- Honoré Daumier | CC0 | https://www.metmuseum.org/art/collection/search/383741 (The Met)
+- Utagawa (Gountei) Sadahide | CC0 | https://www.metmuseum.org/art/collection/search/73419 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/811320 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/788326 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/54183 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/37062 (The Met)
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/3879462/photo-image-papers-books-wood
+- Studio 7042 | CC0 1.0 | https://stocksnap.io/photo/closeup-letter-CSRIF40R4V
+- Till Niermann | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:ABC_portable_typewriter_(1).jpg
