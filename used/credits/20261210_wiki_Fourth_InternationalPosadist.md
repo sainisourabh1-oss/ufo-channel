@@ -1,0 +1,114 @@
+# Image credits - जब एक कम्युनिस्ट नेता ने एलियंस से क्रांति की मांग की (Posadist UFO File)
+
+- Gunn, Thomas Butler, 1826-1903 | Public domain | https://commons.wikimedia.org/wiki/File:Thomas_Butler_Gunn_Diaries-_Volume_2,_page_157,_August_18-21,_1851_-_DPLA_-_4633d9f755180db237e512751ff5c083.jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/53695 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/37905 (The Met)
+- Ferdinand Hauser | CC0 | https://www.metmuseum.org/art/collection/search/487067 (The Met)
+- NASA Hubble Space Telescope | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_Liftoff_(28024328255).jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Sts115-s-040.jpg
+- NASA Hubble Space Telescope | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_Liftoff_(28024327995).jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Launch_of_Space_Shuttle_Atlantis.jpg
+- Bill Ingalls | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_on_Launch_Pad_39A_for_mission_STS-133.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Discovery_heads_out_of_the_VAB_to_Launch_Pad_39B.jpg
+- NASA/Ken Thornsley | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_rests_on_Launch_Pad_39B.jpg
+- John Thomson | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/gdqdyjgp (Wellcome Collection)
+- John Thomson | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/gdqdyjgp (Wellcome Collection)
+- John Thomson | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/gdqdyjgp (Wellcome Collection)
+- John Thomson | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/gdqdyjgp (Wellcome Collection)
+- John Thomson | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/gdqdyjgp (Wellcome Collection)
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:R%C3%A9volution_de_1830_-_Combat_de_la_rue_de_Rohan_-_29.07.1830.jpg
+- Louis-Pierre-Théophile Dubois de Nehaut | CC0 | https://www.metmuseum.org/art/collection/search/283129 (The Met)
+- Goodwin & Company | CC0 | https://www.metmuseum.org/art/collection/search/401361 (The Met)
+- Sir Edward John Poynter | CC0 | https://www.metmuseum.org/art/collection/search/697201 (The Met)
+- Goodwin & Company | CC0 | https://www.metmuseum.org/art/collection/search/401377 (The Met)
+- No machine-readable author provided. Jarba assumed (based on copyright claims). | Public domain | https://commons.wikimedia.org/wiki/File:Rozewie_lighthouse_at_night.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Press_briefing_at_the_Pentagon_on_November_2,_2023_-_14.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Press_briefing_at_the_Pentagon_on_November_2,_2023_-_6.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_47.jpg
+- usarmyband | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_U.S._Army_Band_Downrange_performed_for_the_2025_Pentagon_Bring_Your_Child_to_Work_Day_at_The_Pentagon,_Arlington,_Virginia_on_April_24,_2025_-_65.jpg
+- usarmyband | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:National_9-11_Pentagon_Memorial_Ceremony_on_11_September_2024_-_69.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Press_briefing_at_the_Pentagon_on_November_2,_2023_-_25.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Press_briefing_at_the_Pentagon_on_November_2,_2023_-_2.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Press_briefing_at_the_Pentagon_on_November_2,_2023_-_31.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Press_briefing_at_the_Pentagon_on_November_2,_2023_-_27.jpg
+- NASA | public domain | images.nasa.gov
+- Gustavo Villoldo, CIA operative | Public domain | https://commons.wikimedia.org/wiki/File:CheExec19.jpg
+- From a variety of images credited above. | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:1967_Events_montage_16-grid_version.jpg
+- H. A. Lawrence | CC0 | https://www.metmuseum.org/art/collection/search/786870 (The Met)
+- W. & F. Langenheim | CC0 | https://www.metmuseum.org/art/collection/search/283180 (The Met)
+- Johannes de Sacrobosco (John Holybush) | CC0 | https://www.metmuseum.org/art/collection/search/356589 (The Met)
+- Gerhard Emmoser | CC0 | https://www.metmuseum.org/art/collection/search/193606 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/37886 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/448479 (The Met)
+- Santa Monica Mountains National Recreation Area | Public domain | https://commons.wikimedia.org/wiki/File:Dark_Night_Sky_Festival_2025_(54932448864).jpg
+- ShenandoahNPS | Public domain | https://commons.wikimedia.org/wiki/File:Night_Sky_at_Hazel_Mountain_Overlook_(51834994120).jpg
+- Santa Monica Mountains National Recreation Area | Public domain | https://commons.wikimedia.org/wiki/File:Dark_Night_Sky_Festival_2025_(54813492496).jpg
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Doornenbal_site_test_(doornenbal-site-af).tiff
+- ESO/J. Dommaget | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_glimpse_into_the_past_%E2%80%94_then_and_now_at_La_Silla_Observatory_(potw1201a).tiff
+- ESO/J.Doornenbal | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Checking_equipment_(6108_sa65bj_01).tiff
+- ESO/J.Doornenbal | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Clouds_and_observers_(6111_sa2hwm_00).tiff
+- ESO/J.Doornenbal | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Crewmembers_at_Flathill_observing_site_(6110_sa66yo_03).tiff
+- ESO/J.Doornenbal | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Equipment_at_Rockdale_Mountain_(6108_sa65bc_04).tiff
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Site_testing_in_the_1960s_(mcsharry-edit).tiff
+- 500photos.com | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Night_Highway_-_panoramio.jpg
+- aotaro from Yokohama, Japan | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Highway_interchange_at_night_(35517755855).jpg
+- Alexis Jazz | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Pahrump_Valley_Highway_160_at_night.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/2011.141
+- NASA | public domain | images.nasa.gov
+- usdoe | CC0 1.0 | https://www.rawpixel.com/image/8736407/oak-ridge-high-school-typing-class-1945
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- David Wilkie, Christopher Wren | Public Domain Mark | https://wellcomecollection.org/works/bgyxc95v (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/x92j7dzx (Wellcome Collection)
+- Baccio Bandinelli, Enea Vico | Public Domain Mark | https://wellcomecollection.org/works/yarrgkw9 (Wellcome Collection)
+- Francesco Bartolozzi | Public Domain Mark | https://wellcomecollection.org/works/q3xh7e2d (Wellcome Collection)
+- Walton, John Whitehead, approximately 1815-1895. | Public Domain Mark | https://wellcomecollection.org/works/s2ax8x2z (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/z9w8jbhk (Wellcome Collection)
+- Johnson, W. S., Egyptian Hall (London, England) | Public Domain Mark | https://wellcomecollection.org/works/t6k4zb3q (Wellcome Collection)
+- Fortey, W. S. (William Samuel) | Public Domain Mark | https://wellcomecollection.org/works/am2b4pgr (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/b625sd37 (Wellcome Collection)
+- Francis Carruthers Gould | Public Domain Mark | https://wellcomecollection.org/works/n4drfuah (Wellcome Collection)
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Farmall_Tractor_(51325631667).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aero_L-29_Delf%C3%ADn_(51326366441).jpg
+- Canada Dept. of National Defence | Public domain | https://commons.wikimedia.org/wiki/File:Chrome_Dome_1961.jpg
+- Roller Coaster Philosophy | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:WENDE_MUSEUM_of_the_Cold_War,_Culver_City_Calif._Communist_East_Bloc_GDR_East_Germany_Soviet_etc_Everyday_items_Artwork_Material_culture_FURNITURE_VASES_1960s%3F_Los_Angeles_-_51596983092.jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aero_L-29_Delf%C3%ADn_(51327361340).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aero_L-29_Delf%C3%ADn_(51331697191).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aero_L-29_Delf%C3%ADn_(51326569313).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:General_Dynamics_F-111_Crew_Escape_Capsule_(51326570943).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aero_L-29_Delf%C3%ADn_(51327360385).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:Bob_Hope,_radio_and_screen_star,_sits_with_men_of_X_Corps,_as_members_of_his_troupe_entertain_at_Wonsan,_Korea._-_NARA_-_531384.tif
+- Kenneth Paik | Public domain | https://commons.wikimedia.org/wiki/File:MULKY_SQUARE_CHILD_LOOKS_OUT_OF_SCREEN_DOOR_ON_A_RAINY_DAY_HIS_FAMILY_OCCUPIES_PART_OF_A_BUILDING_THAT_WILL_SOON_BE..._-_NARA_-_553554.jpg
+- Jim Pickerell | Public domain | https://commons.wikimedia.org/wiki/File:A_SCREEN_PLACED_ACROSS_JONES_FALLS_TRAPS_TRASH_AND_KEEPS_IT_OUT_OF_BALTIMORE_HARBOR._ALTHOUGH_NOT_FOOLPROOF-A_HEAVY..._-_NARA_-_546903.jpg
+- Pfc. H. J. Grimm (https://www.archives.gov/research/military/ww2/photos/) | Public domain | https://commons.wikimedia.org/wiki/File:Danny_Kaye,_well_known_stage_and_screen_star,_entertains_4,000_5th_Marine_Division_occupation_troops_at_Sasebo..._-_NARA_-_532566.tif
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:Main_pumping_plant_an_dgravity_drain_outlet_of_drainage_district_No._8._Woven_wire_screen_is_across_ditch_to_protect..._-_NARA_-_298517.jpg
+- Tom Parker | Public domain | https://commons.wikimedia.org/wiki/File:Granada_Relocation_Center,_Amache,_Colorado._A_silk_screen_booth_produced_clever_souvenirs,_string_._._._-_NARA_-_539406.tif
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:Betty_Hutton_visits_chow_halls_with_sailors_and_Marines_in_the_Marshall_Islands._Peering_over_the_screen_star%27s..._-_NARA_-_520665.tif
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:A_Screen_Top_Stove_without_Flue_on_The_Douglas_Fir_Forest_Camp,_Mount_Baker_National_Forest,_1936._-_NARA_-_299087.tif
+- Canada. Parlement | No restrictions | https://commons.wikimedia.org/wiki/File:Documents_de_la_session_de_la_Puissance_du_Canada-1914_(_Volume_48,_no.22,_Documents_de_la_session_no.26-26a)_(1914)_(14761132426).jpg
