@@ -1,0 +1,131 @@
+# Image credits - 1909 का एयरशिप धोखा: उल्लू, लालटेन और एक महा-रहस्य (UFO Case)
+
+- lacma | CC0 1.0 | https://www.rawpixel.com/image/11932899/road-golgotha-jan-brueghel-the-elder
+- Tyne &amp; Wear Archives &amp; Museums | No restrictions | https://commons.wikimedia.org/wiki/File:Tugboats_towing_%27Naess_Crusader%27_after_her_launch_(24565872809).jpg
+- Tero Karppinen from Finland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:(Paimio_6_,_Aurora_Borealis_,_20231021-A6503635.JPG)_-_Flickr_-_Tero_Karppinen.jpg
+- John Brighenti from Rockville, MD, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Revisiting_the_Lincoln_Memorial_-_Flickr_-_John_Brighenti.jpg
+- U.S. National Archives | CC0 1.0 | https://www.rawpixel.com/image/8803240/photo-image-vintage-boat-building
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/7687938/new-york-from-the-harbor
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6320321/fire-new-york-harbor-new-york-city
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/7688949/image-manhattan-vintage-poster-currier-ives
+- nationalgalleryofart | CC0 1.0 | https://www.rawpixel.com/image/10033875/image-ocean-art-sea
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/7688639/steamship-deutschland-leaving-new-york
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/7690601/image-art-vintage-public-domain
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/8848355/new-york
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_3).jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_12).jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_7).jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_10).jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_13).jpg
+- Marguerite Martyn | Public domain | https://commons.wikimedia.org/wiki/File:Labor_activist_Raymond_Robins_and_newspaper_layout_in_1909.jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_1).jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_2).jpg
+- Blériot Aéronautique | CC0 | https://commons.wikimedia.org/wiki/File:Bleriot_XI_-_DPLA_-_a19994a354da35311b40ad6e0028c818_(page_5).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Historic_homes_and_institutions_and_genealogical_and_personal_memoirs_of_Worcester_County,_Massachusetts,_with_a_history_of_Worcester_society_of_antiquity;_(1907)_(14782789692).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6023479/photo-image-light-public-domain-free
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6021980/photo-image-light-public-domain-free
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA, NOAO, ESA, the Hubble Helix Nebula Team, M. Meixner (STScI), and T.A. Rector (NRAO). | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:ESA-Hubble_-_Helix_Nebula_Detail.jpg
+- Thomas Vogt from Paderborn, Deutschland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aston_Martin_Valkyrie_(53691955960).jpg
+- Thomas Vogt from Paderborn, Deutschland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aston_Martin_Valkyrie_(53690636512).jpg
+- Logan J.L. Bradley | BY 4.0 | https://www.inaturalist.org/photos/372043135
+- Don Loarie | BY 4.0 | https://www.inaturalist.org/photos/369971
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_Commercial_and_financial_chronicle_(1910)_(14577757540).jpg
+- Gustave Doré, Godfrey, T. | Public Domain Mark | https://wellcomecollection.org/works/uzn85vab (Wellcome Collection)
+- Jean Pénicaud I | CC0 | https://www.metmuseum.org/art/collection/search/467776 (The Met)
+- Salvatore di Franco | CC0 | https://www.metmuseum.org/art/collection/search/204102 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/204192 (The Met)
+- José Guadalupe Posada | CC0 | https://www.metmuseum.org/art/collection/search/735387 (The Met)
+- Francesco Piranesi | CC0 | https://www.metmuseum.org/art/collection/search/631819 (The Met)
+- Anonymous | CC0 | https://www.metmuseum.org/art/collection/search/398296 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/12860 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/849528 (The Met)
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_17.jpg
+- TSGT CEDRIC H. RUDISILL, USAF | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon_during_rescue_operations_post-September_11_attack.JPEG
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_28.jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9066647/untitled-village-street-winter-night
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9776102/winters-night-broadway-1897-everett-shinn
+- American Tobacco Company | CC0 | https://www.metmuseum.org/art/collection/search/412460 (The Met)
+- American Tobacco Company | CC0 | https://www.metmuseum.org/art/collection/search/413219 (The Met)
+- Fred Becker | CC0 | https://www.metmuseum.org/art/collection/search/374216 (The Met)
+- William Keith | CC0 | https://www.metmuseum.org/art/collection/search/11289 (The Met)
+- Joseph Mallord William Turner | CC0 | https://www.metmuseum.org/art/collection/search/382982 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Anthony Delanoix | CC0 1.0 | https://stocksnap.io/photo/dark-night-D9PN8GZG7W
+- Shovy Rohman | CC0 1.0 | https://stocksnap.io/photo/longexposure-photography-798IGB62AW
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/a6pyq9wj (Wellcome Collection)
+- Loïc Norgeot | BY 4.0 | https://sketchfab.com/3d-models/397b266af9604b9fbf0a4e5446cf864b
+- NOIRLab/NSF/AURA/ P. Horálek (Institute of Physics in Opava), T. Slovinský | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:When_Hemispheres_Connect_(iotw2225a).tiff
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Cleopatra,_being_an_account_of_the_fall_and_vengeance_of_Harmachis,_the_royal_Egyptian,_as_set_forth_by_his_own_hand_(1894)_(14596891200).jpg
+- CTIO/NOIRLab/NSF/AURA/T. Slovinský | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_Duality_of_Dust_(iotw2414a).tiff
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Italy_from_the_Alps_to_Mount_Etna_(1877)_(14777343785).jpg
+- D. Gasparri/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:A_spectacle_of_cosmic_dust_from_Paranal_(potw2431a).jpg
+- Albrecht Dürer | PDM-owner | https://commons.wikimedia.org/wiki/File:Johannes,_das_Buch_verschlingend_-_Der_%22Starke_Engel%22,_aus_der_Folge_der_Apokalypse,_Latein-Ausgabe_1511_(SM_31514d).png
+- P. Horálek &amp; J. C. Casado / ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:North_Meets_South_(potw2137a).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Astronomy_for_amateurs_(1904)_(14803684773).jpg
+- Stefano della Bella | CC0 | https://www.metmuseum.org/art/collection/search/412722 (The Met)
+- Anonymous, German, 16th century | CC0 | https://www.metmuseum.org/art/collection/search/838303 (The Met)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/jqw9vesw (Wellcome Collection)
+- John Emslie | Public Domain Mark | https://wellcomecollection.org/works/dmzeqfcb (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/mbg58zgp (Wellcome Collection)
+- Louis Truchy | Public Domain Mark | https://wellcomecollection.org/works/c59q2ewg (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/hd8f72hh (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/j8dbp8s4 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/jjzy79ux (Wellcome Collection)
+- EDrost88 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:2024_Solar_Eclipse_over_Cleveland_Terminal_Tower_-_53650722351.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Solar_eclipse_taken_from_Artemis_II_-_April_2026.jpg
+- NASA/JPL/Space Science Institute | Public domain | https://commons.wikimedia.org/wiki/File:Saturn_eclipse.jpg
+- User:Kalan | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:2008-08-01_Solar_eclipse_progression.jpg
+- Retro 56 | CC0 1.0 | https://stocksnap.io/photo/vintage-camera-I006KPNFBD
+- newyorkpubliclibrary | CC0 1.0 | https://www.rawpixel.com/image/329364/free-illustration-image-owl-barn-vintage
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3004822/free-illustration-image-owl-fox-wild
+- Johns, C. A.; Visger, Jean Allen (Pinder) Owen | Public domain | https://commons.wikimedia.org/wiki/File:British_birds_in_their_haunts_(9785581005).jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/204171 (The Met)
+- Fritz Eichenberg | CC0 | https://www.metmuseum.org/art/collection/search/374660 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/204168 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/12962 (The Met)
+- Abbondio Stazio | CC0 | https://www.metmuseum.org/art/collection/search/189164 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/201967 (The Met)
+- WI-Photos | CC0 | https://commons.wikimedia.org/wiki/File:Neowise_Comet_Wisconsin.jpg
+- RawWriter | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Comet_Tsuchinshan_ATLAS.jpg
+- FoxBill | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Comet_C_2025_A6_Lemmon_and_Northen_lights_in_Maarja-Magdaleena.jpg
+- Louis-Léopold Boilly | Public Domain Mark | https://wellcomecollection.org/works/ncqgzsmf (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5960713/free-public-domain-cc0-photo
+- Robert Walton | Public domain | https://commons.wikimedia.org/wiki/File:1658_map_of_Africa_by_Robert_Walton.jpg
+- Durand | Public domain | https://commons.wikimedia.org/wiki/File:Horizon_de_Paris,_1740.jpg
+- http://www.geographicus.com/mm5/cartographers/homannheirs.txt | Public domain | https://commons.wikimedia.org/wiki/File:1753_Homann_Heirs_Solar_System_Astronomical_Chart_-_Geographicus_-_Schematismus-homannheirs-1753.jpg
+- Unknown artistUnknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Drawing,_Sepulchral_Monument_for_Carlo_Fontana,_after_1795_(CH_18117989).jpg
+- Guillaume de L'Isle | Public domain | https://commons.wikimedia.org/wiki/File:Carte_De_Normandie_ou_sont_marquez_%C3%A9xactemet_Les_Pays_ou_Contr%C3%A9es_enferm_%C3%A9es_dascette_Province_aussi_bien_que_les_Villes,_Bourgs_(MAPS_124).jpg
+- Rigobert Bonne | Public domain | https://commons.wikimedia.org/wiki/File:1775_Bonne_Map_or_Chart_of_the_Spheres_and_Compass_Rose_-_Geographicus_-_Spheres-bonne-1775.jpg
+- http://www.geographicus.com/mm5/cartographers/vuillemin.txt | Public domain | https://commons.wikimedia.org/wiki/File:1852_Vuillemin_Astronomical_and_Cosmographical_Chart_-_Geographicus_-_Cosmographique-vuillemin-1852.jpg
+- Guillaume de L'Isle / Philippe Buache | Public domain | https://commons.wikimedia.org/wiki/File:Carte_marine_de_la_Mer_Caspiene-_lev%C3%A9e_suivant_les_ordres_de_SM_Czariene,_par_Mr_Carl_Vanverden_en_1719,_1720,_et_1721_;_et_(MAPS_101).jpg
+- Gerard Mercator / Isaac Casaubon | Public domain | https://commons.wikimedia.org/wiki/File:Orbis_Terrae_Compendiosa_Descriptio_Quam_ex_Magna_Universali_Mercatoris,_1595.jpg
+- Guillaume de L'Isle | Public domain | https://commons.wikimedia.org/wiki/File:Carte_d%27Amerique_Dres%C3%A9e_pour_l%27usage_du_roy_Par_Guillaume_Delisle_premier_Geographe_de_Sa_Majest%C3%A9_de_l%27Academie_Royale_des_(MAPS_29).jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/287712 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Wiikki | CC0 | https://commons.wikimedia.org/wiki/File:Flag_of_North_Caucasian_Emirate_based_on_banknote_image.jpg
+- Museum of Photographic Arts Collections | No restrictions | https://commons.wikimedia.org/wiki/File:Untitled_(man_and_woman_with_man_in_the_moon)_(5711529440).jpg
+- Giulio Colombo/IAU OAE | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Moon-Mercury-Pleiades_Conjunction_(ann22042af).jpg
+- Horne, Herbert P. (Herbert Percy), 1864-1916 | Public domain | https://commons.wikimedia.org/wiki/File:The_Getty_Center_Library,_Why_ask_for_the_moon_when_we_have_the_stars%3F_-_The_binding_of_books;_an_essay_in_the_history_of_gold-tooled_bindings_(IA_bindingofbookses00horn_0)_(page_2_crop).jpg
+- Albrecht Dürer | CC0 | https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_The_Virgin_with_Hairband_on_a_Crescent_Moon_-_1958.116_-_Cleveland_Museum_of_Art.tif
