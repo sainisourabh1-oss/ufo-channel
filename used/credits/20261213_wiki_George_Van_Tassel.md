@@ -1,0 +1,129 @@
+# Image credits - Integratron का रहस्य: क्या वैज्ञानिक की हत्या हुई थी? (UFO Case)
+
+- NASA | public domain | images.nasa.gov
+- U.S. Navy photo by Photographer’s Mate 3rd Class Tyler Orsburn | Public domain | https://commons.wikimedia.org/wiki/File:US_Navy_051214-N-1573O-031_The_Nimitz-class_aircraft_carrier_USS_John_C._Stennis_(CVN_74)_steams_in_reverse_during_a_scheduled_maneuver_designed_to_test_the_ships_rudders.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:USS_Lexington_(CV-16)_steams_through_floating_ice_in_Boston_Harbor,_Massachusetts_(USA),_on_17_February_1943_(80-G-35657).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Todd Huffman from Phoenix, AZ | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Inflatable_satellite_dish_in_Afghanistan.jpg
+- cogdogblog | CC0 | https://commons.wikimedia.org/wiki/File:Nifty_perspective_low_angle_show_of_a_rusty_satellite_dish._(2761929298).jpg
+- AI-generated illustration (not a real photograph)
+- Z3lvs | CC0 | https://commons.wikimedia.org/wiki/File:Green_oasis_vegetation_in_a_desert_valley_below_a_dark_peak,_Salt_Creek_Hills,_California.jpg
+- Pierce, C.C. (Charles C.), 1861-1946 | Public domain | https://commons.wikimedia.org/wiki/File:View_of_the_desert_looking_west_from_the_Mojave_Mining_District,_ca.1907_(CHS-2418).jpg
+- blmcalifornia | Public domain | https://commons.wikimedia.org/wiki/File:Mojave_Trails_National_Monument_(32916495864).jpg
+- Z3lvs | CC0 | https://commons.wikimedia.org/wiki/File:Dark_mountains_beyond_a_desert_flat_with_scattered_shrubs,_Salt_Creek_Hills,_California.jpg
+- Ryan Hagerty | Public domain | https://commons.wikimedia.org/wiki/File:Mojave_yucca_to_one_side_with_desert_behind.jpg
+- Annette Teng | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Arid_Mojave_-_panoramio.jpg
+- Z3lvs | CC0 | https://commons.wikimedia.org/wiki/File:Desert_shrub_on_a_gravel_slope_below_dark_peaks,_Salt_Creek_Hills,_California.jpg
+- Z3lvs | CC0 | https://commons.wikimedia.org/wiki/File:Leafy_desert_trees_below_rocky_hills,_Salt_Creek_Hills,_California.jpg
+- Z3lvs | CC0 | https://commons.wikimedia.org/wiki/File:Dark_hill_rising_from_a_flat_desert_plain,_Salt_Creek_Hills,_California.jpg
+- blmcalifornia | Public domain | https://commons.wikimedia.org/wiki/File:Snaggletooth,_Mojave_Trails_National_Monument_(53643568255).jpg
+- blmcalifornia | Public domain | https://commons.wikimedia.org/wiki/File:Snaggletooth,_Mojave_Trails_National_Monument_(53643108681).jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/8812016/joshuatree-national-park
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- ESO/P. Horálek | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Night_sky_at_La_Silla_(150121-22-lasilla-360-cc).jpg
+- BLMArizona | Public domain | https://commons.wikimedia.org/wiki/File:Sonoran_Desert_National_Monument_(26095685203).jpg
+- ESO/P. Horálek | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Night_sky_at_La_Silla_(150121-22_lasilla_360-cc).jpg
+- Zdeněk Bardon (bardon.cz)/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Stars_over_La_Silla_(MW-Str_trails_bardon18-CC).jpg
+- D. Kordan/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:ALMA_looks_to_the_night_sky_(dok-1116-cc).jpg
+- G. Brammer/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Laser_guide_stars_(4LGSF_Circle_GBr-CC).jpg
+- ESO/Y. Beletsky | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dark_sky_and_white_desert_%E2%80%94_Snow_pays_a_rare_visit_to_ESO%E2%80%99s_Paranal_Observatory_(potw1132a).tiff
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/60928 (The Met)
+- BLMUtah | Public domain | https://commons.wikimedia.org/wiki/File:Night_Skies_at_Little_Sahara_(49991333898).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Long-Eared_Owl_(39431475760).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Snow_in_July!_(42625700555).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Sandhill_Crane_Pair_Drinking_(54428630154).jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_Lydia_Paulino_Ancestral_House_2026-06-21_Poblacion_San_Miguel_Bulacan_07.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Lydia_Paulino_vda_del_Rosario_Ancestral_House_2026-06-21_Poblacion_San_Miguel_01.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_Lydia_Paulino_Ancestral_House_2026-06-21_Poblacion_San_Miguel_Bulacan_04.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_of_Lydia_Paulino_vda_del_Rosario_Mansion_2026-06-21_Poblacion_San_Miguel_13.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_Lydia_Paulino_Ancestral_House_2026-06-21_Poblacion_San_Miguel_Bulacan_11.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_Lydia_Paulino_Ancestral_House_2026-06-21_Poblacion_San_Miguel_Bulacan_15.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Lydia_Paulino_vda_del_Rosario_Ancestral_House_2026-06-21_Poblacion_San_Miguel_05.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_Lydia_Paulino_Ancestral_House_2026-06-21_Poblacion_San_Miguel_Bulacan_03.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_Lydia_Paulino_Ancestral_House_2026-06-21_Poblacion_San_Miguel_Bulacan_06.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Interior_of_Lydia_Paulino_vda_del_Rosario_Mansion_2026-06-21_Poblacion_San_Miguel_08.jpg
+- P1898 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Lydia_Paulino_vda_del_Rosario_Ancestral_House_2026-06-21_Poblacion_San_Miguel_03.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/471986 (The Met)
+- Wenceslaus Hollar | CC0 | https://www.metmuseum.org/art/collection/search/360858 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/37976 (The Met)
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/45261 (The Met)
+- Markus Spiske from Forchheim, Bavaria Upper Franconia | CC0 | https://commons.wikimedia.org/wiki/File:Night_Sky_@_Baiersdorf_-_Flickr_-_markus_spiske.jpg
+- Zdeněk Bardon/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Yepun_adding_stars_to_the_night_sky_(potw2242a).jpg
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:AT4_under_the_night_sky_(eso-paranal-lv3).jpg
+- Natural Bridges National Monument | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Night_sky_at_Owachomo_Bridge_(9474844734).jpg
+- Laura Gaudette | BY 4.0 | https://www.inaturalist.org/photos/293185043
+- Lic. Kevin Miguel Garibaldi Fierro | BY 4.0 | https://www.inaturalist.org/photos/210133277
+- Logan J.L. Bradley | BY 4.0 | https://www.inaturalist.org/photos/384943526
+- desertnaturalist | BY 4.0 | https://www.inaturalist.org/photos/86179041
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(27).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(30).jpg
+- mypubliclands | Public domain | https://commons.wikimedia.org/wiki/File:-TravelTuesday_with_My_Public_Lands_(23825795249).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(48).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(74).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(38).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(23).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(64).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(84).jpg
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/40197 (The Met)
+- Musō Soseki | CC0 | https://www.metmuseum.org/art/collection/search/60467 (The Met)
+- TIOH | Public domain | https://commons.wikimedia.org/wiki/File:741st_BEB.png
+- Bill Clinton | Public domain | https://commons.wikimedia.org/wiki/File:65_F.R._52823_1995_Presidential_Determination_on_Classified_Information_Concerning_the_Air_Force%27s_Operating_Location_Near_Groom_Lake,_Nevada.png
+- President (1981-1989 : Reagan). White House Photographic Office. 1981-1989 | Public domain | https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Reading_Classified_File_Alone_By_His_Desk_in_The_Oval_Office_-_DPLA_-_ad2b351848cdb68e5177570deefe175b.jpg
+- American official photographer | Public domain | https://commons.wikimedia.org/wiki/File:American_(us)_Embassy_Second_World_War_Photograph_Library-_Classified_Print_Collection_EA65917.jpg
+- Museum Staff | Public domain | https://commons.wikimedia.org/wiki/File:UNSM_P09803-01E.jpg
+- TIOH | Public domain | https://commons.wikimedia.org/wiki/File:53rd_BSB.png
+- Photouploadforscience | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:2024-07-02_Weather_Balloon_Launch_019.jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-329).jpg
+- Photouploadforscience | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:2024-07-02_Weather_Balloon_Launch_027_(1).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/45294 (The Met)
+- Albert Pinkham Ryder | CC0 | https://www.metmuseum.org/art/collection/search/11979 (The Met)
+- Anton Kothgasser | CC0 | https://www.metmuseum.org/art/collection/search/196020 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/11176758/image-cloud-sunset-plant
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Nizami | CC0 | https://www.metmuseum.org/art/collection/search/455057 (The Met)
+- Jeremias Metzger | CC0 | https://www.metmuseum.org/art/collection/search/209211 (The Met)
+- Edme Jeaurat, Jean-Marie Delatre | Public Domain Mark | https://wellcomecollection.org/works/yzr7c7vy (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
