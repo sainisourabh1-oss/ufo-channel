@@ -1,0 +1,116 @@
+# Image credits - क्लोज़ एनकाउंटर का वैज्ञानिक पैमाना: हाइनेक की गुप्त फाइलें (UFO Scale)
+
+- Bsteeve | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:New_Discovery!_The_Phantom_Singer_Nebula.jpg
+- International Gemini Observatory/NOIRLab/NSF/AURA Image processing: T.A. Rector (University of Alaska Anchorage/NSF’s NO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hidden_Among_Supernovae_(iotw2403a).jpg
+- J. Looten/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:In_preparation_for_the_dark_night_(potw2548a).jpg
+- Y. Beletsky (LCO)/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Paranal_nights_(potw1401a).tiff
+- Jan Muller | CC0 | https://www.metmuseum.org/art/collection/search/374030 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Fra Angelico and Fra Filippo Lippi (1395 - 1455) – painter (Italian) Born in Italy, Mugello, Vicchio. Died in Italy, Rom | Public domain | https://commons.wikimedia.org/wiki/File:Fra_Angelico,_Fra_Filippo_Lippi,_The_Adoration_of_the_Magi.jpg
+- unknown | Public domain | https://commons.wikimedia.org/wiki/File:Red_Bank_School_Northeastern_California_Historical_Photograph_Collection_Digital_Repository_Meriam_Library._California_State_University,_Chico.jpg
+- Lodo27 from Moscow, Russia / Lodo | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Schelkovskoe_shosse_D77_SRI_Cyclone.jpg
+- Biswarup Ganguly | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:CSIR-IICB_Translational_Research_Unit_Of_Excellence_-_CN_6_-_Sector_V_-_Salt_Lake_City_-_Kolkata_2017-08-08_3890.JPG
+- Biswarup Ganguly | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:CSIR-IICB_Translational_Research_Unit_Of_Excellence_-_CN_6_-_Sector_V_-_Salt_Lake_City_-_Kolkata_2017-06-21_2537.JPG
+- Biswarup Ganguly | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:CSIR-IICB_Translational_Research_Unit_Of_Excellence_-_CN_6_-_Sector_V_-_Salt_Lake_City_-_Kolkata_2017-06-21_2536.JPG
+- NASA/Tony Landis | Public domain | https://commons.wikimedia.org/wiki/File:Super_Guppy_N941_NASA.jpg
+- NASA/Tony Landis | Public domain | https://commons.wikimedia.org/wiki/File:Members_of_the_flight_and_ground_crews_prepare_to_unload_equipment_from_NASA%27s_B377SGT_Super_Guppy_T_DVIDS727520.jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/156400 (The Met)
+- Emile Gsell | CC0 | https://www.metmuseum.org/art/collection/search/286880 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/35882 (The Met)
+- NASA Earth Observatory images by Michala Garrison, using VIIRS day-night band data from the Suomi National Polar-orbitin | Public domain | https://commons.wikimedia.org/wiki/File:Bryce_Canyon_at_Night_(153100_-_vir_20240609_lrg).jpg
+- Anick Bhuiyan | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Light_people_and_nature_Chattogram,Bangladesh.jpg
+- epSos.de | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Magic_Tree_in_the_Cold_Winter_Night_with_Dark_Blue_Sky.jpg
+- KPNO/NOIRLab/NSF/AURA | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Sun_Gazer_(iotw2042a).tiff
+- Martinus Rørbye | Public domain | https://commons.wikimedia.org/wiki/File:Martinus_R%C3%B8rbye_-_Artillerister_holder_vagt_ved_begfakler_i_anledning_af_Frederik_VIIs_og_prinsesse_Vilhelmines_form%C3%A6ling_-_1828.png
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_gateway_to_the_Sahara;_observations_and_experiences_in_Tripoli_(1909)_(14598246978).jpg
+- René Boyvin | CC0 | https://www.metmuseum.org/art/collection/search/787840 (The Met)
+- Pietro Testa | CC0 | https://www.metmuseum.org/art/collection/search/437784 (The Met)
+- James McNeill Whistler | CC0 | https://www.metmuseum.org/art/collection/search/372697 (The Met)
+- Dwight William Tryon | CC0 | https://www.metmuseum.org/art/collection/search/12832 (The Met)
+- Till Niermann | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:ABC_portable_typewriter_(2).jpg
+- Audriusa | Public domain | https://commons.wikimedia.org/wiki/File:Typewriter_segment.jpg
+- AI-generated illustration (not a real photograph)
+- Felix Octavius Carr Darley | CC0 | https://www.metmuseum.org/art/collection/search/339866 (The Met)
+- Hendrick Goltzius | CC0 | https://www.metmuseum.org/art/collection/search/360269 (The Met)
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1962.279.329.b
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1914.639
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/2005.145.55.a
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1962.279.328.a
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1962.279.20.a
+- Nicole | BY 4.0 | https://www.inaturalist.org/photos/332763310
+- NASA/KSC | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Transit.jpg
+- NASA Hubble Space Telescope | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Atlantis_on_Launch_Pad_(28026561445).jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launches_on_STS-61-C.jpg
+- Kim Shiflett | Public domain | https://commons.wikimedia.org/wiki/File:Atlantis_on_its_way.jpg
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/mj8uwjhy (Wellcome Collection)
+- McGovern, John. [from old catalog] | No restrictions | https://commons.wikimedia.org/wiki/File:The_fireside_university_of_modern_invention,_discovery,_industry_and_art_for_home_circle_study_and_entertainment_(1902)_(14798792703).jpg
+- Félix Bonfils | CC0 | https://www.metmuseum.org/art/collection/search/261777 (The Met)
+- Jacob Matham | CC0 | https://www.metmuseum.org/art/collection/search/349137 (The Met)
+- Adam Perelle | CC0 | https://www.metmuseum.org/art/collection/search/364923 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/206778 (The Met)
+- Léon Davent | CC0 | https://www.metmuseum.org/art/collection/search/336956 (The Met)
+- Louis Gustave Taraval | CC0 | https://www.metmuseum.org/art/collection/search/341734 (The Met)
+- NASA | public domain | images.nasa.gov
+- Betsi-Fang artist | CC0 | https://www.metmuseum.org/art/collection/search/312196 (The Met)
+- Michelangelo Buonarroti | CC0 | https://www.metmuseum.org/art/collection/search/337497 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/812122 (The Met)
+- Winslow Homer | CC0 | https://www.metmuseum.org/art/collection/search/369663 (The Met)
+- COD Newsroom | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:College_of_DuPage_Students_Launch_Science_Balloon_2018_25.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_Seventy-seventh_Pennsylvania_at_Shiloh_-_History_of_the_regiment;_the_battle_of_Shiloh_(1905)_(14595426059).jpg
+- Wells, Spencer, 1818-1897 | No restrictions | https://commons.wikimedia.org/wiki/File:Diseases_of_the_ovaries_-_their_diagnosis_and_treatment_(1872)_(14779616324).jpg
+- Internet Archive Book Images | Public domain | https://commons.wikimedia.org/wiki/File:The_life-history_of_British_lizards_-_and_their_local_distribution_in_the_British_Isles_(1903)_(14596291949).jpg
+- Internet Archive Book Images | Public domain | https://commons.wikimedia.org/wiki/File:The_life-history_of_British_lizards_and_their_local_distribution_in_the_British_Isles_(1903)_(14781179631).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Ridpath%27s_Universal_history_-_an_account_of_the_origin,_primitive_condition_and_ethnic_development_of_the_great_races_of_mankind,_and_of_the_principal_events_in_the_evolution_and_progress_of_the_(14768239324).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Ridpath%27s_Universal_history_-_an_account_of_the_origin,_primitive_condition_and_ethnic_development_of_the_great_races_of_mankind,_and_of_the_principal_events_in_the_evolution_and_progress_of_the_(14583916318).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Ridpath%27s_history_of_the_world;_being_an_account_of_the_ethnic_origin,_primitive_estate,_early_migrations,_social_conditions_and_present_promise_of_the_principal_families_of_men_(1897)_(14596650320).jpg
+- Dodsworth, William, active 1792-1814 | No restrictions | https://commons.wikimedia.org/wiki/File:An_historical_account_of_the_Episcopal_see,_and_cathedral_church,_of_Sarum,_or_Salisbury_-_comprising_biographical_notices_of_the_bishops_-_the_history_of_the_establishment,_from_the_earliest_period_-_(14749302616).jpg
+- Internet Archive Book Images | Public domain | https://commons.wikimedia.org/wiki/File:The_life-history_of_British_lizards_and_their_local_distribution_in_the_British_Isles_(1903)_(14784312605).jpg
+- Peter Paul Rubens, Schelte a Bolswert | Public Domain Mark | https://wellcomecollection.org/works/nty2ztbx (Wellcome Collection)
+- Harold Copping, London Missionary Society | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/u4hc2hwe (Wellcome Collection)
+- European Southern Astronomy (ESO) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_planetary_nebula_Fleming_1_seen_with_ESO%E2%80%99s_Very_Large_Telescope.tiff
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Normal_offering_(1912)_(14597623970).jpg
+- European Space Agency | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Different_generations_ESA18901085.tiff
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Annual_catalogue_of_Trinity_College_(Durham,_N.C.)_(1899)_(14763624952).jpg
+- NASA and G. Bacon (STScI) | Public domain | https://commons.wikimedia.org/wiki/File:Artist%27s_impression_of_pulsar_planet_B1620-26c.jpg
+- CTIO/NOIRLab/DOE/NSF/AURA; Image Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin &amp | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Dark_Energy_Camera_Images_Cometary_Globule_CG_4_(noirlab2412a).jpg
+- G.J.Jacoby, M.J.Pierce/NOIRLab/NSF/AURA/ | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Irregular_Spiral_IC4182_(noao-02203).tiff
+- ESA/Webb, NASA &amp; CSA, M. Meixner | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_life_and_times_of_dust_(potm2307a).tiff
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Annual_catalogue_of_Saint_Anselm%27s_College_(1906)_(14598308209).jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_9.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_26.jpg
+- J. M. W. Turner, William Bernard Cooke | Public Domain Mark | https://wellcomecollection.org/works/ejw2r5pb (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/pvwzyswy (Wellcome Collection)
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:An_historical_account_of_the_old_State_house_of_Pennsylvania_now_known_as_the_Hall_of_independence_(1876)_(14782604754).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Medical_library_and_historical_journal_(1903)_(14591933549).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Records_and_papers_of_the_New_London_county_historical_society_(1890)_(14799321413).jpg
+- Sipes, William B., d. 1905;
+
+Pennsylvania Railroad. Passenger Dept | No restrictions | https://commons.wikimedia.org/wiki/File:The_Pennsylvania_railroad-_its_origin,_construction,_condition,_and_connections._Embracing_historical,_descriptive,_and_statistical_notices_of_cities,_towns,_villages,_stations,_industries,_and_(14757005211).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Interior_of_Reading_and_Writing_Room_from_south._-_Army_and_Navy_Young_Mens%27_Christian_Association_(YMCA),_50_Washington_Street,_Newport,_Newport_County,_RI_HABS_RI,3-NEWP,79-10.tif
+- Beers, F. W. (Frederick W.)
+F.W. Beers &amp; Co.
+Ferd. Mayer &amp; Co. | Public domain | https://commons.wikimedia.org/wiki/File:Lewis_M._Brown,_30_Broad_Street,_room_11,_New-York_..._Edenville_Rock_Oil_Works,_manufacturers_and_dealers_in_best_Pennsylvania_(IA_dr_lewis-m-brown-30-broad-street-room-11-new-york-edenville-rock-oil-w-00604101).jpg
+- National Museum of  Health and Medicine | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Reading_Room,_Army_Medical_Library_(NCP_000649),_National_Museum_of_Health_and_Medicine_(5062505030).jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Broadway_from_4th_Street_looking_north,_Los_Angeles,_ca.1880-1900_(CHS-156.1).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Reading_and_Writing_Room,_detail_looking_north_at_fireplace._-_Army_and_Navy_Young_Mens%27_Christian_Association_(YMCA),_50_Washington_Street,_Newport,_Newport_County,_RI_HABS_RI,3-NEWP,79-11.tif
+- Judy Schmidt from Fresh Meadows, NY, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Infrared_Rho_Ophiuchi_Complex.jpg
+- Abubakr Saeed from Muscat, Oman, Sudan | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Chasing_shadows_-_Flickr_-_Abubakr_Saeed.jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/7665320/image-moon-art-vintage
+- Winslow Homer | CC0 | https://www.metmuseum.org/art/collection/search/392180 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- U.S. Department of Defense | CC0 1.0 | https://www.rawpixel.com/image/3315403/free-photo-image-barge-black-sea-boat
