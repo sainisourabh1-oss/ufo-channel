@@ -1,0 +1,136 @@
+# Image credits - क्या सरकारें UFO का सच छिपा रही हैं? दावे बनाम सबूत (UFO Case)
+
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jeaurat, Etienne, 1699-1789., Jean-Joseph Balechou | Public Domain Mark | https://wellcomecollection.org/works/sxfyk5ec (Wellcome Collection)
+- St. Pancras Industrial School (London, England) | Public Domain Mark | https://wellcomecollection.org/works/s8cdzpy7 (Wellcome Collection)
+- Leonardo da Vinci, Wenceslaus Hollar | Public Domain Mark | https://wellcomecollection.org/works/a4hdd4tb (Wellcome Collection)
+- Desi Sangye Gyatso | Public Domain Mark | https://wellcomecollection.org/works/wxarwnrx (Wellcome Collection)
+- Christian Leberecht Vogel, Robert William Wallis | Public Domain Mark | https://wellcomecollection.org/works/kz76cbb3 (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/wed6hzr7 (Wellcome Collection)
+- Maarten van Heemskerck, Cornelis Cort | Public Domain Mark | https://wellcomecollection.org/works/dpvqc2af (Wellcome Collection)
+- Sant, James, 1820-1916. | Public Domain Mark | https://wellcomecollection.org/works/zryd9nu9 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/m5rhdg52 (Wellcome Collection)
+- Barrett, active 1796 | Public Domain Mark | https://wellcomecollection.org/works/cbg7f99c (Wellcome Collection)
+- Jeaurat, Etienne, 1699-1789., Simon, John, 1675-approximately 1755 | Public Domain Mark | https://wellcomecollection.org/works/m34vne5h (Wellcome Collection)
+- NASA | CC0 1.0 | https://www.rawpixel.com/image/418680/free-photo-image-spaceship-aerospace-nasa
+- NASA | CC0 1.0 | https://www.rawpixel.com/image/441735/free-photo-image-nasa-mercury-launch
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_10).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:School_architecture;_a_handy_manual_for_the_use_of_architects_and_school_authorities_(1910)_(14779468004).jpg
+- Ziff-Davis Publishing / Arnold Kohn | Public domain | https://commons.wikimedia.org/wiki/File:Amazing_stories_194605.jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_8).jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_3).jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_19).jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_11).jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_9).jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_5).jpg
+- Marine Digest | No restrictions | https://commons.wikimedia.org/wiki/File:Marine_Digest,_v.25,_no.18,_Dec._7,_1946_-_DPLA_-_7ceca3f8d8d3159ff2982f14f579ec81_(page_4).jpg
+- Bigul Malayi | CC0 1.0 | https://wordpress.org/photos/photo/23067461d5/
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9199095/image-vintage-books-public-domain
+- War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured R | Public domain | https://commons.wikimedia.org/wiki/File:KU-3402_-_DPLA_-_49b90055812d65d6a09a3fdf23a7af33_(page_21).jpg
+- Massachusetts. Guardians of Indians | Public domain | https://commons.wikimedia.org/wiki/File:Mashpee_Accounts,_1800_-_DPLA_-_a6557391cf728d2cfb34e2449e53ca93_(page_1).jpg
+- Department of Defense. Department of the Army. The Adjutant General's Office. Administrative Services Division. Departme | Public domain | https://commons.wikimedia.org/wiki/File:KSU-1711_-_DPLA_-_38e1f3775d5e2ef40e0dd3b5462180db_(page_19).jpg
+- Department of Defense. Department of the Army. The Adjutant General's Office. Administrative Services Division. Departme | Public domain | https://commons.wikimedia.org/wiki/File:KSU-1711_-_DPLA_-_38e1f3775d5e2ef40e0dd3b5462180db_(page_14).jpg
+- Massachusetts. Guardians of Indians | Public domain | https://commons.wikimedia.org/wiki/File:Mashpee_Accounts,_1769_-_DPLA_-_2069fbd955c7bbd427b4328f1569e668_(page_2).jpg
+- War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured R | Public domain | https://commons.wikimedia.org/wiki/File:KU-3402_-_DPLA_-_49b90055812d65d6a09a3fdf23a7af33_(page_26).jpg
+- War Department. The Adjutant General's Office. Administrative Services Division. Departmental Records Branch. Captured R | Public domain | https://commons.wikimedia.org/wiki/File:KU-3402_-_DPLA_-_49b90055812d65d6a09a3fdf23a7af33_(page_9).jpg
+- Department of Defense. Department of the Army. The Adjutant General's Office. Administrative Services Division. Departme | Public domain | https://commons.wikimedia.org/wiki/File:KSU-1711_-_DPLA_-_38e1f3775d5e2ef40e0dd3b5462180db_(page_23).jpg
+- Department of Defense. Department of the Army. The Adjutant General's Office. Administrative Services Division. Departme | Public domain | https://commons.wikimedia.org/wiki/File:KSU-1711_-_DPLA_-_38e1f3775d5e2ef40e0dd3b5462180db_(page_3).jpg
+- Antoine Louis François Sergent dit Sergent-Marceau | Public Domain Mark | https://wellcomecollection.org/works/m7697n89 (Wellcome Collection)
+- Wilfredo Rodríguez (Wilfredor) | CC0 | https://commons.wikimedia.org/wiki/File:Jacques-Cartier_River_and_Montagne_de_la_Sautauriski_on_a_cloudy_morning.jpg
+- Wilfredo Rodríguez (Wilfredor) | CC0 | https://commons.wikimedia.org/wiki/File:U-shaped_valley_of_the_Jacques-Cartier_River.jpg
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/gb5ae9cb (Wellcome Collection)
+- usdoe | CC0 1.0 | https://www.rawpixel.com/image/8733418/photo-image-vintage-airplane-public-domain
+- ChrisEdwardsCE | CC0 1.0 | https://wordpress.org/photos/photo/7146340581/
+- Pedro Ribeiro Simões from Lisboa, Portugal | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Harmony_(1931)_-_Arshile_Gorky_(c.1904_-_1948)_(24913980149).jpg
+- Weser-Flugzeugbau | CC0 | https://commons.wikimedia.org/wiki/File:Focke-Achgelis_Fa_330A-1_Bachstelze_(Water_Wagtail)_-_DPLA_-_8270b64e603a3522a3224c89a835b35c_(page_2).jpg
+- Steve Wittman | CC0 | https://commons.wikimedia.org/wiki/File:Wittman_Special_20_%22Buster%22_-_DPLA_-_f0f3d1d8e13666bfb7409c30f36c7319_(page_10).jpg
+- Pedro Ribeiro Simões from Lisboa, Portugal | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Portrait_of_Vartoosh_(1933)_-_Arshille_Gorky_(c.1904-1948)_(24490477607).jpg
+- Steve Wittman | CC0 | https://commons.wikimedia.org/wiki/File:Wittman_Special_20_%22Buster%22_-_DPLA_-_f0f3d1d8e13666bfb7409c30f36c7319_(page_9).jpg
+- Steve Wittman | CC0 | https://commons.wikimedia.org/wiki/File:Wittman_Special_20_%22Buster%22_-_DPLA_-_f0f3d1d8e13666bfb7409c30f36c7319_(page_3).jpg
+- Weser-Flugzeugbau | CC0 | https://commons.wikimedia.org/wiki/File:Focke-Achgelis_Fa_330A-1_Bachstelze_(Water_Wagtail)_-_DPLA_-_8270b64e603a3522a3224c89a835b35c_(page_1).jpg
+- Mississippi Department of Archives and History | No restrictions | https://commons.wikimedia.org/wiki/File:Elect_Rutherford_H._Rouser_(26276484842).jpg
+- Mississippi Department of Archives and History | No restrictions | https://commons.wikimedia.org/wiki/File:Elect_Mrs._Betty_Robinson_(26328220991).jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6313694/image-frame-vintage-public-domain
+- International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gemini_Observatory_telescope_shutdown_(noirlab-shutdown-480).tiff
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_021.jpg
+- AndyScott | CC0 | https://commons.wikimedia.org/wiki/File:King%27s_Observatory,_Kew,_the_observatory_dome_with_telescope.jpg
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_023.jpg
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_031.jpg
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_035.jpg
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_037.jpg
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_004.jpg
+- museumofnewzealand | CC0 1.0 | https://www.rawpixel.com/image/9926425/reverend-leonard-monk-isitt-17-jun-1933-spencer-digby-studios
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6852426/photo-image-airplane-people-art
+- museumofnewzealand | CC0 1.0 | https://www.rawpixel.com/image/9861482/eggers-02-december-1940-spencer-digby-studios
+- rijksmuseum | CC0 1.0 | https://www.rawpixel.com/image/13760678/photo-image-face-person-men
+- museumofnewzealand | CC0 1.0 | https://www.rawpixel.com/image/13030699/two-men-and-dog
+- usdhs | CC0 1.0 | https://www.rawpixel.com/image/11072639/photo-image-person-public-domain-black
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6972369/sen-jas-watson-112823
+- museumofnewzealand | CC0 1.0 | https://www.rawpixel.com/image/13029573/three-men-the-beach-paraparaumu-1920s-1930s-roland-searle
+- museumofnewzealand | CC0 1.0 | https://www.rawpixel.com/image/9859485/eggers-02-december-1940-spencer-digby-studios
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6752861/photo-image-men-building-black
+- museumofnewzealand | CC0 1.0 | https://www.rawpixel.com/image/9920585/mr-dean-jack-eyre-16-february-1956-spencer-digby-studios
+- Johann Wilhelm Meil | Public Domain Mark | https://wellcomecollection.org/works/cqwm65z9 (Wellcome Collection)
+- Swimdb | CC0 | https://commons.wikimedia.org/wiki/File:Aberdeen_Road_L_Ron_Hubbard_Landmark_Site.jpg
+- Robert Gibson Jones | Public domain | https://commons.wikimedia.org/wiki/File:Robert_Gibson_Jones_-_cover_of_Fantastic_Adventures_for_October_1950.jpg
+- Josh from Washington, D.C., USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:2008_09_The_L._Ron_Hubbard_House_01.jpg
+- ajay_suresh | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:L._Ron_Hubbard_House_(55264815791).jpg
+- Los Angeles Daily News | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:L._Ron_Hubbard_in_1950_(3x4_cropped).jpg
+- KPNO/NOIRLab/NSF/AURA/P. Marenfeld | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky3-5184x3456-CC).jpg
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:360%C2%B0_night_sky_over_Cerro_Armazones_(armazones-360exp).jpg
+- TMT International Observatory | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Thirty_Meter_Telescope_Night_Sky_(TMTNightBlueSky).jpg
+- Joshua Tree National Park | Public domain | https://commons.wikimedia.org/wiki/File:Night_Sky_Festival_2018-Man_with_telescope_(44969761805).jpg
+- Dave Jones/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Night_sky_at_La_Silla_(dave-jones-14).jpg
+- KPNO/NOIRLab/NSF/AURA/ P. Marenfeld | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Starry_Sky_over_the_WIYN_3_5-meter_Telescope_(WIYN-09m-NightSky-5184x3456-CC).tiff
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:One_Auxiliary_Telescope_under_the_sky_(eso0651b).jpg
+- M. P. Hubbell | Public domain | https://commons.wikimedia.org/wiki/File:Hubbell%27s_Toledo_blue_book-_a_family_and_social_directory_of_Toledo_and_vicinity_1906_-_DPLA_-_5cbf62032e01afa397c3c443b5bc5cd9_(page_399).jpg
+- M. P. Hubbell | Public domain | https://commons.wikimedia.org/wiki/File:Hubbell%27s_Toledo_blue_book-_a_family_and_social_directory_of_Toledo_and_vicinity_1910_-_DPLA_-_a7c827f36323136865d157e6d13e5182_(page_364).jpg
+- M. P. Hubbell | Public domain | https://commons.wikimedia.org/wiki/File:Hubbell%27s_Toledo_blue_book-_a_family_and_social_directory_of_Toledo_and_vicinity_1908_-_DPLA_-_64b89db6c93ed99d1d2f8a22a2936a76_(page_111).jpg
+- M. P. Hubbell | Public domain | https://commons.wikimedia.org/wiki/File:Hubbell%27s_Toledo_blue_book-_a_family_and_social_directory_of_Toledo_and_vicinity_1908_-_DPLA_-_64b89db6c93ed99d1d2f8a22a2936a76_(page_53).jpg
+- M. P. Hubbell | Public domain | https://commons.wikimedia.org/wiki/File:Hubbell%27s_Toledo_blue_book-_a_family_and_social_directory_of_Toledo_and_vicinity_1910_-_DPLA_-_a7c827f36323136865d157e6d13e5182_(page_103).jpg
+- Jakob Matthias Schmutzer, Johann Kaspar Lavater | Public Domain Mark | https://wellcomecollection.org/works/mhya42ez (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/zj7qskha (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Pete Souza | Public domain | https://commons.wikimedia.org/wiki/File:Classified_document_on_Resolute_desk.jpg
+- RestrictedData from Washington, DC | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:%22Secret-Restricted_Data%22_cover_sheet_(6322546385).jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Place_de_la_Concorde,_Luxor_Obelisk,_Paris,_France.jpg
+- RestrictedData from Washington, DC | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:%22Confidential%22_coversheet_(6323055606).jpg
+- Pete Souza | Public domain | https://commons.wikimedia.org/wiki/File:P060809PS-0057_(3647631827).jpg
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6855177/photo-image-people-art-microphone
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6735907/image-people-art-microphone
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6858973/photo-image-art-microphone-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6841356/photo-image-people-art-microphone
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6737473/image-people-art-microphone
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Swedish%E2%80%93ESO_Submillimetre_Telescope_and_control_room_at_La_Silla_Observatory_in_Chile_(sestandcontrol).tiff
+- Used with permission from University of Arizona, David Harvey, photographer | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Submillimeter_Telescope_(SMT)_at_the_Arizona_Radio_Observatory_(eso1229d).jpg
+- International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gemini_Observatory_telescope_shutdown_(noirlab-shutdown-628).jpg
+- NASA / ESA / Hubble heritage team / Chandra Observatory / Large Bincocular Telescope | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:SDSS_J084905.51%2B111447.2_composite_image_with_Chandra_Observatory_Hubble_space_telescope_and_The_Large_Binocular_Telescope.png
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_European_Extremely_Large_Telescope.jpg
+- The Fun Chronicles | CC0 | https://commons.wikimedia.org/wiki/File:Astronomical_Telescope_at_Griffith_Observatory_-_54083861001.jpg
+- International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gemini_Observatory_telescope_shutdown_(noirlab-shutdown-435).jpg
+- International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gemini_Observatory_telescope_shutdown_(noirlab-shutdown-438).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
