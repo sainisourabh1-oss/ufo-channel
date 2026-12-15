@@ -1,0 +1,157 @@
+# Image credits - क्या प्राचीन भगवान अंतरिक्ष यात्री थे? सबूतों की पड़ताल (Ancient Aliens)
+
+- Matthaeus (Matthäus) Merian (1593-1650) | Public domain | https://commons.wikimedia.org/wiki/File:Ezekiel-Vision-Merkaba.jpg
+- Mbzt | Public domain | https://commons.wikimedia.org/wiki/File:P1150882_Louvre_Relief_Dudu_AO2394_rwk.jpg
+- The original uploader was IronyWrit at English Wikipedia. | Public domain | https://commons.wikimedia.org/wiki/File:Mesopotamian_cylinder_seal_impression.jpg
+- Olek95 | Public domain | https://commons.wikimedia.org/wiki/File:Hieroglif_z_Abydos.jpg
+- Warren LeMay from Chicago, IL, United States | CC0 | https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(40936250113).jpg
+- Jerome Bon from Paris, France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza_(2428311384).jpg
+- Warren LeMay from Chicago, IL, United States | CC0 | https://commons.wikimedia.org/wiki/File:Temple_Ruins,_Great_Pyramid,_Giza,_GG,_Egypt_(47902734881).jpg
+- Jerome Bon from Paris, France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Khafre%27s_Pyramid_at_Giza_(2427492641).jpg
+- Warren LeMay from Chicago, IL, United States | CC0 | https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47902738551).jpg
+- Warren LeMay from Chicago, IL, United States | CC0 | https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47850661192).jpg
+- Warren LeMay from Chicago, IL, United States | CC0 | https://commons.wikimedia.org/wiki/File:Temple_Ruins,_Great_Pyramid,_Giza,_GG,_Egypt_(47902735801).jpg
+- Warren LeMay from Chicago, IL, United States | CC0 | https://commons.wikimedia.org/wiki/File:Great_Pyramid_(Pyramid_of_Cheops_Khufu),_Giza,_GG,_EGY_(47850683182).jpg
+- V Manninen from Funland | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Giza_pyramids,_Egypt_(2743503805).jpg
+- Related names:
+
+Burns and McDonnel
+Reynolds Electrical and Engineering Corporation
+EGandG Photographic Services, contrac | Public domain | https://commons.wikimedia.org/wiki/File:East_and_north_elevations,_facing_southwest_(Note-_B-W_scale_on_east_elevation_in_1-2_ft_increments)_-_Nevada_Test_Site,_Reactor_Maintenance_and_Disassembly_Complex,_Junior_Hot_HABS_NEV,12-MERC.V,1A-3.tif
+- AEC-NASA | Public domain | https://commons.wikimedia.org/wiki/File:XECF_-_GPN-2002-000142.jpg
+- Steve Jurvetson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Soviet_UR-200_Rocket_Engine_(1963).jpg
+- Related names:
+
+Burns and McDonnel
+Reynolds Electrical and Engineering Corporation
+EGandG Photographic Services, contrac | Public domain | https://commons.wikimedia.org/wiki/File:Close-up_of_open_doors_on_west_elevation,_facing_east_(Note-_B-W_scale_in_doorway_is_in_1-2_ft_increments)_-_Nevada_Test_Site,_Reactor_Maintenance_and_Disassembly_Complex,_HABS_NEV,12-MERC.V,1A-9.tif
+- AEC-NASA | Public domain | https://commons.wikimedia.org/wiki/File:NERVA_XE_nuclear_rocket_engine_being_transported_to_test_stand_-_GPN-2002-000143.jpg
+- NASA Stennis Space Center / Troy Frisbie | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Stennis_Leaders_Visit_Capitol_Hill_(SSC-20240918-s00948).jpg
+- Related names:
+
+Burns and McDonnel
+Reynolds Electrical and Engineering Corporation
+EGandG Photographic Services, contrac | Public domain | https://commons.wikimedia.org/wiki/File:East_elevation,_facing_west_(Note-_B-W_scale_on_east_elevation_in_1-2_ft_increments)_-_Nevada_Test_Site,_Reactor_Maintenance_and_Disassembly_Complex,_Junior_Hot_Cell,_Jackass_HABS_NEV,12-MERC.V,1A-4.tif
+- Théodore Jacoubet | Public domain | https://commons.wikimedia.org/wiki/File:Atlas_de_Jacoubet_-_11._Sheets_28-30_-_David_Rumsey.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:British_Library_fragment_of_the_Testament_of_Ba.jpg
+- Théodore Jacoubet | Public domain | https://commons.wikimedia.org/wiki/File:Atlas_de_Jacoubet_-_20._Index_-_Sheets_48,_52_-_David_Rumsey.jpg
+- Théodore Jacoubet | Public domain | https://commons.wikimedia.org/wiki/File:Atlas_de_Jacoubet_-_16._Sheets_40-42_-_David_Rumsey.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Chainarol_(lit._%22Way_of_the_Warrior%22)_%E2%80%94_Classical_Meitei_Language_Text_%E2%80%94_Chronicle_of_27_historical_combats_%E2%80%94_Traditional_Meetei_Mayek_Script_%E2%80%94_Ancient_Kangleipak_Civilization_(Early_Manipur).jpg
+- PantheraLeo1359531 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Komplex_Hospital_20220628_HOF05587_20221229000692.png
+- Unknown author | CC0 | https://commons.wikimedia.org/wiki/File:Cross-_Latin_Kingdom_of_Jerusalem--Panel-_Rhine-Meuse_region,_Gothic_period_-_Reliquary_of_the_True_Cross_-_1952.89_-_Cleveland_Museum_of_Art.jpg
+- Institute for the Study of the Ancient World | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Latin_Epigraphy_at_Dougga_(I)_-_isawnyu.jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Restoration_House,_Charles_Dickens_and_Rochester_(1880)_(14581635499).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_story_of_the_greatest_nations;_a_comprehensive_history,_extending_from_the_earliest_times_to_the_present,_founded_on_the_most_modern_authorities,_and_including_chronological_summaries_and_(14784131665).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Journey_through_Arabia_Petraea,_to_Mount_Sinai,_and_the_excavated_city_of_Petra,_the_edom_of_the_prophesis_(1836)_(14801210593).jpg
+- Dr Henry Oakeley | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/wv9pbprw (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Galaxy_photographed_in_Wae_Rebo_village,_Flores_Island,_Indonesia,_20250823_2008_2937.jpg
+- NASA/JPL-Caltech/R. Hurt (SSC/Caltech); derivative work by Tobias ToBeFree Frei, tfrei.de | CC0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Map_Cartesian_Coordinate_System_A4.png
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6976250/photo-image-space-people-vintage
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6675283/png-sticker-vintage
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9975358/photo-image-background-galaxies-space
+- themet | CC0 1.0 | https://www.rawpixel.com/image/7874120/photo-image-horse-space-art
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6677625/vector-vintage-public-domain-black
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9976383/photo-image-space-vintage-airplane
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/8906775/image-texture-arts-vintage
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6954588/photo-image-stars-vintage-technology
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6977016/photo-image-space-people-vintage
+- Till Niermann | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:ABC_portable_typewriter_(3).jpg
+- Jiří Sedláček (Frettie) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Keys_of_Consul_typewriter.jpg
+- Audrius Meskauskas | Public domain | https://commons.wikimedia.org/wiki/File:TypewriterHermes.jpg
+- NASA | public domain | images.nasa.gov
+- Noël Hallé | Public Domain Mark | https://wellcomecollection.org/works/shaz7hsb (Wellcome Collection)
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:A_guide_to_the_third_and_fourth_Egyptian_rooms_-_predynastic_antiquites,_mummied_birds_and_animals,_portrait_statues,_figures_of_gods,_tools,_implements_and_weapons,_scarabs,_amulets,_jewellery,_and_(14564612278).jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6261547/image-vintage-public-domain-art
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6017974/photo-image-public-domain-circle-free
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/13962562/photo-image-frame-person-sky
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/9007564/png-white-background-people
+- nationalgalleryofart | CC0 1.0 | https://www.rawpixel.com/image/10005232/the-first-naval-battle-c-1614-jacques-callot
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6979050/naval-review-secty-daniels-garrison
+- U.S. Forest Service (source) | CC0 1.0 | https://www.rawpixel.com/image/8728359/photo-image-public-domain-ocean-person
+- nationalgalleryofart | CC0 1.0 | https://www.rawpixel.com/image/10005274/the-second-naval-battle-c-1614-jacques-callot
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6994762/uss-culgoa-naval-review-oct-1912
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/409841 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/811301 (The Met)
+- Jan Gerard Smits | CC0 | https://www.metmuseum.org/art/collection/search/372892 (The Met)
+- Simon Denis | CC0 | https://www.metmuseum.org/art/collection/search/438643 (The Met)
+- NASA | public domain | images.nasa.gov
+- Ministerio de Defensa del Perú from Perú, Perú | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Peruvian_submarine_being_overhauled_in_September_2021_(3).jpg
+- The Library of Congress | Public domain | https://commons.wikimedia.org/wiki/File:Submarine,_American_LOC_20177551161.jpg
+- Ministerio de Defensa del Perú from Perú, Perú | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Peruvian_submarine_being_overhauled_in_September_2021_(4).jpg
+- Heidi Meudt | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Submarine_in_Parc_de_la_Villette_Paris_July_2026.jpg
+- SpaceX | CC0 | https://commons.wikimedia.org/wiki/File:Iridium-1_Launch_(32312419215).jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/313343 (The Met)
+- Nasca artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/316270 (The Met)
+- Recuay artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/310189 (The Met)
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/73299 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/313251 (The Met)
+- Inca artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/319487 (The Met)
+- Inca artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/313267 (The Met)
+- John Beasley Greene | CC0 | https://www.metmuseum.org/art/collection/search/283148 (The Met)
+- Stefano della Bella | CC0 | https://www.metmuseum.org/art/collection/search/410853 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408555 (The Met)
+- Willem van de Velde I | CC0 | https://www.metmuseum.org/art/collection/search/459341 (The Met)
+- Stefano della Bella | CC0 | https://www.metmuseum.org/art/collection/search/412731 (The Met)
+- Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Cuneiform_tablet,_legal_document_concerning_a_trial,_Sumer,_modern_Iraq,_c._2037-2029_BC_-_Spurlock_Museum,_UIUC_-_DSC05943.jpg
+- Anonymous (Sumer)Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Sumerian_-_Ur-Bau_Foundation_Tablet_-_Walters_41106_-_View_A.jpg
+- Anonymous (Mesopotamia)Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Mesopotamian_-_Tablet_with_Seal_Impression_-_Walters_481806.jpg
+- Gavin.collins | Public domain | https://commons.wikimedia.org/wiki/File:Sumerian_account_of_silver_for_the_govenor.JPG
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Goddess_of_Childbirth_on_cylinder_seal,_circa_1800-1500BC_Wellcome_M0011142.jpg
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Assyro-Babylonian_cylinder_seals_and_sketches._Wellcome_M0011148.jpg
+- Unknown artistUnknown artist | Public domain | https://commons.wikimedia.org/wiki/File:Dumuzi_aux_enfers.jpg
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cylinder_seal_showing_Adad,_god_who_causes_colds_and_rheums._Wellcome_M0011141.jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/327766 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/327777 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/327743 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/327227 (The Met)
+- NASA | public domain | images.nasa.gov
+- Swinburne Astronomy Productions/ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_future_Extremely_Large_Telescope_(eelt_night_3d).tiff
+- ESO/G. Brammer | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:ESO%E2%80%99s_Paranal_Observatory_by_night.tif
+- ESO/H.H.Heyer | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:VLT_Auxiliary_Telescope_*_(esopia00091sites).tiff
+- ESO/G. Brammer | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Bright_night_at_Paranal_(potw1352a).tiff
+- ESO/H. Carrasco | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cerro_Armazones_at_night_(armazones-1).tiff
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cerro_Armazones_at_night_(eso1018b).tiff
+- ESO | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Cerro_Armazones_at_night_(eso1018f).tiff
+- ESO/ P. Horálek | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:SPECULOOS_gazing_into_the_night_(eso1839a).tiff
+- ESO/Daniele Gasparri (www.astroatacama.com) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Night_laser_(DSC09020-CC).tiff
+- Paul Henry | CC0 | https://www.metmuseum.org/art/collection/search/267137 (The Met)
+- Saif Arash | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Keeladi_Archaeological_Excavation_Site,_Tamil_Nadu.jpg
+- Gerda Arendt | CC0 | https://commons.wikimedia.org/wiki/File:Coral_Bay,_Cyprus,_excavation_site_at_Mycenaean_settlement_of_Cyprus_Museum,_poppies.jpg
+- Gerda Arendt | CC0 | https://commons.wikimedia.org/wiki/File:Coral_Bay,_Cyprus,_excavation_site_at_Mycenaean_settlement_of_Cyprus_Museum.jpg
+- Knowles,W.H. (William Henry) 1857-1943 | Public domain | https://commons.wikimedia.org/wiki/File:Knowles_1909_Corbridge_Excavations_04_Figure_1_Site_Plan.jpg
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/uyud6xpz (Wellcome Collection)
+- Henry Solomon Wellcome | Public Domain Mark | https://wellcomecollection.org/works/tjmnankp (Wellcome Collection)
+- Henry Solomon Wellcome | Public Domain Mark | https://wellcomecollection.org/works/tjmnankp (Wellcome Collection)
+- Henry Solomon Wellcome | Public Domain Mark | https://wellcomecollection.org/works/tjmnankp (Wellcome Collection)
+- Henry Solomon Wellcome | Public Domain Mark | https://wellcomecollection.org/works/tjmnankp (Wellcome Collection)
+- Henry Solomon Wellcome | Public Domain Mark | https://wellcomecollection.org/works/tjmnankp (Wellcome Collection)
+- Henry Solomon Wellcome | Public Domain Mark | https://wellcomecollection.org/works/tjmnankp (Wellcome Collection)
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_43).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_136).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_47).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_55).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_24).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_132).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_116).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_153).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_69).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_144).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_86).jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:File_%E2%80%9CMiscellaneous_Documents,_1944_to_1945,%E2%80%9D_file_code_777_-_NARA_-_17331232_(page_113).jpg
+- Maxime Du Camp | CC0 | https://www.metmuseum.org/art/collection/search/283672 (The Met)
+- Firmin-Eugène Le Dien | CC0 | https://www.metmuseum.org/art/collection/search/629811 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/322608 (The Met)
+- Louis Jean Desprez | CC0 | https://www.metmuseum.org/art/collection/search/335996 (The Met)
+- Teotihuacan artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/320347 (The Met)
+- Jean Honoré Fragonard | CC0 | https://www.metmuseum.org/art/collection/search/436324 (The Met)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424970 (The Met)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/425028 (The Met)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424937 (The Met)
+- Ivan Konstantinovich Aivazovsky (Hovhannes Aivazian) | CC0 | https://www.metmuseum.org/art/collection/search/435570 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408484 (The Met)
+- KarleHorn | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:HMS_Ocean_Seitenansicht.JPG
