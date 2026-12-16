@@ -1,0 +1,119 @@
+# Image credits - कोलोराडो की यूएफओ वॉचटॉवर: सैन लुइस घाटी का अनसुलझा रहस्य (UFO Case)
+
+- Carol M Highsmith | CC0 1.0 | https://www.rawpixel.com/image/434641/free-photo-image-sand-landscape-carol-highsmith
+- Carol M Highsmith | CC0 1.0 | https://www.rawpixel.com/image/582548/carol-highsmiths-colorado-photograph
+- Carol M Highsmith | CC0 1.0 | https://www.rawpixel.com/image/434649/free-photo-image-sand-beach-pattern
+- NPS/Jeremy M. White | Public domain | https://commons.wikimedia.org/wiki/File:Night_Sky_at_Rocky_Mountain_National_Park_(26972703445).jpg
+- Yuya Sekiguchi | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:CU%E3%81%AB%E3%81%8B%E3%81%8B%E3%82%8B%E6%9C%88_Moon_over_CU_(8168666686).jpg
+- Nathan Anderson nathananderson | CC0 | https://commons.wikimedia.org/wiki/File:Stormy_Sky_in_Silverthorne_(Unsplash).jpg
+- Zach Dischner | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Loveland_Panorama_(5580489539).jpg
+- NPS/Jeremy M. White | Public domain | https://commons.wikimedia.org/wiki/File:Milky_Way_Over_Rocky_Mountain_National_Park_(26367177284).jpg
+- NPS Natural Resources | Public domain | https://commons.wikimedia.org/wiki/File:National_Park_Service_(48754399491).jpg
+- John Fowler from Placitas, NM, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Red_Mountain_at_Night_-_Flickr_-_snowpeak.jpg
+- Samuel Colman | CC0 | https://www.metmuseum.org/art/collection/search/10509 (The Met)
+- Mexico Nahua artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/318674 (The Met)
+- Charles Schreyvogel | CC0 | https://www.metmuseum.org/art/collection/search/12543 (The Met)
+- Inca artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/309943 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/785512 (The Met)
+- Félix Bracquemond | CC0 | https://www.metmuseum.org/art/collection/search/384774 (The Met)
+- Esaias van de Velde | CC0 | https://www.metmuseum.org/art/collection/search/393696 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6113640/photo-image-public-domain-vintage-technology
+- Abu'l Qasim Firdausi | CC0 | https://www.metmuseum.org/art/collection/search/449107 (The Met)
+- Yao Yanqing (Tingmei) | CC0 | https://www.metmuseum.org/art/collection/search/39549 (The Met)
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/45434 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/308383 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/313398 (The Met)
+- Moche artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/308512 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/309438 (The Met)
+- Moche artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/313403 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/309441 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/309447 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/308535 (The Met)
+- William Young Ottley | CC0 | https://www.metmuseum.org/art/collection/search/649972 (The Met)
+- Ogata Kenzan | CC0 | https://www.metmuseum.org/art/collection/search/45276 (The Met)
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1980.81
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1970.2
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1987.187
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/311265 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/dn3xbk6k (Wellcome Collection)
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3336857/free-photo-image-photographic-equipment-analog-camera
+- Marc Mueller | CC0 1.0 | https://stocksnap.io/photo/vintage-camera-WNVSZPFJNS
+- Retro 56 | CC0 1.0 | https://stocksnap.io/photo/vintage-camera-E1DD3UUBIO
+- Alex Andrews | CC0 1.0 | https://stocksnap.io/photo/vintage-camera-DNIPLRHJUC
+- Jakob Owens | CC0 1.0 | https://stocksnap.io/photo/vintage-camera-2AXFRK3HJA
+- Currier & Ives | CC0 | https://www.metmuseum.org/art/collection/search/380478 (The Met)
+- William Morris Hunt | CC0 | https://www.metmuseum.org/art/collection/search/11178 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/407990 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408014 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408004 (The Met)
+- Ball, Black & Co. | CC0 | https://www.metmuseum.org/art/collection/search/14547 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/37993 (The Met)
+- Horatio Ross | CC0 | https://www.metmuseum.org/art/collection/search/288064 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/448481 (The Met)
+- John Trumbull | CC0 | https://www.metmuseum.org/art/collection/search/12828 (The Met)
+- Joseph Mallord William Turner | CC0 | https://www.metmuseum.org/art/collection/search/356768 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/315672 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/308540 (The Met)
+- Moche artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/316913 (The Met)
+- Cupisnique artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/310655 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Ma Lin | CC0 | https://www.metmuseum.org/art/collection/search/36055 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/212197 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408015 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408030 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/194309 (The Met)
+- Paul-Louis Cyfflé | CC0 | https://www.metmuseum.org/art/collection/search/208970 (The Met)
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-331).jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-334).jpg
+- U.S. Navy photo by Petty Officer 2nd Class Kenneth Melseth | Public domain | https://commons.wikimedia.org/wiki/File:U_S_Airmen_Assigned_to_the_45th_Weather_Squadron_Launch_Weather_Balloon_(9603319).jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-339).jpg
+- Archives Branch, USMC History Division | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Navy_Weatherman_Releasing_Weather_Balloon,_Guadalcanal,_circa_1942.jpg
+- U.S. Navy photo by Petty Officer 2nd Class Kenneth Melseth | Public domain | https://commons.wikimedia.org/wiki/File:U_S_Airmen_Assigned_to_the_45th_Weather_Squadron_Launch_Weather_Balloon_(9603280).jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-332).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/312738 (The Met)
+- Nicolás Enríquez | CC0 | https://www.metmuseum.org/art/collection/search/635399 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/309304 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/308510 (The Met)
+- G. O. Brown | CC0 | https://www.metmuseum.org/art/collection/search/306609 (The Met)
+- Jacques Philippe Le Bas | CC0 | https://www.metmuseum.org/art/collection/search/395639 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
