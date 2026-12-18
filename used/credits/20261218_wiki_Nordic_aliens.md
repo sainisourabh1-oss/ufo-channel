@@ -1,0 +1,100 @@
+# Image credits - नॉर्डिक एलियंस: क्या इंसानों जैसे दिखने वाले जीव धरती पर आए थे? (UFO Case)
+
+- NASA | public domain | images.nasa.gov
+- geckzilla | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Infrared_Pleiades_(27128091615).png
+- NASA, ESA and AURA/Caltech | Public domain | https://commons.wikimedia.org/wiki/File:Hubble_Refines_Distance_to_the_Pleiades_Star_Cluster_(2004-20-1562).tiff
+- Giuseppe Donatiello from Oria (Brindisi), Italy | CC0 | https://commons.wikimedia.org/wiki/File:Pleiades_and_galactic_cirrus_clouds_-_Flickr_-_gjdonatiello.jpg
+- NASA's Scientific Visualization Studio - University of Maryland College Park/Francis Reddy, University of Maryland Colle | Public domain | https://commons.wikimedia.org/wiki/File:TESS_Triples_Size_of_Pleiades_Star_Cluster_(SVS14928_-_gal_6K).png
+- NOIRLab/NSF/AURA | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:M45,_Pleiades_(noao0315a).jpg
+- NASA/JPL-Caltech/J. Stauffer (SSC/Caltech) | Public domain | https://commons.wikimedia.org/wiki/File:The_Pleiades_Cluster.jpg
+- NOIRLab/NSF/AURA/T.A. Rector (University of Alaska Anchorage), Richard Cool (University of Arizona) and WIYN | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:M45_Pleiades_(noao-m45).jpg
+- Bwkurl | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Plejaden-new.tif
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Pleiades_WiseAntonucci_5000.jpg
+- Gustave Le Gray | CC0 | https://www.metmuseum.org/art/collection/search/291694 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/170393 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/49992 (The Met)
+- Georg Pencz | CC0 | https://www.metmuseum.org/art/collection/search/399032 (The Met)
+- Hu Zhengyan | CC0 | https://www.metmuseum.org/art/collection/search/63402 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/467785 (The Met)
+- Hans Burgkmair | CC0 | https://www.metmuseum.org/art/collection/search/430701 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/3343 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/929154 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/56897 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/57067 (The Met)
+- Yokoi Kinkoku  横井金谷 | CC0 | https://www.metmuseum.org/art/collection/search/670934 (The Met)
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/51477 (The Met)
+- NASA | public domain | images.nasa.gov
+- Jost Amman | Public Domain Mark | https://wellcomecollection.org/works/egcu9yww (Wellcome Collection)
+- Carole Reeves | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/udvbhnt2 (Wellcome Collection)
+- William Louis Walton | Public Domain Mark | https://wellcomecollection.org/works/fa7askdp (Wellcome Collection)
+- Empson, Charles, active 1836 | Public Domain Mark | https://wellcomecollection.org/works/vcr33nkx (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/p3zypza9 (Wellcome Collection)
+- Empson, Charles, active 1836 | Public Domain Mark | https://wellcomecollection.org/works/sqef3t6q (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/mqxn5ss6 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/wgdxfbcn (Wellcome Collection)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/36937 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/56683 (The Met)
+- David Lucas | CC0 | https://www.metmuseum.org/art/collection/search/679718 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Teotihuacan artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/321293 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/229513 (The Met)
+- Sèvres Manufactory | CC0 | https://www.metmuseum.org/art/collection/search/201729 (The Met)
+- Sèvres Manufactory | CC0 | https://www.metmuseum.org/art/collection/search/188928 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Lucien Falize | CC0 | https://www.metmuseum.org/art/collection/search/207968 (The Met)
+- Carole Reeves | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/m97rhq9a (Wellcome Collection)
+- David Livingstone | Public Domain Mark | https://wellcomecollection.org/works/t6hvseqm (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/cbhv9tnx (Wellcome Collection)
+- David Livingstone | Public Domain Mark | https://wellcomecollection.org/works/kreqxyt6 (Wellcome Collection)
+- Carole Reeves | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/hwbsue7k (Wellcome Collection)
+- Carole Reeves | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/gcn9xngd (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/vj56ncx4 (Wellcome Collection)
+- Morgan, sub-commandant of the Niger Company's Constabulary force. | Public Domain Mark | https://wellcomecollection.org/works/a7hsjbue (Wellcome Collection)
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1985.312
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Bien02 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Mayon_Volcano_Eruption_at_Night.jpg
+- Rick Thomas (https://imaggeo.egu.eu/user/DrRickThomas/) | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Fuego_volcano_in_Guatemala_erupting_at_night_in_2017.jpg
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Utagawa Toyoharu | CC0 | https://www.metmuseum.org/art/collection/search/36669 (The Met)
+- James McNeill Whistler | CC0 | https://www.metmuseum.org/art/collection/search/372484 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/56990 (The Met)
+- Katsushika Hokusai 葛飾北斎 | CC0 | https://www.metmuseum.org/art/collection/search/78790 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/36556 (The Met)
+- Michelangelo Buonarroti | CC0 | https://www.metmuseum.org/art/collection/search/197995 (The Met)
+- Laurent de La Hyre | CC0 | https://www.metmuseum.org/art/collection/search/384408 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
