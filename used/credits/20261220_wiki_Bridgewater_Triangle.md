@@ -1,0 +1,122 @@
+# Image credits - अमेरिका का रहस्यमयी इलाका: ब्रिजवाटर ट्रायंगल का सच (UFO Case)
+
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5943069/free-public-domain-cc0-photo
+- Carlos Anderson | CC0 | https://www.metmuseum.org/art/collection/search/374153 (The Met)
+- Tang Yin | CC0 | https://www.metmuseum.org/art/collection/search/45760 (The Met)
+- Henri Fantin-Latour | CC0 | https://www.metmuseum.org/art/collection/search/436296 (The Met)
+- Utagawa Toyokuni I | CC0 | https://www.metmuseum.org/art/collection/search/56050 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Wikideas1 | CC0 | https://commons.wikimedia.org/wiki/File:Lunar_Crater_Radio_Telescope_3.webp
+- Fukumoto | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:6m_Millimeter_Radio_Telescope_PA265771.jpg
+- Vyacheslav Argenberg | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Vitino,_RT-70_radio_telescope_(planetary_radar),_Crimea.jpg
+- Fukumoto | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:6m_Millimeter_Radio_Telescope_PA265769.jpg
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/13966387/image-person-fire-sky
+- Dedham Pottery | CC0 | https://www.metmuseum.org/art/collection/search/19862 (The Met)
+- George Kendall Warren | CC0 | https://www.metmuseum.org/art/collection/search/285746 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408003 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408053 (The Met)
+- William Morris Hunt | CC0 | https://www.metmuseum.org/art/collection/search/11173 (The Met)
+- Stefan Krasowski from New York, NY, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ukraine_Strategic_Missile_Forces_Museum_05_(13503839773).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Missile_and_shock_absorber_attachments_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Launch_Facility,_On_County_Road_T512,_south_of_Exit_116_off_I-90,_Interior,_Jackson_County,_SD_HAER_SD-50-C-13.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Missile_thrusters,_missile_resting_on_ring,_shock_absorber_attachments_at_three_points_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Launch_Facility,_On_County_Road_T512,_south_of_Exit_116_HAER_SD-50-C-14.tif
+- Ministry of Defence of the Russian Federation | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:MoscowMissileDefence2020-04.jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Missile_transfer_building,_interior,_SSCBM_open,_bottom_of_missile_visible_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Missile_Roll_Transfer_Building,_920_Kennedy_Road,_Interior,_Jackson_HAER_SD-50-D-4.tif
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- division, CSIRO | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4350_CSIROs_Parkes_Radio_Telescope_with_moon_in_the_background.jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/316970 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Joseph Mallord William Turner | CC0 | https://www.metmuseum.org/art/collection/search/359776 (The Met)
+- Hugh Welch Diamond | CC0 | https://www.metmuseum.org/art/collection/search/285964 (The Met)
+- NASA | public domain | images.nasa.gov
+- Samuel Palmer | CC0 | https://www.metmuseum.org/art/collection/search/362467 (The Met)
+- Paulus Alletsee | CC0 | https://www.metmuseum.org/art/collection/search/503185 (The Met)
+- Félix Bracquemond | CC0 | https://www.metmuseum.org/art/collection/search/384741 (The Met)
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Detecting_the_Announced_2016_North_Korean_Nuclear_Test_(24313967713).jpg
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Comprehensive_Nuclear-Test-Ban_Treaty_(CTBTO)_tabletop_exercises_(TTEs)_to_test_specific_elements_of_an_on-site_inspection_(OSI)_in_December_2023_-_84.jpg
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Comprehensive_Nuclear-Test-Ban_Treaty_(CTBTO)_tabletop_exercises_(TTEs)_to_test_specific_elements_of_an_on-site_inspection_(OSI)_in_December_2023_-_28.jpg
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Comprehensive_Nuclear-Test-Ban_Treaty_(CTBTO)_tabletop_exercises_(TTEs)_to_test_specific_elements_of_an_on-site_inspection_(OSI)_in_December_2023_-_75.jpg
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Comprehensive_Nuclear-Test-Ban_Treaty_(CTBTO)_tabletop_exercises_(TTEs)_to_test_specific_elements_of_an_on-site_inspection_(OSI)_in_December_2023_-_71.jpg
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Comprehensive_Nuclear-Test-Ban_Treaty_(CTBTO)_tabletop_exercises_(TTEs)_to_test_specific_elements_of_an_on-site_inspection_(OSI)_in_December_2023_-_70.jpg
+- The Official CTBTO Photostream | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Comprehensive_Nuclear-Test-Ban_Treaty_(CTBTO)_tabletop_exercises_(TTEs)_to_test_specific_elements_of_an_on-site_inspection_(OSI)_in_December_2023_-_10.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- PH1 Charles W. Alley | Public domain | https://commons.wikimedia.org/wiki/File:Russian_sailor_monitors_a_navigational_radar_screen.JPEG
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Wikideas1 | CC0 | https://commons.wikimedia.org/wiki/File:Virginia_Colleges.webp
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Bridgewater_State_Normal_School_Massachusetts_-_(catalogue)_(1899)_(14743711156).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Adam Roumeau | CC0 | https://www.metmuseum.org/art/collection/search/194090 (The Met)
+- Johann Daniel Sommer II | CC0 | https://www.metmuseum.org/art/collection/search/231057 (The Met)
+- W.A. | CC0 | https://www.metmuseum.org/art/collection/search/194139 (The Met)
+- Jan Muller | CC0 | https://www.metmuseum.org/art/collection/search/374051 (The Met)
+- Alexander Kurilov | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_over_the_valley_of_Marukha_River,_Arkhyz,_Russi%D0%B0.jpg
+- ESO/VVV | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:VISTA%27s_infrared_view_of_the_Lagoon_Nebula_(Messier_8).jpg
+- Peter Paul Rubens | Public domain | https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Birth_of_the_Milky_Way,_1636-1637.jpg
+- Vasily Iakovlev | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:View_of_the_Milky_Way_from_the_Taganay_National_Park.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(041_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(037_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(239_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(096_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(021_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(004_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(009_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(019_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(180_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(040_of_254).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Extraits_d%27archives,_notices,_m%C3%A9moires_et_copies_de_documents,_par_Leydet_et_Prunis_;_avec_tables_chronologiques_par_Lespine._V_-_btv1b10034975h_(097_of_254).jpg
+- Julian Herzog (Website) | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:31%2B07_German_Air_Force_Eurofighter_Typhoon_EF2000_ILA_Berlin_2016_05.jpg
+- Unkoku Tōgan | CC0 | https://www.metmuseum.org/art/collection/search/78156 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/199649 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/319873 (The Met)
+- Bartholomew Newsam | CC0 | https://www.metmuseum.org/art/collection/search/194107 (The Met)
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/72769 (The Met)
+- Baselyos, also known as "The Ground Hornbill Master" | CC0 | https://www.metmuseum.org/art/collection/search/733038 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/577370 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
