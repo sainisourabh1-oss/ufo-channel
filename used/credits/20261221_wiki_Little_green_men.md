@@ -1,0 +1,118 @@
+# Image credits - सिल्वर एलियंस को हरा किसने बनाया? Little Green Men का सच (UFO Case)
+
+- Bill Ingalls | Public domain | https://commons.wikimedia.org/wiki/File:Mars_New_Year%27s_Celebration_(201506200007HQ)_(cropped).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Antoine-François-Jean Claudet | CC0 | https://www.metmuseum.org/art/collection/search/821156 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/n9t36cj2 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/xrzeza3w (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/byeuwfk7 (Wellcome Collection)
+- Ambroise Paré | Public Domain Mark | https://wellcomecollection.org/works/q8p8qca4 (Wellcome Collection)
+- Persius, Francesco Stelluti | Public Domain Mark | https://wellcomecollection.org/works/dpn8s39v (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/k6ehbekd (Wellcome Collection)
+- Persius, Francesco Stelluti | Public Domain Mark | https://wellcomecollection.org/works/dpn8s39v (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/yu5hkyat (Wellcome Collection)
+- Hildegard of Bingen | Public Domain Mark | https://wellcomecollection.org/works/ye7u9dfp (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/wjwwpcc6 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/ntckvqe7 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/ukqmp5pn (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/fuawc4hc (Wellcome Collection)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/383740 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/2072 (The Met)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/px8k2b9c (Wellcome Collection)
+- George Cruikshank | Public domain | https://commons.wikimedia.org/wiki/File:Passing_events,_or_the_Tail_of_the_Comet_1853.jpg
+- Tulumnes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_comet_Neowise_above_Trevignano_Romano.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_12).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_37).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_108).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_56).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_11).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_61).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_110).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_128).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_18).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_124).jpg
+- Clarke, Grace Julian, 1865-1938 | Public domain | https://commons.wikimedia.org/wiki/File:Grace_Julain_Clarke_scrapbook_on_George_W._Julian,_1844-1884_-_DPLA_-_ad5c27f46b3b33009595d4bb185f18ec_(page_133).jpg
+- David Lucas | CC0 | https://www.metmuseum.org/art/collection/search/679910 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/34653 (The Met)
+- David Lucas | CC0 | https://www.metmuseum.org/art/collection/search/682697 (The Met)
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(70).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(87).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(34).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(78).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(100).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(19).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(32).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(101).jpg
+- Ron Shawley | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Rosedale_Coke_Plant_Bethlehem_Steel_-_panoramio_(56).jpg
+- Kilian Christoffer Zoll | CC0 | https://www.metmuseum.org/art/collection/search/385496 (The Met)
+- Unkei Eii | CC0 | https://www.metmuseum.org/art/collection/search/671052 (The Met)
+- Utagawa Kunisada | CC0 | https://www.metmuseum.org/art/collection/search/58263 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Robert Hooke, Richard Waller | Public Domain Mark | https://wellcomecollection.org/works/xxggvyj3 (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/13001 (The Met)
+- Conrad Martens | CC0 | https://www.metmuseum.org/art/collection/search/355545 (The Met)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424973 (The Met)
+- Robert Willemsz de Baudous | CC0 | https://www.metmuseum.org/art/collection/search/893085 (The Met)
+- NASA | public domain | images.nasa.gov
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/rjw4u5e4 (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/ypaeba4n (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/n6v3y6zt (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/pnfrzu9v (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/mp4k298n (Wellcome Collection)
+- William Hogarth | Public Domain Mark | https://wellcomecollection.org/works/v8q8gkzq (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/x8snmakz (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/g4mnmk9d (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/dxhy2yte (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/uep9bfvc (Wellcome Collection)
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/55735 (The Met)
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/36492 (The Met)
+- Reinier Nooms, called Zeeman | CC0 | https://www.metmuseum.org/art/collection/search/371400 (The Met)
+- Anton Kothgasser | CC0 | https://www.metmuseum.org/art/collection/search/460333 (The Met)
+- Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Nocna_burza_w_R%C5%BCuchowie,_wojew%C3%B3dztwo_%C5%9Bwi%C4%99tokrzyskie,_20250905_1932_4447.jpg
+- Jim Vajda | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg
+- texaus1 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Lightning-storm_(33354610551).jpg
+- Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Nocna_burza_w_R%C5%BCuchowie,_wojew%C3%B3dztwo_%C5%9Bwi%C4%99tokrzyskie,_20250905_1936_4449.jpg
+- Astronaut photograph ISS070-E-21172 was acquired on November 4, 2023, with a Nikon D5 digital camera using a focal lengt | Public domain | https://commons.wikimedia.org/wiki/File:Lightning_Storm_over_T%C3%BCrkiye_(153092).jpg
+- Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Nocna_burza_w_R%C5%BCuchowie,_wojew%C3%B3dztwo_%C5%9Bwi%C4%99tokrzyskie,_20250905_1937_4450.jpg
+- Chris Phutully from Australia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Lightning_Storm_Over_Melbourne_(11963877005).jpg
+- AI-generated illustration (not a real photograph)
+- Ott and Brewer | CC0 | https://www.metmuseum.org/art/collection/search/16899 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
