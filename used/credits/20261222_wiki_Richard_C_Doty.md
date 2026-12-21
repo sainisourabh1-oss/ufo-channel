@@ -1,0 +1,102 @@
+# Image credits - अमेरिकी एयर फ़ोर्स का अफ़सर और 40 साल पुराना एलियन झूठ (Richard Doty Case)
+
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/935431 (The Met)
+- AI-generated illustration (not a real photograph)
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Dispensary_for_101st_Airborne_brigade_at_Phan_Rang.jpg
+- U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Douglas_A-1G_and_A-1H_Skyraider_of_the_6th_SOS_at_Pleiku_Air_Base,_Vietnam,_14_March_1969_(VA065681).jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:311th_Air_Commando_Squadron_crewmen_watch_as_their_cargo_floats_down_to_Khe_Sanh_Combat_Base.jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:F-100D_%E2%80%9CSuper_Sabre%E2%80%9D_(49871378756).jpg
+- USAF | Public domain | https://commons.wikimedia.org/wiki/File:Martin_EB-57B_over_Vietnam_1967.jpeg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:F-100D_%E2%80%9CSuper_Sabre%E2%80%9D_(49871705932).jpg
+- U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Douglas_A-1J_Skyraider_of_the_6th_SOS_at_Pleiku_Air_Base,_Vietnam,_14_March_1969_(VA065683).jpg
+- Eric Friedebach | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:HH-43F_%E2%80%9CHuskie%E2%80%9D_(49870860023).jpg
+- NASA/JPL-Caltech/R. Hurt (SSC/Caltech); derivative work by Tobias ToBeFree Frei, tfrei.de | CC0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Map_Cartesian_Coordinate_System.png
+- NPS/Patrick Myers | Public domain | https://commons.wikimedia.org/wiki/File:Milky_Way_over_dunes_in_Great_Sand_Dunes_National_Park,_Colorado,_United_States.jpg
+- NASA/JPL-Caltech/R. Hurt (SSC/Caltech); derivative work by Tobias ToBeFree Frei, tfrei.de | CC0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Map_Near_Sol_2022_neutral_A5.png
+- Dennis | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_2.jpg
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1930.180
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/324927 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Marco Ricci, Bartolomeo Crivellari | Public Domain Mark | https://wellcomecollection.org/works/xhscmzue (Wellcome Collection)
+- Coupin de La Couperie, Marie-Philippe, 1773-1851., Belliard, Zéphirin, 1798-1861 | Public Domain Mark | https://wellcomecollection.org/works/jrxa28c9 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/wpya8a7d (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/hfz9n5qe (Wellcome Collection)
+- George Morland, Samuel William Reynolds | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/kghvdf5g (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/jzczxute (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_29.jpg
+- U.S. Deputy Secretary of Defense Kathleen H. Hicks | Public domain | https://commons.wikimedia.org/wiki/File:Observance_ceremony_at_the_National_9-11_Pentagon_Memorial_to_honor_the_184_lives_lost_in_the_2001_terrorist_attack_at_the_Pentagon,_USA_on_September_11,_2024_-_39.jpg
+- Air Force Staff Sgt. Brittany A. Chase, DOD | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_Closeup_of_the_Pentagon,_May_11,_2021.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/y34mk9e6 (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/nvrwyufe (Wellcome Collection)
+- Peter Paul Rubens, Jacob Neefs | Public Domain Mark | https://wellcomecollection.org/works/dtdvua7t (Wellcome Collection)
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:First_Female_Astronaut_Candidates_(16316773350).jpg
+- NASA/Eugene Cernan | Public domain | https://commons.wikimedia.org/wiki/File:Astronaut_Harrison_%27Jack%27_Schmitt,_American_Flag,_and_Earth_(Apollo_17_EVA-1).jpg
+- 89thairliftwing | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Astronaut_visits_the_89th_Airlift_Wing_(United_States_Air_Force)_on_March_31,_2023_-_4.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Dorothy_Metcalf-Lindenburger_JSC2004-E-40090.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Harry Pherson from USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sunrise_at_Drum_Point_Lighthouse,_Solomons,_MD_(11080684704).jpg
+- Joao Bento | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Sagres_lighthouse_(12254817766).jpg
+- Tony Webster from Portland, Oregon, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Split_Rock_Lighthouse_(1986835377).jpg
+- Matthew Dillon from Hollywood, CA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lighthouse_(3106026903).jpg
+- JonathanLamb | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Sullivans-Island-Lighthouse-beach-night.jpg
+- Matthew Dillon from Hollywood, CA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lighthouse_(3106860814).jpg
+- Matthew Dillon from Hollywood, CA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lighthouse_(3106022535).jpg
+- Matthew Dillon from Hollywood, CA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lighthouse_(3106857912).jpg
+- Matthew Dillon from Hollywood, CA, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lighthouse_(3106862824).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- James Wallace Black | CC0 | https://www.metmuseum.org/art/collection/search/263187 (The Met)
+- Tachibana Gadō 橘雅堂 | CC0 | https://www.metmuseum.org/art/collection/search/853224 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Théodore Géricault | CC0 | https://www.metmuseum.org/art/collection/search/438113 (The Met)
+- Anonymous, German, 19th century | CC0 | https://www.metmuseum.org/art/collection/search/372207 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
