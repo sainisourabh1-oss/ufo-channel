@@ -1,0 +1,108 @@
+# Image credits - अमेरिकी सेना का गुप्त उड़न तश्तरी प्रोजेक्ट: LRV की गुप्त फाइलें (UFO Case)
+
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Department of Defense. Department of the Army. U.S. Army Corps of Engineers. North Atlantic Division. U.S. Army Engineer | Public domain | https://commons.wikimedia.org/wiki/File:Curling_Sprayer_Machine,_Site_of_Pease_Air_Force_Base,_Portsmouth,_New_Hampshire_-_DPLA_-_63402068ef0afe9209091906c16d901a.jpg
+- Staff Sgt. Craig Cisek, U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_120723-F-HA794-089_-_A_U.S._Air_Force_firefighter_sprays_water_at_the_fire_of_a_simulated_C-130_Hercules_plane_crash_during_operational_readiness_exercise_Beverly.jpg
+- U.S. Air Force 412TW by Todd Schannuth | Public domain | https://commons.wikimedia.org/wiki/File:Edwards_Air_Force_Base_Airfield_Operations_(8532643).jpg
+- Samuel King Jr. | Public domain | https://commons.wikimedia.org/wiki/File:An_OA-1K_Skyraider_II_sits_ready_for_a_mission_at_Eglin_Air_Force_Base,_Florida._25_June_2025.jpg
+- Airman 1st Class Amanda A. Flower-Raschella | Public domain | https://commons.wikimedia.org/wiki/File:U-28A_Draco_at_Robins_Air_Force_Base,_Georgia,_November_7,_2021.jpg
+- U.S. Air Force 412TW by Matthew Williams | Public domain | https://commons.wikimedia.org/wiki/File:Air_Force_conducts_latest_hypersonic_weapon_flight_test_(6301073).jpg
+- NASA | public domain | images.nasa.gov
+- Yellowstone National Park | Public domain | https://commons.wikimedia.org/wiki/File:Launching_a_weather_balloon_at_Mammoth_Hot_Springs_(29433370445).jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-325).jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-285).jpg
+- NASA Armstrong Flight Research Center / NASA/Carla Thomas | Public domain | https://commons.wikimedia.org/wiki/File:NASA_Meteorologists_Launch_Weather_Balloon_Before_Research_Flight_(AFRC2018-0287-299).jpg
+- U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:10th_CWS_releasing_weather_balloon_at_Eglin.JPG
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_annual_meeting_of_the_printing_house_Kaleva_1960_(JOKAKAL3B-11617).tif
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Staff_and_machinery_of_the_printing_house_Kaleva_1960_(JOKAKAL3B-11629).tif
+- Bror Brandt | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Tammisaari_Printing_House_-_V%C3%A4stra_Nyland_1900_(JOKAVN3B-54).tif
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:V%C3%A4stra_Nyland_-_Tammisaari_Printing_House_1969_1900_(JOKAVN3B-28).tif
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Staff_and_machinery_of_the_printing_house_Kaleva_1960_(JOKAKAL3B-9302).tif
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/csfaptgh (Wellcome Collection)
+- William Hogarth | Public Domain Mark | https://wellcomecollection.org/works/etvue4d4 (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/h46nahah (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/p8tt5uc8 (Wellcome Collection)
+- Garnett-Pickles Co. Limited | Public Domain Mark | https://wellcomecollection.org/works/g23f3f6b (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Franz Niklaus König | Public domain | https://commons.wikimedia.org/wiki/File:CH-NB_-_Reuchenette,_La,_von_Norden,_w%C3%A4hrend_der_Grenzbesetzung_durch_Berner_Artillerie,_September_1792_-_Collection_Gugelmann_-_GS-GUGE-K%C3%96NIG-C-7.tif
+- Tipton, John, 1786-1839 | Public domain | https://commons.wikimedia.org/wiki/File:Military_orders,_John_Tipton,_1821-04-06_-_DPLA_-_bdaf43d310f4f931eb750d6a957d411a_(page_2).jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Blank_military_form_for_accounts_of_articles_purchased,_1861-1863.jpg
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Brief_abstracts_of_official_military_correspondence_regarding_operations_in_Missouri_in_August_and_September_1861.jpg
+- Jennings, Jonathan, 1784-1834 | Public domain | https://commons.wikimedia.org/wiki/File:Military_appointment,_John_Tipton,_1822-01-25_-_DPLA_-_fec703366556cf67aec3f8cd093938b3_(page_2).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA/George Shelton | Public domain | https://commons.wikimedia.org/wiki/File:Space_Shuttle_Atlantis_at_Launch_Pad_39A.jpg
+- John Margolies | Public domain | https://commons.wikimedia.org/wiki/File:Discovery_Space_Shuttle_Launch,_Cocoa_Beach,_Florida_LCCN2017712570.tif
+- James McArdell | CC0 | https://www.metmuseum.org/art/collection/search/707788 (The Met)
+- Robert Laurie | CC0 | https://www.metmuseum.org/art/collection/search/351122 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/w23frzxr (Wellcome Collection)
