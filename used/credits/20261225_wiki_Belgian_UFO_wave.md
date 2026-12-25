@@ -1,0 +1,97 @@
+# Image credits - बेल्जियम 1990: जब F-16 जेट्स ने UFO का पीछा किया (Belgian UFO Wave)
+
+- U.S. Forest Service (source) | CC0 1.0 | https://www.rawpixel.com/image/8728433/photo-image-airplane-public-domain
+- Théophile Chauvel | CC0 | https://www.metmuseum.org/art/collection/search/767099 (The Met)
+- Nagasawa Rosetsu 長澤蘆雪 | CC0 | https://www.metmuseum.org/art/collection/search/845805 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/q5pxqprs (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/ycapgcsg (Wellcome Collection)
+- Metropolitan Painter | CC0 | https://www.metmuseum.org/art/collection/search/310364 (The Met)
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6020405/photo-image-public-domain-homes-free
+- U.S. Department of Defense | CC0 1.0 | https://www.rawpixel.com/image/3317998/free-photo-image-explosion-114fw-114th-fighter-wing
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/625832 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/204253 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- Richard Porcas | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:300_foot_Radio_Telescope_before_collapsed.jpg
+- Pearson Scott Foresman | Public domain | https://commons.wikimedia.org/wiki/File:Radio_telescope_with_human_for_scale_(PSF).png
+- NASA | public domain | images.nasa.gov
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/smcyfze8 (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:INTERIOR_OF_COCKPIT_T-29_AIRPLANE_SHOWING_INSTRUMENTATION_AND_FLIGHT_INSTRUMENTS_-_NARA_-_17419629.jpg
+- IndiaPapa138 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Cockpit_Jetstream_31.jpg
+- flightlog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2013_04.jpg
+- Unknown authorUnknown author or not provided | Public domain | https://commons.wikimedia.org/wiki/File:INSTRUMENTS_MOCKED_UP_IN_OV-1_AIRPLANE_COCKPIT_-_TAPE_RECORDER_MOCKUP_IN_HANGAR_-_NARA_-_17424553.jpg
+- flightlog | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aircraft_instruments_OE-FMW_2013_02.jpg
+- DON S. MONTGOMERY, USN (RET.) | Public domain | https://commons.wikimedia.org/wiki/File:Cockpit_CV-880_DN-ST-84-08656.jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Great_Horned_Owl_in_Cottonwood_Tree_(54428798785).jpg
+- U.S. Army photo by Sgt. Nathan Arellano Tlaczani | Public domain | https://commons.wikimedia.org/wiki/File:Balikatan_2026-_25th_Infantry_Division_Soldiers_Combat_Medics_Conduct_Night_Medical_Rehearsals_(9640488).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Sandhill_Cranes_Kissing_-_Courtship_Ritual_(54428431891).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Young_Great_Horned_Owl_(30699171857).jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/283200 (The Met)
+- Nathaniel Currier | CC0 | https://www.metmuseum.org/art/collection/search/660980 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/392865 (The Met)
+- AI-generated illustration (not a real photograph)
+- Homer Dodge Martin | CC0 | https://www.metmuseum.org/art/collection/search/11515 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Stefan Krasowski from New York, NY, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ukraine_Strategic_Missile_Forces_Museum_04_(13503742715).jpg
+- AI-generated illustration (not a real photograph)
+- Kawanabe Kyōsai 河鍋暁斎 | CC0 | https://www.metmuseum.org/art/collection/search/55378 (The Met)
+- Mexica artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/307606 (The Met)
+- José Guadalupe Posada | CC0 | https://www.metmuseum.org/art/collection/search/736049 (The Met)
+- Toyohara Kunichika | CC0 | https://www.metmuseum.org/art/collection/search/55624 (The Met)
+- NASA | public domain | images.nasa.gov
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408052 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408005 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/407989 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408037 (The Met)
+- Salomon van Ruysdael | CC0 | https://www.metmuseum.org/art/collection/search/437585 (The Met)
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Sandhill_Cranes_in_a_Wetland_in_Late_Winter_(54428803125).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Sandhill_Cranes_in_front_of_the_Sangre_de_Cristo_Mountains_(54427567197).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Milky_Way_over_Sand_Ripples_(51490669944).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Two_People_Watching_a_Winter_Sunset_on_the_Dunes_(54200821910).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Sandhill_Cranes_Dancing_(54428813505).jpg
+- Great Sand Dunes National Park and Preserve | Public domain | https://commons.wikimedia.org/wiki/File:Sandhill_Cranes_in_a_Wetland_at_Dusk_(54428619569).jpg
+- NASA | public domain | images.nasa.gov
+- John Raphael Smith | CC0 | https://www.metmuseum.org/art/collection/search/677495 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/454713 (The Met)
+- Ding Yunpeng | CC0 | https://www.metmuseum.org/art/collection/search/35970 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Minnetta Good | CC0 | https://www.metmuseum.org/art/collection/search/374762 (The Met)
