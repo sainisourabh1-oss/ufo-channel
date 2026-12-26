@@ -1,0 +1,121 @@
+# Image credits - Winston Churchill का 50 साल पुराना सीक्रेट: RAF विमान और अनजाना ऑब्जेक्ट (UFO Case)
+
+- NASA | public domain | images.nasa.gov
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252782010_GOES18-ABI-FL-DayNightCloudMicroCombo-EP152025-2000x2000.jpg
+- Maxime Raynal from France | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle_(cropped).jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252850940_GOES18-ABI-FL-DayNightCloudMicroCombo-EP172025-2000x2000.jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252830830_GOES19-ABI-FL-DayNightCloudMicroCombo-EP172025-2000x2000.jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252850310_GOES18-ABI-FL-DayNightCloudMicroCombo-EP172025-2000x2000.jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252751500_GOES18-ABI-FL-DayNightCloudMicroCombo-EP152025-2000x2000.jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252810610_GOES18-ABI-FL-DayNightCloudMicroCombo-EP152025-2000x2000.jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20251752120_GOES19-ABI-FL-DayNightCloudMicroCombo-AL012025-2000x2000.jpg
+- CIRA / NOAA / NESDIS Center for Satellite Applications and Research | Public domain | https://commons.wikimedia.org/wiki/File:20252840600_GOES18-ABI-FL-DayNightCloudMicroCombo-EP172025-2000x2000.jpg
+- Archives New Zealand from New Zealand | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:A_New_Day_in_Samoa_Film_Reel_(8972699595).jpg
+- DiscoA340 | CC0 | https://commons.wikimedia.org/wiki/File:16_mm_Film_Reel_(With_Film).jpg
+- usembfinland | Public domain | https://commons.wikimedia.org/wiki/File:America_Center_Library_historical_photo_of_person_working_with_film_reels.jpg
+- Phillip Capper | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cartagena,_Spain,_15_Sept._2011_-_Flickr_-_PhillipC_(1).jpg
+- Phillip Capper | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cartagena,_Spain,_15_Sept._2011_-_Flickr_-_PhillipC.jpg
+- Antonio Tempesta | CC0 | https://www.metmuseum.org/art/collection/search/401412 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/beykxjsy (Wellcome Collection)
+- Lewis Sayre | Public Domain Mark | https://wellcomecollection.org/works/epx23dvz (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/m4w35ewk (Wellcome Collection)
+- Lewis Sayre | Public Domain Mark | https://wellcomecollection.org/works/epx23dvz (Wellcome Collection)
+- Lewis Sayre | Public Domain Mark | https://wellcomecollection.org/works/epx23dvz (Wellcome Collection)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/42445 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/548421 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Rembrandt, Jacques Philippe Le bas | Public Domain Mark | https://wellcomecollection.org/works/cj9kuxx5 (Wellcome Collection)
+- William Louis Walton | Public Domain Mark | https://wellcomecollection.org/works/k7v57w9s (Wellcome Collection)
+- Rembrandt, Henry Linton | Public Domain Mark | https://wellcomecollection.org/works/jqhx5w9y (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/cfjnwmh5 (Wellcome Collection)
+- Rembrandt, Thomas Worlidge | Public Domain Mark | https://wellcomecollection.org/works/xujktn7p (Wellcome Collection)
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/avvxvujb (Wellcome Collection)
+- Thomas Rowlandson | Public Domain Mark | https://wellcomecollection.org/works/x7rf7y4e (Wellcome Collection)
+- Albrecht Dürer | Public Domain Mark | https://wellcomecollection.org/works/ph2tw2qf (Wellcome Collection)
+- William Louis Walton | Public Domain Mark | https://wellcomecollection.org/works/hda9zbu3 (Wellcome Collection)
+- Ansel Oommen | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/ebhjxzcw (Wellcome Collection)
+- Albrecht Dürer | Public Domain Mark | https://wellcomecollection.org/works/ph2tw2qf (Wellcome Collection)
+- Edouard Manet | CC0 | https://www.metmuseum.org/art/collection/search/438144 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- John Hamilton Mortimer | CC0 | https://www.metmuseum.org/art/collection/search/400326 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jean-François Millet | CC0 | https://www.metmuseum.org/art/collection/search/438616 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/37968 (The Met)
+- Rudolph Ackermann, London | CC0 | https://www.metmuseum.org/art/collection/search/399889 (The Met)
+- John Hill | CC0 | https://www.metmuseum.org/art/collection/search/418429 (The Met)
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:View_of_Astronaut_Eugene_Cernan_beside_lunar_roving_vehicle_during_EVA.tif
+- Credit: (NASA/Keegan Barber) | Public domain | https://commons.wikimedia.org/wiki/File:ESA_astronaut_Sophie_Adenot_just_back_on_Earth.jpg
+- NASA | public domain | images.nasa.gov
+- Anonymous, German, 17th century | CC0 | https://www.metmuseum.org/art/collection/search/702295 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Richard Livesay | Public Domain Mark | https://wellcomecollection.org/works/etgjqzff (Wellcome Collection)
+- James Gillray | Public Domain Mark | https://wellcomecollection.org/works/rc3h49bf (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/dhdwjkae (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/kkrz9txz (Wellcome Collection)
+- George Scharf, James Basire | Public Domain Mark | https://wellcomecollection.org/works/r8pm7j6r (Wellcome Collection)
+- Matt Morgan | Public Domain Mark | https://wellcomecollection.org/works/aydvxkpa (Wellcome Collection)
+- John Doyle | Public Domain Mark | https://wellcomecollection.org/works/tnug6cxr (Wellcome Collection)
+- Robert John Thornton, Rowley, Dr. | Public Domain Mark | https://wellcomecollection.org/works/ar2xr6gj (Wellcome Collection)
+- Robert John Thornton, Rowley, Dr. | Public Domain Mark | https://wellcomecollection.org/works/ar2xr6gj (Wellcome Collection)
+- Robert John Thornton, Rowley, Dr. | Public Domain Mark | https://wellcomecollection.org/works/ar2xr6gj (Wellcome Collection)
+- James Gillray | Public Domain Mark | https://wellcomecollection.org/works/pkvvasb7 (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Kongo artist | CC0 | https://www.metmuseum.org/art/collection/search/318322 (The Met)
+- Luigi Valadier | CC0 | https://www.metmuseum.org/art/collection/search/208172 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/yhtjuknq (Wellcome Collection)
+- AI-generated illustration (not a real photograph)
+- Thomas Rowlandson | Public Domain Mark | https://wellcomecollection.org/works/xvrmn9ay (Wellcome Collection)
+- Zhou, Pei Qun, active approximately 1890. | Public Domain Mark | https://wellcomecollection.org/works/ab8bj52a (Wellcome Collection)
+- Zhou, Pei Qun, active approximately 1890. | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/ab8bj52a (Wellcome Collection)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/744563 (The Met)
+- Johannes Kip | CC0 | https://www.metmuseum.org/art/collection/search/746829 (The Met)
+- James McNeill Whistler | CC0 | https://www.metmuseum.org/art/collection/search/359320 (The Met)
+- Samuel Scott | CC0 | https://www.metmuseum.org/art/collection/search/437643 (The Met)
+- Antonio Joli | CC0 | https://www.metmuseum.org/art/collection/search/436782 (The Met)
+- Grégoire Huret | CC0 | https://www.metmuseum.org/art/collection/search/645184 (The Met)
+- Yashima Gakutei | CC0 | https://www.metmuseum.org/art/collection/search/54393 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/56910 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jean-Baptiste Le Prince | CC0 | https://www.metmuseum.org/art/collection/search/399225 (The Met)
+- William Dyce | CC0 | https://www.metmuseum.org/art/collection/search/365455 (The Met)
+- Jean-François Millet | CC0 | https://www.metmuseum.org/art/collection/search/437096 (The Met)
+- Gustave Courbet | CC0 | https://www.metmuseum.org/art/collection/search/436005 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Enoch Wood & Sons | CC0 | https://www.metmuseum.org/art/collection/search/5970 (The Met)
+- Sir William Howard Russell | CC0 | https://www.metmuseum.org/art/collection/search/356571 (The Met)
+- Robert Charles Dudley | CC0 | https://www.metmuseum.org/art/collection/search/383814 (The Met)
+- Brygos Painter | CC0 | https://www.metmuseum.org/art/collection/search/251932 (The Met)
+- NASA | public domain | images.nasa.gov
