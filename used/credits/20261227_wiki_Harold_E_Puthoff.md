@@ -1,0 +1,112 @@
+# Image credits - Hal Puthoff: CIA, जासूसी और UFO का सबसे बड़ा वैज्ञानिक राज (UFO Case)
+
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/3370145/free-photo-image-podcast-mic-cc0
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5917916/image-light-public-domain-shape
+- Myotus | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Microphone_in_SPNN_Podcast_studio.jpg
+- Tim Wilson from Blaine, MN, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Podcave_(76894378).jpg
+- Tim Wilson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Podcave_home_studio_update_(179160280).jpg
+- Stephan Ridgway from Sydney, Australia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Adobe_Connect_Webinar_%26_Podcast_setting.jpg
+- Myotus | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio-01.jpg
+- GlacierNPS | Public domain | https://commons.wikimedia.org/wiki/File:Michael_Recording_Headwaters_(50676837351).jpg
+- GlacierNPS | Public domain | https://commons.wikimedia.org/wiki/File:The_Headwaters_Team_at_Work_(50676836921).jpg
+- Myotus | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Adrian Wressell, Heart of England NHS FT | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/pjw3awta (Wellcome Collection)
+- Adrian Wressell, Heart of England NHS FT | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/xq5k53nm (Wellcome Collection)
+- Adrian Wressell, Heart of England NHS FT | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/a6vrnxwm (Wellcome Collection)
+- Adrian Wressell, Heart of England NHS FT | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/xm9f6w5x (Wellcome Collection)
+- Adrian Wressell, Heart of England NHS FT | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/ubq2umzr (Wellcome Collection)
+- Adrian Wressell, Heart of England NHS FT | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/awuepa8y (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Windsley, H. | Public Domain Mark | https://wellcomecollection.org/works/dcfnwzs2 (Wellcome Collection)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/316969 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/316988 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/316985 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/316343 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/316977 (The Met)
+- Anton Melbye | CC0 | https://www.metmuseum.org/art/collection/search/749591 (The Met)
+- Elbridge Kingsley | CC0 | https://www.metmuseum.org/art/collection/search/909150 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- pete beard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cloudy_Full_moon_(49972631777).jpg
+- Ed Dunens | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Full_Moon_and_Clouds_(24664097482).jpg
+- NASA / Goddard Space Flight Center / Arizona State University | Public domain | https://commons.wikimedia.org/wiki/File:Earthrise_over_Compton_crater_-LRO_full_res.jpg
+- USFWS Pacific Southwest Region | Public domain | https://commons.wikimedia.org/wiki/File:Full_moon_(52673285864).jpg
+- Uroš Novina from Semič, Slovenia | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:June_full_Moon_(48102268926).jpg
+- Claudio Bacchiani | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Full_Moon_(44981076).jpeg
+- John Robert McPherson | CC0 | https://commons.wikimedia.org/wiki/File:Full_moon_and_stratus_clouds_at_dusk_from_Lover%27s_Walk_Sandgate_IMGP3049.jpg
+- Jeff Vincent | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:July_4_full_moon_(50076851968).jpg
+- NASA | public domain | images.nasa.gov
+- Sir Joseph Noël Paton | CC0 | https://www.metmuseum.org/art/collection/search/375935 (The Met)
+- Li Jianyuan (Ming period, 1368-1644) | Public Domain Mark | https://wellcomecollection.org/works/t6cmt54n (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/s86v2kva (Wellcome Collection)
+- Thomas Allom, Paterson, George, active 1830-1849 | Public Domain Mark | https://wellcomecollection.org/works/hwes77ge (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/fuaf6chz (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/uqtw6x7a (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Moche artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/313417 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/308539 (The Met)
+- Maya artist | CC0 | https://www.metmuseum.org/art/collection/search/310542 (The Met)
+- Inca artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/309944 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/314537 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/311267 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Samuel Palmer | CC0 | https://www.metmuseum.org/art/collection/search/818471 (The Met)
+- Lewis Morris Rutherfurd | CC0 | https://www.metmuseum.org/art/collection/search/813902 (The Met)
+- Ineke Huizing from Alphen aan den Rijn, the Netherlands | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Full_moon_and_clouds_over_Paris_by_night_(9248448977).jpg
+- Cbaile19 | CC0 | https://commons.wikimedia.org/wiki/File:Moon_and_clouds,_2021-11-18,_03.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- U.S. Navy photo by Chief Photographer's Mate Johnny Bivera | Public domain | https://commons.wikimedia.org/wiki/File:US_Navy_051128-N-2383B-013_An_aerial_view_of_the_headquarters_of_the_United_States_Department_of_Defense_located_between_the_Potomac_River_and_Arlington_National_Cemetery.jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_FROM_NORTHEAST_-_U.S._Barracks,_Riverside_Mall,_Capitol_Avenue,_Front_Street,_Spanish_Town,_Baton_Rouge,_East_Baton_Rouge_Parish,_LA_HABS_LA,17-BATRO,8-1.tif
+- Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994 | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_50th_Anniversary_Celebration_of_the_Pentagon,_1943_%CF%80_1993,_at_the_River_Entrance_Parade_Field_taken_from_the_rooftop_of_the_Pentagon,_Washington,_D.C.,_on_May_12,_-_DPLA_-_f5f9e7c7c087e4a8e9f04ee6d323fdf0.jpeg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Akihoshide.jpg
+- U.S. Embassy The Hague | Public domain | https://commons.wikimedia.org/wiki/File:Apollo_astronauts_Walt_Cunningham_and_Rusty_Schweickart_and_former_NASA_Engineer_Scott_Millican_visit_the_U.S._Embassy.jpg
+- Creator:National Aeronautics and Space Administration (NASA) | CC0 | https://commons.wikimedia.org/wiki/File:Astronauts_in_Lifeboat_After_Apollo_11_Splashdown_MET_DP-15797-023.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:First_Class_of_Female_Astronauts_-_GPN-2004-00025.jpg
+- Project Apollo Archive | Public domain | https://commons.wikimedia.org/wiki/File:AS17-134-20386_(21668743232).jpg
+- Samuel Palmer | CC0 | https://www.metmuseum.org/art/collection/search/362684 (The Met)
+- AI-generated illustration (not a real photograph)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424964 (The Met)
+- Mizuno Toshikata | CC0 | https://www.metmuseum.org/art/collection/search/55276 (The Met)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424961 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/269046 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/341761 (The Met)
+- Job & John Jackson | CC0 | https://www.metmuseum.org/art/collection/search/6139 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- ESO/Y. Beletsky | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Moon_in_conjunction_with_Venus_and_Jupiter_(artistic_composition)_(moonvenuscon-potw).tiff
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/217973 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/444836 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/466205 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/445085 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/451162 (The Met)
+- Winslow Homer | CC0 | https://www.metmuseum.org/art/collection/search/11124 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- John Glover | CC0 | https://www.metmuseum.org/art/collection/search/356875 (The Met)
