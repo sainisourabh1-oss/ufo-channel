@@ -1,0 +1,107 @@
+# Image credits - टिमोथी गुड और यूएफओ का छिपा सच: दावा बनाम सबूत (UFO Case)
+
+- Godefroy Durand | Public Domain Mark | https://wellcomecollection.org/works/dzq38ccn (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/b49dg52a (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/b49dg52a (Wellcome Collection)
+- Peter Paul Rubens | Public Domain Mark | https://wellcomecollection.org/works/maqmb6np (Wellcome Collection)
+- Andreas Vesalius | Public Domain Mark | https://wellcomecollection.org/works/f5n9gmnr (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/b49dg52a (Wellcome Collection)
+- Peter Paul Rubens | Public Domain Mark | https://wellcomecollection.org/works/maqmb6np (Wellcome Collection)
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6994660/uss-birmingham-naval-review-1912
+- NASA | CC0 1.0 | https://www.rawpixel.com/image/440386/free-photo-image-boat-vessel-ship
+- libraryofcongress | CC0 1.0 | https://www.rawpixel.com/image/6994697/uss-dixie-naval-review-oct-1912
+- U.S. Department of Defense | CC0 1.0 | https://www.rawpixel.com/image/3315503/free-photo-image-military-battleship-boat
+- Ministry of Information Photo Division Photographer | Public domain | https://commons.wikimedia.org/wiki/File:Sixteen_Year_Olds_Register-_Teenagers_Receive_Their_Adult_Id_Cards_at_the_Labour_Exchange,_London,_England,_UK,_1945_D23874.jpg
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Missile_nearly_all_into_the_transporter-erector_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Launch_Facility,_On_County_Road_T512,_south_of_Exit_116_off_I-90,_Interior,_Jackson_County,_SD_HAER_SD-50-C-20.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Missile_shock_absorber_at_bottom_of_launch_tube_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Launch_Facility,_On_County_Road_T512,_south_of_Exit_116_off_I-90,_Interior,_Jackson_County,_SD_HAER_SD-50-C-46.tif
+- National Park Service | Public domain | https://commons.wikimedia.org/wiki/File:Minuteman_silo_above_ground_in_South_Dakota.JPG
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Missile_cap_with_collar_and_cables_attached_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Launch_Facility,_On_County_Road_T512,_south_of_Exit_116_off_I-90,_Interior,_Jackson_County,_SD_HAER_SD-50-C-15.tif
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Bottom_of_shock_absorber,_bottom_of_launch_tube,_soda_bottle_liter_at_right_-_Ellsworth_Air_Force_Base,_Delta_Flight,_Launch_Facility,_On_County_Road_T512,_south_of_Exit_116_off_I-90,_HAER_SD-50-C-48.tif
+- Steve Jurvetson from Los Altos, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fire_in_the_Hole_(7337573376).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- John Goodsir, Royal Infirmary of Edinburgh | Public Domain Mark | https://wellcomecollection.org/works/fw2fsg9q (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/xurg3x34 (Wellcome Collection)
+- Masterof Los Balbases, | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/byzsa9a3 (Wellcome Collection)
+- Master of Los Balbases (Painter in Burgos), active approximately 1495., Sedano, Alonso de. | Public Domain Mark | https://wellcomecollection.org/works/uxuqrr5y (Wellcome Collection)
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_Kindergarten-Primary_Magazine_(1913)_(14579835219).jpg
+- Case, H. L;
+Fernandez-Mareque, F;
+Schoembs, F;
+
+Whitmore, R. W | No restrictions | https://commons.wikimedia.org/wiki/File:Proposed_electrification_of_the_Milwaukee_branch,_Chicago_and_Northwestern_railway_(1914)_(14766946172).jpg
+- Eliza Neely Pitner | CC0 | https://www.metmuseum.org/art/collection/search/16910 (The Met)
+- Theophil Hansen | CC0 | https://www.metmuseum.org/art/collection/search/207304 (The Met)
+- Teotihuacan artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/310647 (The Met)
+- Theodor Richard Edward von Holst | CC0 | https://www.metmuseum.org/art/collection/search/755034 (The Met)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/786809 (The Met)
+- Nenad Stojkovic | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Old_typewriter_and_book_from_above.jpg
+- Gordon-Van Tine Co. | No restrictions | https://commons.wikimedia.org/wiki/File:Gordon-Van_Tine_homes_(1921)_(14595739278).jpg
+- Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:The_Official_Guide_Book_of_the_Panama-California_Exposition_San_Diego_1915_(1915)_(14760618756).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- David Lucas | CC0 | https://www.metmuseum.org/art/collection/search/680496 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/445047 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- John Singer Sargent | CC0 | https://www.metmuseum.org/art/collection/search/12460 (The Met)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/kyct74ww (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/wwkzzawp (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/wwkzzawp (Wellcome Collection)
+- John Frederick Kensett | CC0 | https://www.metmuseum.org/art/collection/search/11327 (The Met)
+- Ōishi Shūga 大石周我 | CC0 | https://www.metmuseum.org/art/collection/search/57669 (The Met)
+- Henry François Farny | CC0 | https://www.metmuseum.org/art/collection/search/682689 (The Met)
+- NASA | public domain | images.nasa.gov
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_451).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_286).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_323).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_431).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_265).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_230).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_232).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_445).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_45).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_475).jpg
+- Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:St._Peter_School_Board_Minutes,_1865_to_1899_-_DPLA_-_0e842e2c561d9a3ee01152588d72b6fd_(page_488).jpg
+- David from Colorado Springs, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:HDR_Infrared_San_Antonio_Texas_River_Walk_(2852652499).jpg
+- David from Colorado Springs, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:All_Saints_church_Rede_Suffolk_(3091346174).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Thomas Rowlandson | CC0 | https://www.metmuseum.org/art/collection/search/811380 (The Met)
+- J. Uriarte | CC0 | https://www.metmuseum.org/art/collection/search/159147 (The Met)
+- House of Worth | CC0 | https://www.metmuseum.org/art/collection/search/159179 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
