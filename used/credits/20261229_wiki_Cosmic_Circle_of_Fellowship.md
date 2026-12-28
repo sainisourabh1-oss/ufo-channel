@@ -1,0 +1,72 @@
+# Image credits - मंगल ग्रह से संदेश या मेडिकल फ्रॉड? कॉस्मिक सर्कल का रहस्य (UFO Case)
+
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Pearson Scott Foresman | Public domain | https://commons.wikimedia.org/wiki/File:Probe_Rocket_(PSF).png
+- NASA Headquarters / NASA/Bill Ingalls | Public domain | https://commons.wikimedia.org/wiki/File:Expedition_72_Launch_(NHQ202409110007).jpg
+- U.S. Space Force 45SW by Senior Airman Samuel Becker | Public domain | https://commons.wikimedia.org/wiki/File:New_Glenn_launch_signals_new_era_for_Space_Launch_Complex_36_(8832112).jpg
+- Authors of the study: Robert G. Ryan, Eloise A. Marais, Chloe J. Balhatchet, Sebastian D. Eastham | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Locations_and_fuel_types_of_rocket_launches_in_2019.jpg
+- Steve Jurvetson | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Wasp_amateur_rocket.jpg
+- NASA | Public domain | https://commons.wikimedia.org/wiki/File:Windows_of_Firing_Room_1_at_KSC_during_STS-31_launch.jpg
+- Vintage Fan 5678 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Launch_Frame_and_Combustion_Components_of_the_1926_Robert_Goddard_Rocket.%22_in_%27Smithsonian_Air_and_Space_Museum%27_(1st_August_2015).jpg
+- Vintage Fan 5678 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Launch_Frame_and_Combustion_Components_of_the_1926_Robert_Goddard_Rocket_Information.%22_in_%27Smithsonian_Air_and_Space_Museum%27_(1st_August_2015).jpg
+- TSGT William OBrien, USAF | Public domain | https://commons.wikimedia.org/wiki/File:U.S._Air_Force_F-15EX_Eagle_II_flies_alongside_a_U.S._Air_Force_YFQ-44A_during_Emerald_Flag_-_Tyndall_Air_Force_Base,_Florida_-_Dec_9_2026.jpg
+- Airman 1st Class Davis Donaldson | Public domain | https://commons.wikimedia.org/wiki/File:T-38_Talon_taxiing_at_Columbus_Air_force_Base,_Mississippi.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Li Jianyuan (Ming period, 1368-1644) | Public Domain Mark | https://wellcomecollection.org/works/cqmecrcq (Wellcome Collection)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408044 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408043 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408033 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/37220 (The Met)
+- Great Smoky Mountains National Park from Gatlinburg, TN | Public domain | https://commons.wikimedia.org/wiki/File:Night_sky_at_Clingmans_Dome,_March_2018--Thom_McManus_(40539114894).jpg
+- Great Smoky Mountains National Park from Gatlinburg, TN | Public domain | https://commons.wikimedia.org/wiki/File:Night_sky_at_Clingmans_Dome,_March_2018--Thom_McManus_(40539124704).jpg
+- Great Smoky Mountains National Park from Gatlinburg, TN | Public domain | https://commons.wikimedia.org/wiki/File:Night_sky_at_Clingmans_Dome,_March_2018--Thom_McManus_(40539007414).jpg
+- Great Smoky Mountains National Park from Gatlinburg, TN | Public domain | https://commons.wikimedia.org/wiki/File:Night_sky_at_Clingmans_Dome,_March_2018--Thom_McManus_(41210084992).jpg
+- Vincentiu Solomon vincentiu | CC0 | https://commons.wikimedia.org/wiki/File:Sublime_purple_night_sky_(Unsplash).jpg
+- Santa Monica Mountains National Recreation Area | Public domain | https://commons.wikimedia.org/wiki/File:Night_Sky_-_Star_Party_(29379750356).jpg
+- Great Smoky Mountains National Park from Gatlinburg, TN | Public domain | https://commons.wikimedia.org/wiki/File:Night_sky_at_Clingmans_Dome,_March_2018--Thom_McManus_(39444311420).jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/55993 (The Met)
+- Department of Defense. Defense Threat Reduction Agency. 10/1/1998 | Public domain | https://commons.wikimedia.org/wiki/File:Ukraine_-_WMD_Dismantlement_-_August,_1996_-_Inspection_team_visit_to_former_Soviet_Union_(FSU)_Weapons_of_Mass_Destruction_(WMD)_production_facilities,_construction_crews,_ICBM_SIL_-_DPLA_-_59ff9a85371df9571bd1ca49d4459c61.JPG
+- Department of Defense. Defense Threat Reduction Agency. 10/1/1998 | Public domain | https://commons.wikimedia.org/wiki/File:Ukraine_-_WMD_Dismantlement_-_August,_1996_-_Inspection_team_visit_to_former_Soviet_Union_(FSU)_Weapons_of_Mass_Destruction_(WMD)_production_facilities,_construction_crews,_ICBM_SIL_-_DPLA_-_e80062d1256b7b13611a653ed960033e.JPG
+- kallahar | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Titan_Missile_Silo_%5E570-9_-_panoramio_-_kallahar.jpg
+- Department of Defense. Defense Threat Reduction Agency. 10/1/1998 | Public domain | https://commons.wikimedia.org/wiki/File:Ukraine_-_WMD_Dismantlement_-_April_1995_-_Inspection_team_visit_to_various_ruins_of_former_Soviet_Union_(FSU)_Weapons_of_Mass_Destruction_(WMD)_production_facilities_-_DPLA_-_7525f26166bac43fc83f321cc5a63b59.JPG
+- kallahar | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Titan_Missile_Silo_%5E570-9_-_panoramio.jpg
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Giovanni Battista Foggini | CC0 | https://www.metmuseum.org/art/collection/search/207676 (The Met)
+- Meissen Manufactory | CC0 | https://www.metmuseum.org/art/collection/search/201768 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Josephenus P. Riley | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:TG12345_Mk.II_desk_(1970s)_and_Microphones,_Abbey_Road_Studios.jpg
+- Josephenus P. Riley | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Microphones_-_EMI_RM-1B_(1930s),_Neumann_U47_U48,_AKG_-_and_TG12345_Mk.II_desk_(1970s)_right_wing,_Abbey_Road_Studios.jpg
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/341710 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Clarkson Stanfield | CC0 | https://www.metmuseum.org/art/collection/search/676968 (The Met)
+- Nathaniel Currier | CC0 | https://www.metmuseum.org/art/collection/search/661151 (The Met)
