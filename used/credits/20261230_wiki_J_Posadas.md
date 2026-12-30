@@ -1,0 +1,79 @@
+# Image credits - जब एक नेता ने UFO को कम्युनिस्ट मान लिया: जे. पोसादास की फ़ाइल (UFO Case)
+
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/6034976/photo-image-light-public-domain-free
+- tiarescott | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Yurt_with_a_satellite_dish_and_a_solar_panel.jpg
+- kallahar | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Satellite_Dish_-_panoramio.jpg
+- Editor abcdef | CC0 | https://commons.wikimedia.org/wiki/File:Satellite_dish_saipan.JPG
+- Unknown | CC0 1.0 | https://www.rawpixel.com/image/5918511/image-public-domain-business-sky
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Neil Armstrong | Public domain | https://commons.wikimedia.org/wiki/File:Buzz_Aldrin_by_Neil_Armstrong.jpg
+- NASA/JPL-CalTech | Public domain | https://commons.wikimedia.org/wiki/File:PSO_J318.5-22_Rouge_39x27_CMYK-1.png
+- Neil A. Armstrong | Public domain | https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg
+- César Hipólito Bacle | Public Domain Mark | https://wellcomecollection.org/works/r9mdp9mm (Wellcome Collection)
+- U.S. National Archives | CC0 1.0 | https://www.rawpixel.com/image/8765479/photo-image-vintage-public-domain-banner
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- 嵐山常行画 Ranzan Tsuneyuki | CC0 | https://www.metmuseum.org/art/collection/search/34625 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/56915 (The Met)
+- Urakami (Uragami) Gyokudō | CC0 | https://www.metmuseum.org/art/collection/search/77191 (The Met)
+- Benjamin Henry Latrobe | CC0 | https://www.metmuseum.org/art/collection/search/14918 (The Met)
+- Rembrandt (Rembrandt van Rijn) | CC0 | https://www.metmuseum.org/art/collection/search/370641 (The Met)
+- Albrecht Dürer | CC0 | https://www.metmuseum.org/art/collection/search/358367 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Martin Johnson Heade | CC0 | https://www.metmuseum.org/art/collection/search/11051 (The Met)
+- Utagawa Kuniyoshi | CC0 | https://www.metmuseum.org/art/collection/search/789146 (The Met)
+- Stefano della Bella | CC0 | https://www.metmuseum.org/art/collection/search/410773 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/448487 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Joseph Mallord William Turner | CC0 | https://www.metmuseum.org/art/collection/search/383021 (The Met)
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/36517 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- U.S. Navy photo by Mass Communication Specialist 2nd Class Rafael Martie | Public domain | https://commons.wikimedia.org/wiki/File:US_Navy_100630-N-9806M-116_The_Royal_Navy_landing_platform_dock_ship_HMS_Ocean_(L12)_arrives_at_Naval_Station_Norfolk_during_Operation_AURIGA.jpg
+- Official U.S. Navy Page from United States of America
+
+MC3 Levingston Lewis/U.S. Navy | Public domain | https://commons.wikimedia.org/wiki/File:U.S._Navy_ship_refuels_at_sea_in_the_Pacific_Ocean._(38453701725).jpg
+- U.S. Navy USNMSC by [null Courtesy] | Public domain | https://commons.wikimedia.org/wiki/File:Cargo_Ship_Ocean_Freedom_Arrives_Naval_Station_Norfolk_in_Time_for_Annual_Re-Supply_Mission_(9181095).jpg
+- Thomas Brassey | Public domain | https://commons.wikimedia.org/wiki/File:French_Ironclad_Ocean_plan_view.png
+- Robert Pollard | CC0 | https://www.metmuseum.org/art/collection/search/894657 (The Met)
+- Ludovicus Siceram | CC0 | https://www.metmuseum.org/art/collection/search/387682 (The Met)
+- Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Woman_holding_a_vintage_camera.jpg
+- Unknown | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/tc2k7fun (Wellcome Collection)
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Teisai Hokuba | CC0 | https://www.metmuseum.org/art/collection/search/65574 (The Met)
+- Simon Denis | CC0 | https://www.metmuseum.org/art/collection/search/438642 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
