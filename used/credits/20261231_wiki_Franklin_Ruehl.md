@@ -1,0 +1,90 @@
+# Image credits - Franklin Ruehl: वैज्ञानिक या टीवी अभिनेता? UFO दावों की पड़ताल (UFO Case)
+
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_028.jpg
+- International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gemini_Observatory_telescope_shutdown_(noirlab-shutdown-558).jpg
+- International Gemini Observatory/NOIRLab/NSF/AURA/M. Paredes | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Gemini_Observatory_telescope_shutdown_(noirlab-shutdown-388).tiff
+- Sebastian Wallroth | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hale_Telescope,_Palomar_Observatory_038.jpg
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/56979 (The Met)
+- Katsushika Hokusai | CC0 | https://www.metmuseum.org/art/collection/search/54868 (The Met)
+- Utagawa Kuniyoshi | CC0 | https://www.metmuseum.org/art/collection/search/56779 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/25685 (The Met)
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/51691 (The Met)
+- Thomas Nast | CC0 | https://www.metmuseum.org/art/collection/search/420727 (The Met)
+- James Pratley | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Rel%C3%A2mpagos_sobre_o_Atl%C3%A2ntico_vistos_da_Faj%C3%A3_da_Ovelha_em_2011_(6263184662).jpg
+- `Abd al-Rahman al-Sufi | CC0 | https://www.metmuseum.org/art/collection/search/446297 (The Met)
+- Kano Tsunenobu | CC0 | https://www.metmuseum.org/art/collection/search/44897 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:V%C3%A4stra_Nyland_-_Tammisaari_Printing_House_1900_(JOKAVN3B-18).tif
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_annual_meeting_of_the_printing_house_Kaleva_1960_(JOKAKAL3B-11616).tif
+- Unknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Work_at_the_printing_house_Kaleva_1960_(JOKAKAL3B-11611).tif
+- Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:NIE_1905_Printing_-_Hoe_double_octuple_press.jpg
+- Florida Keys--Public Libraries from Key West, Fla., USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Key_West_Citizen_newspaper_press_room_Florida_c_1964.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Antonio da Sangallo, the Younger | CC0 | https://www.metmuseum.org/art/collection/search/336013 (The Met)
+- Parmigianino (Girolamo Francesco Maria Mazzola) | CC0 | https://www.metmuseum.org/art/collection/search/340437 (The Met)
+- Francesco Carradori | CC0 | https://www.metmuseum.org/art/collection/search/724625 (The Met)
+- Henry Peach Robinson | CC0 | https://www.metmuseum.org/art/collection/search/283090 (The Met)
+- Andrea Briosco, called Riccio | CC0 | https://www.metmuseum.org/art/collection/search/203915 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/74691 (The Met)
+- Ike no Taiga | CC0 | https://www.metmuseum.org/art/collection/search/78153 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Cleveland Museum of Art | CC0 | https://clevelandart.org/art/1986.45
+- AI-generated illustration (not a real photograph)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/457728 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Andries Stock | CC0 | https://www.metmuseum.org/art/collection/search/336411 (The Met)
+- Max Klinger | CC0 | https://www.metmuseum.org/art/collection/search/365110 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/34482 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- l0da_ralta | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:US_NAVY_Jet_Aerobatics,_San_Francisco,_CA,_USA_(9479251637)_(2).jpg
+- David Ratledge | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Crossed_Contrails_-_Tennessee_-_February_9,_2019.jpg
+- MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Contrails_over_Nevada_(MODIS_2024-10-29).jpg
+- Shixart1985 | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Cloud_formations_disrupt_blue_sky_as_jets_leave_crisscross_trails.jpg
+- MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Contrails_over_Scandinavia_(MODIS).jpg
+- Shtirlitz74 | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Jet_in_the_sky.jpg
+- MODIS Land Rapid Response Team, NASA GSFC | Public domain | https://commons.wikimedia.org/wiki/File:Contrails_over_Iowa_and_Missouri_(MODIS_2024-02-07).jpg
+- John Thomson | Public Domain Mark | https://wellcomecollection.org/works/cy9cpunb (Wellcome Collection)
+- Henrietta Howells, NatBrainLab | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/w4s26zgj (Wellcome Collection)
+- Unknown | Public Domain Mark | https://wellcomecollection.org/works/s3wajsdx (Wellcome Collection)
+- George Inness | CC0 | https://www.metmuseum.org/art/collection/search/11225 (The Met)
+- Giovanni Bellini | CC0 | https://www.metmuseum.org/art/collection/search/435641 (The Met)
+- Francis Towne | CC0 | https://www.metmuseum.org/art/collection/search/727697 (The Met)
+- David Lucas | CC0 | https://www.metmuseum.org/art/collection/search/680560 (The Met)
+- Ali Reza | CC0 | https://www.metmuseum.org/art/collection/search/825601 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
