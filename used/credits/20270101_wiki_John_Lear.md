@@ -1,0 +1,50 @@
+# Image credits - John Lear: CIA पायलट जिसने एलियन संधि का दावा किया (UFO Case)
+
+- kitmasterbloke | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Soviet_37mm_Anti-aircraft_gun_with_121_claimed_kills.jpg
+- Official UK government photographer | Public domain | https://commons.wikimedia.org/wiki/File:Img824_DH_Vemom_FB.1_WE260.jpg
+- Maxime Du Camp | CC0 | https://www.metmuseum.org/art/collection/search/287207 (The Met)
+- Maxime Du Camp | CC0 | https://www.metmuseum.org/art/collection/search/287203 (The Met)
+- AI-generated illustration (not a real photograph)
+- Joseph Lemercier | CC0 | https://www.metmuseum.org/art/collection/search/359439 (The Met)
+- Hubert Robert | CC0 | https://www.metmuseum.org/art/collection/search/437468 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Tsubaki Chinzan | CC0 | https://www.metmuseum.org/art/collection/search/77208 (The Met)
+- Utagawa Kuniyoshi | CC0 | https://www.metmuseum.org/art/collection/search/45284 (The Met)
+- Cui He | CC0 | https://www.metmuseum.org/art/collection/search/73159 (The Met)
+- NASA | public domain | images.nasa.gov
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424972 (The Met)
+- W. Duke, Sons & Co. | CC0 | https://www.metmuseum.org/art/collection/search/424963 (The Met)
+- Stefano della Bella | CC0 | https://www.metmuseum.org/art/collection/search/410856 (The Met)
+- Currier & Ives | CC0 | https://www.metmuseum.org/art/collection/search/662043 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/49092 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/551863 (The Met)
+- AI-generated illustration (not a real photograph)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- George Gilbert Scott | Public Domain Mark | https://wellcomecollection.org/works/mqthefqt (Wellcome Collection)
+- NASA | public domain | images.nasa.gov
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/157847 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/157115 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/157086 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/173303 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/159071 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/158330 (The Met)
+- Wang Gai | CC0 | https://www.metmuseum.org/art/collection/search/63331 (The Met)
+- Sesson Shūkei | CC0 | https://www.metmuseum.org/art/collection/search/45072 (The Met)
+- Robert Walter Weir | CC0 | https://www.metmuseum.org/art/collection/search/13186 (The Met)
+- NASA | public domain | images.nasa.gov
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/407998 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/407999 (The Met)
+- AI-generated illustration (not a real photograph)
