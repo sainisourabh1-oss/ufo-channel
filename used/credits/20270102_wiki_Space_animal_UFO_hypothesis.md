@@ -1,0 +1,90 @@
+# Image credits - UFO कोई मशीन नहीं बल्कि जिंदा जीव हैं? Space Animal Theory का सच
+
+- NASA | public domain | images.nasa.gov
+- AI-generated illustration (not a real photograph)
+- Alfred Sisley | CC0 | https://www.metmuseum.org/art/collection/search/901617 (The Met)
+- Alexander Cozens | CC0 | https://www.metmuseum.org/art/collection/search/375872 (The Met)
+- Linnaeus Tripe | CC0 | https://www.metmuseum.org/art/collection/search/302636 (The Met)
+- Thomas Hill | CC0 | https://www.metmuseum.org/art/collection/search/11101 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jacopo [Giacomo] Barozzi da Vignola | CC0 | https://www.metmuseum.org/art/collection/search/202115 (The Met)
+- Mexica artist(s) | CC0 | https://www.metmuseum.org/art/collection/search/307636 (The Met)
+- Frederick Bloemaert | CC0 | https://www.metmuseum.org/art/collection/search/386345 (The Met)
+- Eugène Delacroix | CC0 | https://www.metmuseum.org/art/collection/search/436176 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- William Sharp | CC0 | https://www.metmuseum.org/art/collection/search/339842 (The Met)
+- Guercino (Giovanni Francesco Barbieri) | CC0 | https://www.metmuseum.org/art/collection/search/338968 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Bureau of Land Management Oregon and Washington from Portland, America | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Camp_at_Night_in_the_Juniper_Dunes_Wilderness_(11519208786).jpg
+- Great Sand Dunes National Park and Preserve | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dunes,_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_(16992313172).jpg
+- blmcalifornia | Public domain | https://commons.wikimedia.org/wiki/File:Light_the_Night_at_Imperial_Sand_Dunes_(52833432838).png
+- Hishikawa Waō | CC0 | https://www.metmuseum.org/art/collection/search/671053 (The Met)
+- Max Klinger | CC0 | https://www.metmuseum.org/art/collection/search/420612 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/203639 (The Met)
+- Claude Lorrain (Claude Gellée) | CC0 | https://www.metmuseum.org/art/collection/search/336486 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408031 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408000 (The Met)
+- Allen & Ginter | CC0 | https://www.metmuseum.org/art/collection/search/408010 (The Met)
+- AI-generated illustration (not a real photograph)
+- Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Ksi%C4%99%C5%BCyc_pomi%C4%99dzy_chmurami_nad_Krakowem,_20240324_1753_6798.jpg
+- Jakub Hałun | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Ksi%C4%99%C5%BCyc_pomi%C4%99dzy_chmurami_nad_Krakowem,_20240324_1753_6794.jpg
+- National Aeronautics and Space Administration. Lyndon B. Johnson Space Center. Information Systems Directorate. Photogra | Public domain | https://commons.wikimedia.org/wiki/File:Gemini_VII_Mission_Image_-_Full_Moon,_Clouds_-_DPLA_-_f9a0a25d641f476d8023bf425c96ae27.jpg
+- W.carter | CC0 | https://commons.wikimedia.org/wiki/File:Railway_signals_and_full_moon.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Utagawa Hiroshige | CC0 | https://www.metmuseum.org/art/collection/search/55647 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- William Keith | CC0 | https://www.metmuseum.org/art/collection/search/11290 (The Met)
+- Cornelis van Noorde | CC0 | https://www.metmuseum.org/art/collection/search/856381 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/849518 (The Met)
+- Jan van Orley | CC0 | https://www.metmuseum.org/art/collection/search/428634 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Jan Collaert I | CC0 | https://www.metmuseum.org/art/collection/search/659730 (The Met)
+- Roger Fenton | CC0 | https://www.metmuseum.org/art/collection/search/282040 (The Met)
+- Unidentified artist | CC0 | https://www.metmuseum.org/art/collection/search/40451 (The Met)
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Carole Reeves | Attribution 4.0 International (CC BY 4.0) | https://wellcomecollection.org/works/pwu5zjbf (Wellcome Collection)
+- Nels_Nielson (talk) (Uploads) | Public domain | https://commons.wikimedia.org/wiki/File:8mm_reels.jpg
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- NASA | public domain | images.nasa.gov
+- Niccolò di ser Sozzo | CC0 | https://www.metmuseum.org/art/collection/search/461353 (The Met)
+- Franz von Hauslab the Younger | CC0 | https://www.metmuseum.org/art/collection/search/335792 (The Met)
+- Unknown | CC0 | https://www.metmuseum.org/art/collection/search/288151 (The Met)
+- Luigi Rossini | CC0 | https://www.metmuseum.org/art/collection/search/400235 (The Met)
+- NASA | public domain | images.nasa.gov
